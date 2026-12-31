@@ -136,7 +136,7 @@ function pantallaNombre() {
 }
 
 function montarLista() {
-  const buscador = el('input', { type: 'search', placeholder: 'Buscar canción o artista', value: filtro.texto, 'aria-label': 'Buscar canción o artista', oninput: e => { filtro.texto = e.target.value; pintarLista(); } });
+  const buscador = el('input', { type: 'search', placeholder: 'Buscar', value: filtro.texto, 'aria-label': 'Buscar canción o artista', oninput: e => { filtro.texto = e.target.value; pintarLista(); } });
   vista.replaceChildren(
     el('div', { className: 'barra' },
       buscador,
@@ -160,12 +160,11 @@ function pintarLista() {
     const saben = gente.filter(g => c.nivel?.[g] === 2).length;
     const estado = c.estado || ESTADOS[0];
     return el('li', {}, el('button', { type: 'button', className: 'tira', 'data-id': c.id, 'data-estado': estado, onclick: () => abrir(c.id) },
+      el('span', { className: 'marca', 'aria-hidden': 'true' }),
       el('strong', {}, c.titulo),
-      el('span', { className: 'banda' }, el('span', {}, estado)),
-      el('span', { className: 'pie' },
-        el('span', { className: 'artista' }, c.artista || 'Sin artista'),
-        c.tono && el('span', {}, c.tono),
-        gente.length > 0 && el('span', { title: `${saben} de ${gente.length} se la saben` }, `${saben}/${gente.length} la saben`))));
+      el('span', { className: 'artista' }, c.artista || 'Sin artista'),
+      el('span', { className: 'estado' }, estado),
+      el('span', { className: 'saben' }, [c.tono, gente.length > 0 && `${saben} de ${gente.length} la saben`].filter(Boolean).join(', '))));
   }));
   if (!canciones.length) $('#lista').append(el('li', { className: 'vacio' }, 'Ninguna canción coincide. Prueba con otra búsqueda u otro estado.'));
   if (foco) $(`#lista [data-id="${CSS.escape(foco)}"]`)?.focus();

@@ -1,8 +1,8 @@
 // Primero la red y, sin conexión, la última copia. Nunca guarda respuestas de api.github.com.
-const CACHE = 'hunkas-2';
+const CACHE = 'hunkas-3';
 const TODO = ['./', 'app.js', 'datos.js', 'nube.js', 'config.js', 'estilo.css', 'icono.svg',
-  'fuentes/barlow-latin-400-normal.woff2', 'fuentes/barlow-latin-600-normal.woff2',
-  'fuentes/barlow-condensed-latin-600-normal.woff2', 'fuentes/barlow-condensed-latin-700-normal.woff2'];
+  'fuentes/besley-latin-500-normal.woff2', 'fuentes/besley-latin-800-normal.woff2',
+  'fuentes/jost-latin-400-normal.woff2', 'fuentes/jost-latin-500-normal.woff2'];
 self.addEventListener('install', e => { self.skipWaiting(); e.waitUntil(caches.open(CACHE).then(c => c.addAll(TODO))); });
 self.addEventListener('activate', e => e.waitUntil(caches.keys().then(ks => Promise.all(ks.filter(k => k.startsWith('hunkas-') && k !== CACHE).map(k => caches.delete(k)))).then(() => clients.claim())));
 self.addEventListener('fetch', e => {

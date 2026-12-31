@@ -1,4 +1,4 @@
-# The Hunka Hunkas · Repertorio
+# The Hunkas · Repertorio
 
 Web para que el grupo gestione sus canciones: estado de cada una, quién se la sabe, tono, voz, notas y enlaces a tabulados.
 
