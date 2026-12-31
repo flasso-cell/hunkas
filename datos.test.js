@@ -1,0 +1,28 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import { readFileSync } from 'node:fs';
+import { aplicar, listar, urlSegura, aBase64, deBase64 } from './datos.js';
+
+test('dos personas que editan a la vez no se pisan', () => {
+  const d = { canciones: { a: { titulo: 'A' } } };
+  const uno = aplicar(d, [{ ruta: ['canciones', 'a', 'nivel', 'Ana'], valor: 2 }]);
+  const dos = aplicar(uno, [{ ruta: ['canciones', 'a', 'nivel', 'Luis'], valor: 1 }]);
+  assert.deepEqual(dos.canciones.a.nivel, { Ana: 2, Luis: 1 });
+  assert.deepEqual(d, { canciones: { a: { titulo: 'A' } } });
+});
+test('una canción borrada no reaparece en la lista por un cambio tardío', () => {
+  const d = aplicar({ canciones: { a: { titulo: 'A' } } }, [{ ruta: ['canciones', 'a'], valor: null }, { ruta: ['canciones', 'a', 'tono'], valor: 'La' }]);
+  assert.equal(listar(d).length, 0);
+});
+test('no toca el prototipo', () => { aplicar({}, [{ ruta: ['__proto__', 'x'], valor: 1 }]); assert.equal({}.x, undefined); });
+test('busca sin tildes ni apóstrofos', () => {
+  assert.equal(listar({ canciones: { a: { titulo: 'C’mon everybody' } } }, { texto: 'cmon' }).length, 1);
+});
+test('solo acepta enlaces web', () => {
+  assert.equal(urlSegura('javascript:alert(1)'), null);
+  assert.equal(urlSegura('ejemplo.com/tab'), 'https://ejemplo.com/tab');
+});
+test('base64 con acentos', () => assert.equal(deBase64(aBase64('nº 9 ñ ’ 🎸')), 'nº 9 ñ ’ 🎸'));
+test('el repertorio inicial tiene las 97 canciones', () => {
+  assert.equal(listar(JSON.parse(readFileSync(new URL('./inicial.json', import.meta.url)))).length, 97);
+});

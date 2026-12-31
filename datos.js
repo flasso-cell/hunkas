@@ -1,0 +1,49 @@
+// Lógica de datos, sin pantalla ni red: se puede probar con Node.
+// Un cambio es {ruta: ['canciones', id, campo, ...], valor}; valor null borra.
+// Al guardar se aplican solo los cambios sobre la última versión del archivo,
+// así dos personas que editan a la vez no se pisan.
+const PROHIBIDAS = new Set(['__proto__', 'constructor', 'prototype']);
+
+export function aplicar(datos, cambios) {
+  const d = structuredClone(datos);
+  for (const { ruta, valor } of cambios) {
+    if (ruta.some(k => PROHIBIDAS.has(k))) continue;
+    let o = d;
+    for (const k of ruta.slice(0, -1)) {
+      if (typeof o[k] !== 'object' || o[k] === null) o[k] = {};
+      o = o[k];
+    }
+    const fin = ruta.at(-1);
+    if (valor === null) delete o[fin]; else o[fin] = valor;
+  }
+  return d;
+}
+
+export const ESTADOS = ['Pendiente', 'Ensayando', 'Lista', 'Aparcada'];
+export const NIVELES = ['Sin mirar', 'A medias', 'Me la sé'];
+
+export const limpiar = s => (s || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[’']/g, '');
+
+export function listar(datos, { texto = '', estado = '' } = {}) {
+  const t = limpiar(texto);
+  return Object.entries(datos.canciones || {})
+    .map(([id, c]) => ({ id, ...c }))
+    .filter(c => c.titulo)
+    .filter(c => !estado || (c.estado || ESTADOS[0]) === estado)
+    .filter(c => !t || limpiar(`${c.titulo} ${c.artista || ''}`).includes(t))
+    .sort((a, b) => a.titulo.localeCompare(b.titulo, 'es', { numeric: true }));
+}
+
+export function urlSegura(u) {
+  try {
+    const x = new URL(/^[a-z][a-z0-9+.-]*:/i.test(u.trim()) ? u.trim() : 'https://' + u.trim());
+    return x.protocol === 'https:' || x.protocol === 'http:' ? x.href : null;
+  } catch { return null; }
+}
+
+export function aBase64(texto) {
+  let s = '';
+  for (const b of new TextEncoder().encode(texto)) s += String.fromCharCode(b);
+  return btoa(s);
+}
+export const deBase64 = b => new TextDecoder().decode(Uint8Array.from(atob(b.replace(/\s/g, '')), c => c.charCodeAt(0)));

@@ -1,0 +1,1703 @@
+{
+ "version": 1,
+ "miembros": {},
+ "canciones": {
+  "c01": {
+   "titulo": "Devil in disguise",
+   "artista": "Elvis Presley",
+   "tabs": {
+    "t1": {
+     "nombre": "Acordes · Ultimate Guitar",
+     "url": "https://tabs.ultimate-guitar.com/tab/elvis-presley/youre-the-devil-in-disguise-chords-79707"
+    },
+    "t2": {
+     "nombre": "Tablatura · Ultimate Guitar",
+     "url": "https://tabs.ultimate-guitar.com/tab/elvis-presley/youre-the-devil-in-disguise-tabs-1722327"
+    },
+    "t3": {
+     "nombre": "Acordes · Songsterr",
+     "url": "https://www.songsterr.com/a/wsa/elvis-presley-devil-in-disguise-chords-s183764"
+    }
+   }
+  },
+  "c02": {
+   "titulo": "Do you love me",
+   "artista": "The Contours",
+   "tabs": {
+    "t1": {
+     "nombre": "Acordes · Ultimate Guitar",
+     "url": "https://tabs.ultimate-guitar.com/tab/the-contours/do-you-love-me-chords-191231"
+    },
+    "t2": {
+     "nombre": "Acordes · Songsterr",
+     "url": "https://www.songsterr.com/a/wsa/contours-do-you-love-me-chords-s55877"
+    },
+    "t3": {
+     "nombre": "Bajo · Ultimate Guitar",
+     "url": "https://tabs.ultimate-guitar.com/tab/the-contours/do-you-love-me-bass-1499850"
+    }
+   }
+  },
+  "c03": {
+   "titulo": "Hand it over",
+   "artista": "Chuck Jackson",
+   "duda": "Supongo el tema soul de Chuck Jackson. También hay canciones con este título de Keb' Mo' y MGMT. Solo hay acordes automáticos.",
+   "tabs": {
+    "t1": {
+     "nombre": "Acordes · Chordify (automático)",
+     "url": "https://chordify.net/chords/chuck-jackson-songs/hand-it-over-4-chords"
+    },
+    "t2": {
+     "nombre": "Tablatura · ChordU (automático)",
+     "url": "https://chordu.com/chords-tabs-chuck-jackson-hand-it-over-wand--id_Q6cnw9JJNM8"
+    }
+   }
+  },
+  "c04": {
+   "titulo": "Happy Together",
+   "artista": "The Turtles",
+   "tabs": {
+    "t1": {
+     "nombre": "Acordes · Ultimate Guitar",
+     "url": "https://tabs.ultimate-guitar.com/tab/the-turtles/happy-together-chords-87214"
+    },
+    "t2": {
+     "nombre": "Tablatura · Ultimate Guitar",
+     "url": "https://tabs.ultimate-guitar.com/tab/the-turtles/happy-together-tabs-2331313"
+    },
+    "t3": {
+     "nombre": "Acordes · Songsterr",
+     "url": "https://www.songsterr.com/a/wsa/turtles-happy-together-chords-s11884"
+    }
+   }
+  },
+  "c05": {
+   "titulo": "You’re gonna lose that girl",
+   "artista": "The Beatles",
+   "tabs": {
+    "t1": {
+     "nombre": "Acordes · Ultimate Guitar",
+     "url": "https://tabs.ultimate-guitar.com/tab/the-beatles/youre-going-to-lose-that-girl-chords-17402"
+    },
+    "t2": {
+     "nombre": "Tablatura · Ultimate Guitar",
+     "url": "https://tabs.ultimate-guitar.com/tab/the-beatles/youre-going-to-lose-that-girl-tabs-115252"
+    },
+    "t3": {
+     "nombre": "Acordes · Songsterr",
+     "url": "https://www.songsterr.com/a/wsa/beatles-youre-going-to-lose-that-girl-chords-s66562"
+    }
+   }
+  },
+  "c06": {
+   "titulo": "Free fallin’",
+   "artista": "Tom Petty",
+   "tabs": {
+    "t1": {
+     "nombre": "Acordes · Ultimate Guitar",
+     "url": "https://tabs.ultimate-guitar.com/tab/tom-petty/free-fallin-chords-5655"
+    },
+    "t2": {
+     "nombre": "Tablatura · Ultimate Guitar",
+     "url": "https://tabs.ultimate-guitar.com/tab/tom-petty/free-fallin-tabs-180977"
+    },
+    "t3": {
+     "nombre": "Acordes · Songsterr",
+     "url": "https://www.songsterr.com/a/wsa/tom-petty-free-fallin-chords-s15887"
+    }
+   }
+  },
+  "c07": {
+   "titulo": "A teenager in Love",
+   "artista": "Dion & The Belmonts",
+   "tabs": {
+    "t1": {
+     "nombre": "Acordes · Ultimate Guitar",
+     "url": "https://tabs.ultimate-guitar.com/tab/dion-the-belmonts/a-teenager-in-love-chords-67097"
+    },
+    "t2": {
+     "nombre": "Acordes · Songsterr",
+     "url": "https://www.songsterr.com/a/wsa/dion-and-the-belmonts-teenager-in-love-chords-s180615"
+    }
+   }
+  },
+  "c08": {
+   "titulo": "Build me up buttercup",
+   "artista": "The Foundations",
+   "tabs": {
+    "t1": {
+     "nombre": "Acordes · Ultimate Guitar",
+     "url": "https://tabs.ultimate-guitar.com/tab/the-foundations/build-me-up-buttercup-chords-815490"
+    },
+    "t2": {
+     "nombre": "Tablatura · Ultimate Guitar",
+     "url": "https://tabs.ultimate-guitar.com/tab/the-foundations/build-me-up-buttercup-guitar-pro-1446529"
+    },
+    "t3": {
+     "nombre": "Acordes · Songsterr",
+     "url": "https://www.songsterr.com/a/wsa/foundations-build-me-up-buttercup-chords-s186614"
+    }
+   }
+  },
+  "c09": {
+   "titulo": "C’mon everybody",
+   "artista": "Eddie Cochran",
+   "tabs": {
+    "t1": {
+     "nombre": "Acordes · Ultimate Guitar",
+     "url": "https://tabs.ultimate-guitar.com/tab/eddie-cochran/cmon-everybody-chords-625337"
+    },
+    "t2": {
+     "nombre": "Acordes · Songsterr",
+     "url": "https://www.songsterr.com/a/wsa/eddie-cochran-cmon-everybody-chords-s67874"
+    },
+    "t3": {
+     "nombre": "Bajo · Songsterr",
+     "url": "https://www.songsterr.com/a/wsa/eddie-cochran-cmon-everybody-bass-tab-s67874t1"
+    }
+   }
+  },
+  "c10": {
+   "titulo": "Dead flowers",
+   "artista": "The Rolling Stones",
+   "tabs": {
+    "t1": {
+     "nombre": "Acordes · Ultimate Guitar",
+     "url": "https://tabs.ultimate-guitar.com/tab/the-rolling-stones/dead-flowers-chords-29889"
+    },
+    "t2": {
+     "nombre": "Tablatura · Ultimate Guitar",
+     "url": "https://tabs.ultimate-guitar.com/tab/the-rolling-stones/dead-flowers-tabs-81156"
+    },
+    "t3": {
+     "nombre": "Acordes · Songsterr",
+     "url": "https://www.songsterr.com/a/wsa/rolling-stones-dead-flowers-chords-s16650"
+    }
+   }
+  },
+  "c11": {
+   "titulo": "I got a woman",
+   "artista": "Elvis Presley",
+   "duda": "¿Versión de Elvis o la original de Ray Charles? El último enlace es el de Ray Charles.",
+   "tabs": {
+    "t1": {
+     "nombre": "Acordes · Ultimate Guitar",
+     "url": "https://tabs.ultimate-guitar.com/tab/elvis-presley/i-got-a-woman-chords-374431"
+    },
+    "t2": {
+     "nombre": "Acordes · Songsterr",
+     "url": "https://www.songsterr.com/a/wsa/elvis-presley-i-got-a-woman-chords-s192235"
+    },
+    "t3": {
+     "nombre": "Acordes · Ultimate Guitar · versión Ray Charles",
+     "url": "https://tabs.ultimate-guitar.com/tab/ray-charles/i-got-a-woman-chords-1492199"
+    }
+   }
+  },
+  "c12": {
+   "titulo": "Lonesome tears",
+   "artista": "Buddy Holly & The Crickets",
+   "tabs": {
+    "t1": {
+     "nombre": "Acordes · Ultimate Guitar",
+     "url": "https://tabs.ultimate-guitar.com/tab/buddy-holly/lonesome-tears-chords-864292"
+    },
+    "t2": {
+     "nombre": "Tablatura · Ultimate Guitar",
+     "url": "https://tabs.ultimate-guitar.com/tab/buddy-holly/lonesome-tears-tabs-1710592"
+    },
+    "t3": {
+     "nombre": "Tablatura · Songsterr",
+     "url": "https://www.songsterr.com/a/wsa/buddy-holly-lonesome-tears-tab-s416490t0"
+    }
+   }
+  },
+  "c13": {
+   "titulo": "Red Hot",
+   "artista": "Billy Lee Riley",
+   "tabs": {
+    "t1": {
+     "nombre": "Acordes · Ultimate Guitar",
+     "url": "https://tabs.ultimate-guitar.com/tab/billy-lee-riley/red-hot-chords-993591"
+    }
+   }
+  },
+  "c14": {
+   "titulo": "Runaway",
+   "artista": "Del Shannon",
+   "tabs": {
+    "t1": {
+     "nombre": "Acordes · Ultimate Guitar",
+     "url": "https://tabs.ultimate-guitar.com/tab/del-shannon/runaway-chords-606812"
+    },
+    "t2": {
+     "nombre": "Tablatura · Ultimate Guitar",
+     "url": "https://tabs.ultimate-guitar.com/tab/del-shannon/runaway-tabs-97422"
+    },
+    "t3": {
+     "nombre": "Acordes · Songsterr",
+     "url": "https://www.songsterr.com/a/wsa/del-shannon-runaway-chords-s29259"
+    }
+   }
+  },
+  "c15": {
+   "titulo": "Take it easy",
+   "artista": "Eagles",
+   "tabs": {
+    "t1": {
+     "nombre": "Acordes · Ultimate Guitar",
+     "url": "https://tabs.ultimate-guitar.com/tab/eagles/take-it-easy-chords-14303"
+    },
+    "t2": {
+     "nombre": "Tablatura · Ultimate Guitar",
+     "url": "https://tabs.ultimate-guitar.com/tab/eagles/take-it-easy-tabs-791148"
+    },
+    "t3": {
+     "nombre": "Acordes · Songsterr",
+     "url": "https://www.songsterr.com/a/wsa/eagles-take-it-easy-chords-s6959"
+    }
+   }
+  },
+  "c16": {
+   "titulo": "You better make up your mind",
+   "artista": "The Koobas",
+   "duda": "Supongo \"You'd Better Make Up Your Mind\" de The Koobas; Brooks O'Dell tiene otra con casi el mismo título. No he encontrado tabulado de ninguna."
+  },
+  "c17": {
+   "titulo": "Victoria",
+   "artista": "The Kinks",
+   "tabs": {
+    "t1": {
+     "nombre": "Acordes · Ultimate Guitar",
+     "url": "https://tabs.ultimate-guitar.com/tab/the-kinks/victoria-chords-10223"
+    },
+    "t2": {
+     "nombre": "Tablatura · Ultimate Guitar",
+     "url": "https://tabs.ultimate-guitar.com/tab/the-kinks/victoria-tabs-322862"
+    },
+    "t3": {
+     "nombre": "Acordes · Songsterr",
+     "url": "https://www.songsterr.com/a/wsa/kinks-victoria-chords-s89749"
+    }
+   }
+  },
+  "c18": {
+   "titulo": "Come go with me",
+   "artista": "The Del-Vikings",
+   "tabs": {
+    "t1": {
+     "nombre": "Acordes · Ultimate Guitar",
+     "url": "https://tabs.ultimate-guitar.com/tab/the-del-vikings/come-go-with-me-chords-156901"
+    },
+    "t2": {
+     "nombre": "Acordes · Songsterr",
+     "url": "https://www.songsterr.com/a/wsa/del-vikings-come-go-with-me-chords-s179262"
+    },
+    "t3": {
+     "nombre": "Bajo · Songsterr",
+     "url": "https://www.songsterr.com/a/wsa/del-vikings-come-go-with-me-bass-tab-s1918133"
+    }
+   }
+  },
+  "c19": {
+   "titulo": "Bye bye love",
+   "artista": "The Everly Brothers",
+   "tabs": {
+    "t1": {
+     "nombre": "Acordes · Ultimate Guitar",
+     "url": "https://tabs.ultimate-guitar.com/tab/the-everly-brothers/bye-bye-love-chords-67949"
+    },
+    "t2": {
+     "nombre": "Tablatura · Ultimate Guitar",
+     "url": "https://tabs.ultimate-guitar.com/tab/the-everly-brothers/bye-bye-love-tabs-1004283"
+    }
+   }
+  },
+  "c20": {
+   "titulo": "You’re sixteen",
+   "artista": "Johnny Burnette",
+   "duda": "¿Versión de Johnny Burnette o de Ringo Starr? El último enlace es el de Ringo.",
+   "tabs": {
+    "t1": {
+     "nombre": "Acordes · Ultimate Guitar",
+     "url": "https://tabs.ultimate-guitar.com/tab/johnny-burnette/youre-sixteen-chords-655533"
+    },
+    "t2": {
+     "nombre": "Acordes · Songsterr",
+     "url": "https://www.songsterr.com/a/wsa/johnny-burnette-youre-sixteen-chords-s224801"
+    },
+    "t3": {
+     "nombre": "Acordes · Songsterr · versión Ringo Starr",
+     "url": "https://www.songsterr.com/a/wsa/ringo-starr-youre-sixteen-chords-s240697"
+    }
+   }
+  },
+  "c21": {
+   "titulo": "Ain’t no sunshine",
+   "artista": "Bill Withers",
+   "tabs": {
+    "t1": {
+     "nombre": "Acordes · Ultimate Guitar",
+     "url": "https://tabs.ultimate-guitar.com/tab/bill-withers/aint-no-sunshine-chords-468744"
+    },
+    "t2": {
+     "nombre": "Tablatura · Ultimate Guitar",
+     "url": "https://tabs.ultimate-guitar.com/tab/bill-withers/aint-no-sunshine-tabs-951361"
+    },
+    "t3": {
+     "nombre": "Acordes · Songsterr",
+     "url": "https://www.songsterr.com/a/wsa/bill-withers-aint-no-sunshine-chords-s26737"
+    }
+   }
+  },
+  "c22": {
+   "titulo": "Waterloo",
+   "artista": "ABBA",
+   "duda": "Supongo la de ABBA; Stonewall Jackson tiene otra canción country con este título.",
+   "tabs": {
+    "t1": {
+     "nombre": "Acordes · Ultimate Guitar",
+     "url": "https://tabs.ultimate-guitar.com/tab/abba/waterloo-chords-33891"
+    },
+    "t2": {
+     "nombre": "Acordes · Songsterr",
+     "url": "https://www.songsterr.com/a/wsa/abba-waterloo-chords-s30750"
+    },
+    "t3": {
+     "nombre": "Bajo · Ultimate Guitar",
+     "url": "https://tabs.ultimate-guitar.com/tab/abba/waterloo-bass-854197"
+    }
+   }
+  },
+  "c23": {
+   "titulo": "Suspicious minds",
+   "artista": "Elvis Presley",
+   "tabs": {
+    "t1": {
+     "nombre": "Acordes · Ultimate Guitar",
+     "url": "https://tabs.ultimate-guitar.com/tab/elvis-presley/suspicious-minds-chords-79701"
+    },
+    "t2": {
+     "nombre": "Tablatura · Ultimate Guitar",
+     "url": "https://tabs.ultimate-guitar.com/tab/elvis-presley/suspicious-minds-tabs-1722330"
+    },
+    "t3": {
+     "nombre": "Acordes · Songsterr",
+     "url": "https://www.songsterr.com/a/wsa/elvis-presley-suspicious-minds-chords-s15291"
+    }
+   }
+  },
+  "c24": {
+   "titulo": "I get around",
+   "artista": "The Beach Boys",
+   "tabs": {
+    "t1": {
+     "nombre": "Acordes · Ultimate Guitar",
+     "url": "https://tabs.ultimate-guitar.com/tab/the-beach-boys/i-get-around-chords-16778"
+    },
+    "t2": {
+     "nombre": "Tablatura · Ultimate Guitar",
+     "url": "https://tabs.ultimate-guitar.com/tab/the-beach-boys/i-get-around-tabs-60620"
+    },
+    "t3": {
+     "nombre": "Acordes · Songsterr",
+     "url": "https://www.songsterr.com/a/wsa/beach-boys-i-get-around-chords-s22192"
+    }
+   }
+  },
+  "c25": {
+   "titulo": "Paint it black",
+   "artista": "The Rolling Stones",
+   "tabs": {
+    "t1": {
+     "nombre": "Acordes · Ultimate Guitar",
+     "url": "https://tabs.ultimate-guitar.com/tab/the-rolling-stones/paint-it-black-chords-606572"
+    },
+    "t2": {
+     "nombre": "Tablatura · Ultimate Guitar",
+     "url": "https://tabs.ultimate-guitar.com/tab/the-rolling-stones/paint-it-black-tabs-4035"
+    },
+    "t3": {
+     "nombre": "Acordes · Songsterr",
+     "url": "https://www.songsterr.com/a/wsa/rolling-stones-paint-it-black-chords-s5"
+    }
+   }
+  },
+  "c26": {
+   "titulo": "Twistin’ the night away",
+   "artista": "Sam Cooke",
+   "tabs": {
+    "t1": {
+     "nombre": "Acordes · Ultimate Guitar",
+     "url": "https://tabs.ultimate-guitar.com/tab/sam-cooke/twistin-the-night-away-chords-258829"
+    },
+    "t2": {
+     "nombre": "Acordes · Songsterr",
+     "url": "https://www.songsterr.com/a/wsa/sam-cooke-twistin-the-night-away-chords-s243624"
+    },
+    "t3": {
+     "nombre": "Bajo · Songsterr",
+     "url": "https://www.songsterr.com/a/wsa/sam-cooke-twistin-the-night-away-bass-tab-s395741t0"
+    }
+   }
+  },
+  "c27": {
+   "titulo": "You can’t do that",
+   "artista": "The Beatles",
+   "tabs": {
+    "t1": {
+     "nombre": "Acordes · Ultimate Guitar",
+     "url": "https://tabs.ultimate-guitar.com/tab/the-beatles/you-cant-do-that-chords-17395"
+    },
+    "t2": {
+     "nombre": "Tablatura · Ultimate Guitar",
+     "url": "https://tabs.ultimate-guitar.com/tab/the-beatles/you-cant-do-that-tabs-22550"
+    },
+    "t3": {
+     "nombre": "Acordes · Songsterr",
+     "url": "https://www.songsterr.com/a/wsa/beatles-you-cant-do-that-chords-s31805"
+    }
+   }
+  },
+  "c28": {
+   "titulo": "Blue Hotel",
+   "artista": "Chris Isaak",
+   "tabs": {
+    "t1": {
+     "nombre": "Acordes · Ultimate Guitar",
+     "url": "https://tabs.ultimate-guitar.com/tab/chris-isaak/blue-hotel-chords-11027"
+    },
+    "t2": {
+     "nombre": "Tablatura · Ultimate Guitar",
+     "url": "https://tabs.ultimate-guitar.com/tab/chris-isaak/blue-hotel-tabs-1042261"
+    },
+    "t3": {
+     "nombre": "Acordes · Songsterr",
+     "url": "https://www.songsterr.com/a/wsa/chris-isaak-blue-hotel-chords-s10014"
+    }
+   }
+  },
+  "c29": {
+   "titulo": "Blue moon of Kentucky",
+   "artista": "Elvis Presley",
+   "duda": "Supongo la versión rápida de Elvis, no el original de Bill Monroe.",
+   "tabs": {
+    "t1": {
+     "nombre": "Acordes · Ultimate Guitar",
+     "url": "https://tabs.ultimate-guitar.com/tab/elvis-presley/blue-moon-of-kentucky-chords-150574"
+    },
+    "t2": {
+     "nombre": "Acordes · Songsterr",
+     "url": "https://www.songsterr.com/a/wsa/elvis-presley-blue-moon-of-kentucky-chords-s192233"
+    }
+   }
+  },
+  "c30": {
+   "titulo": "Folsom Prison Blues",
+   "artista": "Johnny Cash",
+   "tabs": {
+    "t1": {
+     "nombre": "Acordes · Ultimate Guitar",
+     "url": "https://tabs.ultimate-guitar.com/tab/johnny-cash/folsom-prison-blues-chords-202632"
+    },
+    "t2": {
+     "nombre": "Acordes · Songsterr",
+     "url": "https://www.songsterr.com/a/wsa/johnny-cash-folsom-prison-blues-chords-s61250"
+    }
+   }
+  },
+  "c31": {
+   "titulo": "Handle with care",
+   "artista": "Traveling Wilburys",
+   "tabs": {
+    "t1": {
+     "nombre": "Acordes · Ultimate Guitar",
+     "url": "https://tabs.ultimate-guitar.com/tab/traveling-wilburys/handle-with-care-chords-350538"
+    },
+    "t2": {
+     "nombre": "Tablatura · Ultimate Guitar",
+     "url": "https://tabs.ultimate-guitar.com/tab/traveling-wilburys/handle-with-care-tabs-58322"
+    },
+    "t3": {
+     "nombre": "Acordes · Songsterr",
+     "url": "https://www.songsterr.com/a/wsa/traveling-wilburys-handle-with-care-chords-s2437"
+    }
+   }
+  },
+  "c32": {
+   "titulo": "I saw the light",
+   "artista": "Hank Williams",
+   "duda": "Supongo la de Hank Williams; Todd Rundgren tiene otra canción con el mismo título.",
+   "tabs": {
+    "t1": {
+     "nombre": "Acordes · Ultimate Guitar",
+     "url": "https://tabs.ultimate-guitar.com/tab/hank-williams/i-saw-the-light-chords-873754"
+    },
+    "t2": {
+     "nombre": "Tablatura · Ultimate Guitar",
+     "url": "https://tabs.ultimate-guitar.com/tab/hank-williams/i-saw-the-light-tabs-775334"
+    }
+   }
+  },
+  "c33": {
+   "titulo": "Love potion nº 9",
+   "artista": "The Searchers",
+   "tabs": {
+    "t1": {
+     "nombre": "Acordes · Ultimate Guitar",
+     "url": "https://tabs.ultimate-guitar.com/tab/the-searchers/love-potion-no-9-chords-84687"
+    },
+    "t2": {
+     "nombre": "Acordes · Songsterr",
+     "url": "https://www.songsterr.com/a/wsa/searchers-love-potion-no-9-chords-s245069"
+    },
+    "t3": {
+     "nombre": "Acordes · Ultimate Guitar · versión The Clovers",
+     "url": "https://tabs.ultimate-guitar.com/tab/the-clovers/love-potion-no-9-chords-867288"
+    }
+   }
+  },
+  "c34": {
+   "titulo": "Nowhere man",
+   "artista": "The Beatles",
+   "tabs": {
+    "t1": {
+     "nombre": "Acordes · Ultimate Guitar",
+     "url": "https://tabs.ultimate-guitar.com/tab/the-beatles/nowhere-man-chords-694427"
+    },
+    "t2": {
+     "nombre": "Tablatura · Ultimate Guitar",
+     "url": "https://tabs.ultimate-guitar.com/tab/the-beatles/nowhere-man-tabs-98825"
+    },
+    "t3": {
+     "nombre": "Acordes · Songsterr",
+     "url": "https://www.songsterr.com/a/wsa/beatles-nowhere-man-chords-s26418"
+    }
+   }
+  },
+  "c35": {
+   "titulo": "Poison Ivy",
+   "artista": "The Coasters",
+   "tabs": {
+    "t1": {
+     "nombre": "Acordes · Ultimate Guitar",
+     "url": "https://tabs.ultimate-guitar.com/tab/the-coasters/poison-ivy-chords-64851"
+    },
+    "t2": {
+     "nombre": "Tablatura · Ultimate Guitar",
+     "url": "https://tabs.ultimate-guitar.com/tab/the-coasters/poison-ivy-tabs-757865"
+    },
+    "t3": {
+     "nombre": "Acordes · Songsterr",
+     "url": "https://www.songsterr.com/a/wsa/coasters-poison-ivy-chords-s175287"
+    }
+   }
+  },
+  "c36": {
+   "titulo": "We gotta get out of this place",
+   "artista": "The Animals",
+   "tabs": {
+    "t1": {
+     "nombre": "Acordes · Ultimate Guitar",
+     "url": "https://tabs.ultimate-guitar.com/tab/the-animals/weve-gotta-get-out-of-this-place-chords-1024662"
+    },
+    "t2": {
+     "nombre": "Tablatura · Ultimate Guitar",
+     "url": "https://tabs.ultimate-guitar.com/tab/the-animals/weve-gotta-get-out-of-this-place-tabs-59631"
+    },
+    "t3": {
+     "nombre": "Acordes · Songsterr",
+     "url": "https://www.songsterr.com/a/wsa/animals-we-gotta-get-out-of-this-place-chords-s24090"
+    }
+   }
+  },
+  "c37": {
+   "titulo": "Sunny afternoon",
+   "artista": "The Kinks",
+   "tabs": {
+    "t1": {
+     "nombre": "Acordes · Ultimate Guitar",
+     "url": "https://tabs.ultimate-guitar.com/tab/the-kinks/sunny-afternoon-chords-10219"
+    },
+    "t2": {
+     "nombre": "Tablatura · Ultimate Guitar",
+     "url": "https://tabs.ultimate-guitar.com/tab/the-kinks/sunny-afternoon-guitar-pro-268970"
+    },
+    "t3": {
+     "nombre": "Tablatura · Songsterr",
+     "url": "https://www.songsterr.com/a/wsa/kinks-sunny-afternoon-tab-s10822"
+    }
+   }
+  },
+  "c38": {
+   "titulo": "A town called malice",
+   "artista": "The Jam",
+   "tabs": {
+    "t1": {
+     "nombre": "Acordes · Ultimate Guitar",
+     "url": "https://tabs.ultimate-guitar.com/tab/the-jam/town-called-malice-chords-71870"
+    },
+    "t2": {
+     "nombre": "Tablatura · Ultimate Guitar",
+     "url": "https://tabs.ultimate-guitar.com/tab/the-jam/town-called-malice-tabs-182610"
+    },
+    "t3": {
+     "nombre": "Acordes · Songsterr",
+     "url": "https://www.songsterr.com/a/wsa/jam-town-called-malice-chords-s10495"
+    }
+   }
+  },
+  "c39": {
+   "titulo": "Burning Love",
+   "artista": "Elvis Presley",
+   "tabs": {
+    "t1": {
+     "nombre": "Acordes · Ultimate Guitar",
+     "url": "https://tabs.ultimate-guitar.com/tab/elvis-presley/burning-love-chords-79685"
+    },
+    "t2": {
+     "nombre": "Tablatura · Ultimate Guitar",
+     "url": "https://tabs.ultimate-guitar.com/tab/elvis-presley/burning-love-tabs-929337"
+    },
+    "t3": {
+     "nombre": "Acordes · Songsterr",
+     "url": "https://www.songsterr.com/a/wsa/elvis-presley-burning-love-chords-s33967"
+    }
+   }
+  },
+  "c40": {
+   "titulo": "Bus Stop",
+   "artista": "The Hollies",
+   "tabs": {
+    "t1": {
+     "nombre": "Acordes · Ultimate Guitar",
+     "url": "https://tabs.ultimate-guitar.com/tab/the-hollies/bus-stop-chords-647739"
+    },
+    "t2": {
+     "nombre": "Tablatura · Ultimate Guitar",
+     "url": "https://tabs.ultimate-guitar.com/tab/the-hollies/bus-stop-tabs-774370"
+    },
+    "t3": {
+     "nombre": "Acordes · Songsterr",
+     "url": "https://www.songsterr.com/a/wsa/hollies-bus-stop-chords-s197615"
+    }
+   }
+  },
+  "c41": {
+   "titulo": "Day tripper",
+   "artista": "The Beatles",
+   "tabs": {
+    "t1": {
+     "nombre": "Acordes · Ultimate Guitar",
+     "url": "https://tabs.ultimate-guitar.com/tab/the-beatles/day-tripper-chords-116557"
+    },
+    "t2": {
+     "nombre": "Tablatura · Ultimate Guitar",
+     "url": "https://tabs.ultimate-guitar.com/tab/the-beatles/day-tripper-tabs-21611"
+    },
+    "t3": {
+     "nombre": "Acordes · Songsterr",
+     "url": "https://www.songsterr.com/a/wsa/beatles-day-tripper-chords-s354"
+    }
+   }
+  },
+  "c42": {
+   "titulo": "I’m a loser",
+   "artista": "The Beatles",
+   "tabs": {
+    "t1": {
+     "nombre": "Acordes · Ultimate Guitar",
+     "url": "https://tabs.ultimate-guitar.com/tab/the-beatles/im-a-loser-chords-744323"
+    },
+    "t2": {
+     "nombre": "Tablatura · Ultimate Guitar",
+     "url": "https://tabs.ultimate-guitar.com/tab/the-beatles/im-a-loser-tabs-1714192"
+    },
+    "t3": {
+     "nombre": "Acordes · Songsterr",
+     "url": "https://www.songsterr.com/a/wsa/beatles-im-a-loser-chords-s26444"
+    }
+   }
+  },
+  "c43": {
+   "titulo": "If I could only be sure",
+   "artista": "Nolan Porter",
+   "duda": "¿Versión de Nolan Porter o de Paul Weller? Solo he encontrado acordes automáticos.",
+   "tabs": {
+    "t1": {
+     "nombre": "Tablatura · ChordU (automático)",
+     "url": "https://chordu.com/chords-tabs-nolan-porter-if-i-could-only-be-sure-id_D5VAt9bh_yE"
+    }
+   }
+  },
+  "c44": {
+   "titulo": "Needles and pins",
+   "artista": "The Searchers",
+   "duda": "¿Versión de The Searchers o de Ramones? El último enlace es el de Ramones.",
+   "tabs": {
+    "t1": {
+     "nombre": "Acordes · Ultimate Guitar",
+     "url": "https://tabs.ultimate-guitar.com/tab/the-searchers/needles-and-pins-chords-967413"
+    },
+    "t2": {
+     "nombre": "Tablatura · Ultimate Guitar",
+     "url": "https://tabs.ultimate-guitar.com/tab/the-searchers/needles-and-pins-tabs-84688"
+    },
+    "t3": {
+     "nombre": "Acordes · Ultimate Guitar · versión Ramones",
+     "url": "https://tabs.ultimate-guitar.com/tab/ramones/needles-and-pins-chords-81264"
+    }
+   }
+  },
+  "c45": {
+   "titulo": "Peace, love & understanding",
+   "artista": "Elvis Costello & The Attractions",
+   "tabs": {
+    "t1": {
+     "nombre": "Acordes · Ultimate Guitar",
+     "url": "https://tabs.ultimate-guitar.com/tab/elvis-costello-the-attractions/whats-so-funny-bout-peace-love-and-understanding-chords-63948"
+    },
+    "t2": {
+     "nombre": "Acordes · Songsterr",
+     "url": "https://www.songsterr.com/a/wsa/elvis-costello-whats-so-funny-chords-s183553"
+    },
+    "t3": {
+     "nombre": "Acordes · Ultimate Guitar · versión Nick Lowe",
+     "url": "https://tabs.ultimate-guitar.com/tab/nick-lowe/whats-so-funny-bout-peace-love-and-understanding-chords-1145407"
+    }
+   }
+  },
+  "c46": {
+   "titulo": "Proud Mary",
+   "artista": "Creedence Clearwater Revival",
+   "duda": "Supongo la de Creedence, no la de Ike & Tina Turner.",
+   "tabs": {
+    "t1": {
+     "nombre": "Acordes · Ultimate Guitar",
+     "url": "https://tabs.ultimate-guitar.com/tab/creedence-clearwater-revival/proud-mary-chords-64067"
+    },
+    "t2": {
+     "nombre": "Tablatura · Ultimate Guitar",
+     "url": "https://tabs.ultimate-guitar.com/tab/creedence-clearwater-revival/proud-mary-tabs-53276"
+    },
+    "t3": {
+     "nombre": "Acordes · Songsterr",
+     "url": "https://www.songsterr.com/a/wsa/creedence-clearwater-revival-proud-mary-chords-s23318"
+    }
+   }
+  },
+  "c47": {
+   "titulo": "Rumble/Children of the revolution",
+   "artista": "Link Wray / T. Rex",
+   "tabs": {
+    "t1": {
+     "nombre": "Rumble · Tablatura · Ultimate Guitar",
+     "url": "https://tabs.ultimate-guitar.com/tab/link-wray-his-ray-men/rumble-tabs-138063"
+    },
+    "t2": {
+     "nombre": "Rumble · Acordes · Ultimate Guitar",
+     "url": "https://tabs.ultimate-guitar.com/tab/link-wray-his-ray-men/rumble-chords-1051753"
+    },
+    "t3": {
+     "nombre": "Children of the revolution · Acordes · Ultimate Guitar",
+     "url": "https://tabs.ultimate-guitar.com/tab/t-rex/children-of-the-revolution-chords-163204"
+    },
+    "t4": {
+     "nombre": "Children of the revolution · Tablatura · Ultimate Guitar",
+     "url": "https://tabs.ultimate-guitar.com/tab/t-rex/children-of-the-revolution-tabs-212308"
+    }
+   }
+  },
+  "c48": {
+   "titulo": "Starting Over",
+   "artista": "John Lennon",
+   "tabs": {
+    "t1": {
+     "nombre": "Acordes · Ultimate Guitar",
+     "url": "https://tabs.ultimate-guitar.com/tab/john-lennon/just-like-starting-over-chords-156779"
+    },
+    "t2": {
+     "nombre": "Tablatura · Ultimate Guitar",
+     "url": "https://tabs.ultimate-guitar.com/tab/john-lennon/just-like-starting-over-guitar-pro-2035830"
+    },
+    "t3": {
+     "nombre": "Acordes · Songsterr",
+     "url": "https://www.songsterr.com/a/wsa/john-lennon-just-like-starting-over-chords-s11882"
+    }
+   }
+  },
+  "c49": {
+   "titulo": "Sweet home Chicago",
+   "artista": "The Blues Brothers",
+   "duda": "Supongo la de The Blues Brothers. El último enlace es el original de Robert Johnson.",
+   "tabs": {
+    "t1": {
+     "nombre": "Acordes · Ultimate Guitar",
+     "url": "https://tabs.ultimate-guitar.com/tab/the-blues-brothers/sweet-home-chicago-chords-482208"
+    },
+    "t2": {
+     "nombre": "Tablatura · Ultimate Guitar",
+     "url": "https://tabs.ultimate-guitar.com/tab/the-blues-brothers/sweet-home-chicago-tabs-1044299"
+    },
+    "t3": {
+     "nombre": "Acordes · Songsterr",
+     "url": "https://www.songsterr.com/a/wsa/blues-brothers-sweet-home-chicago-chords-s89769"
+    },
+    "t4": {
+     "nombre": "Tablatura · Ultimate Guitar · versión Robert Johnson",
+     "url": "https://tabs.ultimate-guitar.com/tab/robert-johnson/sweet-home-chicago-tabs-72547"
+    }
+   }
+  },
+  "c50": {
+   "titulo": "Things we said today",
+   "artista": "The Beatles",
+   "tabs": {
+    "t1": {
+     "nombre": "Acordes · Ultimate Guitar",
+     "url": "https://tabs.ultimate-guitar.com/tab/the-beatles/things-we-said-today-chords-274991"
+    },
+    "t2": {
+     "nombre": "Tablatura · Ultimate Guitar",
+     "url": "https://tabs.ultimate-guitar.com/tab/the-beatles/things-we-said-today-tabs-111017"
+    },
+    "t3": {
+     "nombre": "Acordes · Songsterr",
+     "url": "https://www.songsterr.com/a/wsa/beatles-things-we-said-today-chords-s31811"
+    }
+   }
+  },
+  "c51": {
+   "titulo": "Boys don’t cry",
+   "artista": "The Cure",
+   "tabs": {
+    "t1": {
+     "nombre": "Acordes · Ultimate Guitar",
+     "url": "https://tabs.ultimate-guitar.com/tab/the-cure/boys-dont-cry-chords-40525"
+    },
+    "t2": {
+     "nombre": "Tablatura · Ultimate Guitar",
+     "url": "https://tabs.ultimate-guitar.com/tab/the-cure/boys-dont-cry-tabs-196724"
+    },
+    "t3": {
+     "nombre": "Acordes · Songsterr",
+     "url": "https://www.songsterr.com/a/wsa/cure-boys-dont-cry-chords-s92"
+    }
+   }
+  },
+  "c52": {
+   "titulo": "Cruel to be kind",
+   "artista": "Nick Lowe",
+   "tabs": {
+    "t1": {
+     "nombre": "Acordes · Ultimate Guitar",
+     "url": "https://tabs.ultimate-guitar.com/tab/nick-lowe/cruel-to-be-kind-chords-74463"
+    },
+    "t2": {
+     "nombre": "Tablatura · Ultimate Guitar",
+     "url": "https://tabs.ultimate-guitar.com/tab/nick-lowe/cruel-to-be-kind-tabs-1745758"
+    },
+    "t3": {
+     "nombre": "Acordes · Songsterr",
+     "url": "https://www.songsterr.com/a/wsa/nick-lowe-cruel-to-be-kind-chords-s230738"
+    }
+   }
+  },
+  "c53": {
+   "titulo": "I’ll get you",
+   "artista": "The Beatles",
+   "tabs": {
+    "t1": {
+     "nombre": "Acordes · Ultimate Guitar",
+     "url": "https://tabs.ultimate-guitar.com/tab/the-beatles/ill-get-you-chords-749130"
+    },
+    "t2": {
+     "nombre": "Tablatura · Ultimate Guitar",
+     "url": "https://tabs.ultimate-guitar.com/tab/the-beatles/ill-get-you-tabs-114323"
+    },
+    "t3": {
+     "nombre": "Acordes · Songsterr",
+     "url": "https://www.songsterr.com/a/wsa/beatles-ill-get-you-chords-s2619"
+    }
+   }
+  },
+  "c54": {
+   "titulo": "Only the lonely",
+   "artista": "Roy Orbison",
+   "tabs": {
+    "t1": {
+     "nombre": "Acordes · Ultimate Guitar",
+     "url": "https://tabs.ultimate-guitar.com/tab/roy-orbison/only-the-lonely-know-the-way-i-feel-chords-78798"
+    },
+    "t2": {
+     "nombre": "Tablatura · Ultimate Guitar",
+     "url": "https://tabs.ultimate-guitar.com/tab/roy-orbison/only-the-lonely-know-the-way-i-feel-tabs-3978505"
+    },
+    "t3": {
+     "nombre": "Acordes · Songsterr",
+     "url": "https://www.songsterr.com/a/wsa/roy-orbison-only-the-lonely-chords-s15567"
+    }
+   }
+  },
+  "c55": {
+   "titulo": "That will be the day",
+   "artista": "Buddy Holly & The Crickets",
+   "tabs": {
+    "t1": {
+     "nombre": "Acordes · Ultimate Guitar",
+     "url": "https://tabs.ultimate-guitar.com/tab/buddy-holly/thatll-be-the-day-chords-61398"
+    },
+    "t2": {
+     "nombre": "Tablatura · Ultimate Guitar",
+     "url": "https://tabs.ultimate-guitar.com/tab/buddy-holly/thatll-be-the-day-tabs-61384"
+    },
+    "t3": {
+     "nombre": "Acordes · Songsterr",
+     "url": "https://www.songsterr.com/a/wsa/buddy-holly-thatll-be-the-day-chords-s8722"
+    }
+   }
+  },
+  "c56": {
+   "titulo": "Wonderful world",
+   "artista": "Sam Cooke",
+   "duda": "Supongo la de Sam Cooke, no \"What a Wonderful World\" de Louis Armstrong.",
+   "tabs": {
+    "t1": {
+     "nombre": "Acordes · Ultimate Guitar",
+     "url": "https://tabs.ultimate-guitar.com/tab/sam-cooke/wonderful-world-chords-258832"
+    },
+    "t2": {
+     "nombre": "Acordes · Songsterr",
+     "url": "https://www.songsterr.com/a/wsa/sam-cooke-wonderful-world-chords-s243637"
+    }
+   }
+  },
+  "c57": {
+   "titulo": "Walk dont run",
+   "artista": "The Ventures",
+   "tabs": {
+    "t1": {
+     "nombre": "Tablatura · Ultimate Guitar",
+     "url": "https://tabs.ultimate-guitar.com/tab/the-ventures/walk-dont-run-guitar-pro-998947"
+    },
+    "t2": {
+     "nombre": "Acordes · Ultimate Guitar",
+     "url": "https://tabs.ultimate-guitar.com/tab/the-ventures/walk-dont-run-chords-2771482"
+    },
+    "t3": {
+     "nombre": "Bajo · Songsterr",
+     "url": "https://www.songsterr.com/a/wsa/the-ventures-walk-dont-run-tab-s23896t2"
+    }
+   }
+  },
+  "c58": {
+   "titulo": "Be Bop A Lula",
+   "artista": "Gene Vincent",
+   "tabs": {
+    "t1": {
+     "nombre": "Acordes · Ultimate Guitar",
+     "url": "https://tabs.ultimate-guitar.com/tab/gene-vincent/be-bop-a-lula-chords-116918"
+    },
+    "t2": {
+     "nombre": "Tablatura · Ultimate Guitar",
+     "url": "https://tabs.ultimate-guitar.com/tab/gene-vincent/be-bop-a-lula-tabs-1713585"
+    },
+    "t3": {
+     "nombre": "Acordes · Songsterr",
+     "url": "https://www.songsterr.com/a/wsa/gene-vincent-be-bop-a-lula-chords-s21208"
+    }
+   }
+  },
+  "c59": {
+   "titulo": "Have love will travel",
+   "artista": "The Sonics",
+   "tabs": {
+    "t1": {
+     "nombre": "Acordes · Ultimate Guitar",
+     "url": "https://tabs.ultimate-guitar.com/tab/the-sonics/have-love-will-travel-chords-4965229"
+    },
+    "t2": {
+     "nombre": "Tablatura · Ultimate Guitar",
+     "url": "https://tabs.ultimate-guitar.com/tab/the-sonics/have-love-will-travel-tabs-269297"
+    },
+    "t3": {
+     "nombre": "Bajo · Ultimate Guitar",
+     "url": "https://tabs.ultimate-guitar.com/tab/the-sonics/have-love-will-travel-bass-206488"
+    }
+   }
+  },
+  "c60": {
+   "titulo": "The letter",
+   "artista": "The Box Tops",
+   "tabs": {
+    "t1": {
+     "nombre": "Acordes · Ultimate Guitar",
+     "url": "https://tabs.ultimate-guitar.com/tab/the-box-tops/the-letter-chords-165348"
+    },
+    "t2": {
+     "nombre": "Tablatura · Ultimate Guitar",
+     "url": "https://tabs.ultimate-guitar.com/tab/the-box-tops/the-letter-tabs-1702098"
+    },
+    "t3": {
+     "nombre": "Acordes · Songsterr",
+     "url": "https://www.songsterr.com/a/wsa/box-tops-the-letter-chords-s3482"
+    }
+   }
+  },
+  "c61": {
+   "titulo": "Don’t worry baby",
+   "artista": "The Beach Boys",
+   "tabs": {
+    "t1": {
+     "nombre": "Acordes · Ultimate Guitar",
+     "url": "https://tabs.ultimate-guitar.com/tab/the-beach-boys/dont-worry-baby-chords-16769"
+    },
+    "t2": {
+     "nombre": "Tablatura · Ultimate Guitar",
+     "url": "https://tabs.ultimate-guitar.com/tab/the-beach-boys/dont-worry-baby-tabs-96321"
+    },
+    "t3": {
+     "nombre": "Acordes · Songsterr",
+     "url": "https://www.songsterr.com/a/wsa/beach-boys-dont-worry-baby-chords-s62399"
+    }
+   }
+  },
+  "c62": {
+   "titulo": "A girl like you",
+   "artista": "Edwyn Collins",
+   "duda": "Supongo la de Edwyn Collins; The Smithereens tiene otra canción con este título (último enlace).",
+   "tabs": {
+    "t1": {
+     "nombre": "Acordes · Ultimate Guitar",
+     "url": "https://tabs.ultimate-guitar.com/tab/edwyn-collins/a-girl-like-you-chords-65044"
+    },
+    "t2": {
+     "nombre": "Tablatura · Ultimate Guitar",
+     "url": "https://tabs.ultimate-guitar.com/tab/edwyn-collins/a-girl-like-you-tabs-264025"
+    },
+    "t3": {
+     "nombre": "Acordes · Ultimate Guitar · versión The Smithereens",
+     "url": "https://tabs.ultimate-guitar.com/tab/the-smithereens/a-girl-like-you-chords-1710771"
+    }
+   }
+  },
+  "c63": {
+   "titulo": "Apache",
+   "artista": "The Shadows",
+   "tabs": {
+    "t1": {
+     "nombre": "Tablatura · Ultimate Guitar",
+     "url": "https://tabs.ultimate-guitar.com/tab/the-shadows/apache-tabs-55492"
+    },
+    "t2": {
+     "nombre": "Acordes · Ultimate Guitar",
+     "url": "https://tabs.ultimate-guitar.com/tab/the-shadows/apache-chords-317476"
+    },
+    "t3": {
+     "nombre": "Acordes · Songsterr",
+     "url": "https://www.songsterr.com/a/wsa/shadows-apache-chords-s17298"
+    }
+   }
+  },
+  "c64": {
+   "titulo": "Bad moon rising",
+   "artista": "Creedence Clearwater Revival",
+   "tabs": {
+    "t1": {
+     "nombre": "Acordes · Ultimate Guitar",
+     "url": "https://tabs.ultimate-guitar.com/tab/creedence-clearwater-revival/bad-moon-rising-chords-15892"
+    },
+    "t2": {
+     "nombre": "Tablatura · Ultimate Guitar",
+     "url": "https://tabs.ultimate-guitar.com/tab/creedence-clearwater-revival/bad-moon-rising-tabs-53934"
+    },
+    "t3": {
+     "nombre": "Acordes · Songsterr",
+     "url": "https://www.songsterr.com/a/wsa/creedence-clearwater-revival-bad-moon-rising-chords-s4232"
+    }
+   }
+  },
+  "c65": {
+   "titulo": "Bad time",
+   "artista": "Grand Funk Railroad",
+   "duda": "¿Versión de Grand Funk Railroad o de The Jayhawks? El último enlace es el de The Jayhawks.",
+   "tabs": {
+    "t1": {
+     "nombre": "Acordes · Ultimate Guitar",
+     "url": "https://tabs.ultimate-guitar.com/tab/grand-funk-railroad/bad-time-chords-1021414"
+    },
+    "t2": {
+     "nombre": "Tablatura · Ultimate Guitar",
+     "url": "https://tabs.ultimate-guitar.com/tab/grand-funk-railroad/bad-time-tabs-355792"
+    },
+    "t3": {
+     "nombre": "Acordes · Ultimate Guitar · versión The Jayhawks",
+     "url": "https://tabs.ultimate-guitar.com/tab/the-jayhawks/bad-time-chords-72333"
+    }
+   }
+  },
+  "c66": {
+   "titulo": "Brown eyed girl",
+   "artista": "Van Morrison",
+   "tabs": {
+    "t1": {
+     "nombre": "Acordes · Ultimate Guitar",
+     "url": "https://tabs.ultimate-guitar.com/tab/van-morrison/brown-eyed-girl-chords-8332"
+    },
+    "t2": {
+     "nombre": "Tablatura · Ultimate Guitar",
+     "url": "https://tabs.ultimate-guitar.com/tab/van-morrison/brown-eyed-girl-tabs-97120"
+    }
+   }
+  },
+  "c67": {
+   "titulo": "Don’t bother me",
+   "artista": "The Beatles",
+   "tabs": {
+    "t1": {
+     "nombre": "Acordes · Ultimate Guitar",
+     "url": "https://tabs.ultimate-guitar.com/tab/the-beatles/dont-bother-me-chords-60695"
+    },
+    "t2": {
+     "nombre": "Tablatura · Ultimate Guitar",
+     "url": "https://tabs.ultimate-guitar.com/tab/the-beatles/dont-bother-me-tabs-107462"
+    },
+    "t3": {
+     "nombre": "Acordes · Songsterr",
+     "url": "https://www.songsterr.com/a/wsa/beatles-dont-bother-me-chords-s22762"
+    }
+   }
+  },
+  "c68": {
+   "titulo": "Easy",
+   "artista": "Commodores",
+   "duda": "¿Versión de Commodores o de Faith No More? Los enlaces son de la de Commodores.",
+   "tabs": {
+    "t1": {
+     "nombre": "Acordes · Ultimate Guitar",
+     "url": "https://tabs.ultimate-guitar.com/tab/commodores/easy-chords-829907"
+    },
+    "t2": {
+     "nombre": "Tablatura · Ultimate Guitar",
+     "url": "https://tabs.ultimate-guitar.com/tab/commodores/easy-tabs-3793670"
+    },
+    "t3": {
+     "nombre": "Acordes · Songsterr",
+     "url": "https://www.songsterr.com/a/wsa/commodores-easy-chords-s66884"
+    }
+   }
+  },
+  "c69": {
+   "titulo": "Heroes",
+   "artista": "David Bowie",
+   "tabs": {
+    "t1": {
+     "nombre": "Acordes · Ultimate Guitar",
+     "url": "https://tabs.ultimate-guitar.com/tab/david-bowie/heroes-chords-150414"
+    },
+    "t2": {
+     "nombre": "Tablatura · Ultimate Guitar",
+     "url": "https://tabs.ultimate-guitar.com/tab/david-bowie/heroes-tabs-399843"
+    },
+    "t3": {
+     "nombre": "Acordes · Songsterr",
+     "url": "https://www.songsterr.com/a/wsa/david-bowie-heroes-chords-s3291"
+    }
+   }
+  },
+  "c70": {
+   "titulo": "I can’t explain",
+   "artista": "The Who",
+   "tabs": {
+    "t1": {
+     "nombre": "Acordes · Ultimate Guitar",
+     "url": "https://tabs.ultimate-guitar.com/tab/the-who/i-cant-explain-chords-1043093"
+    },
+    "t2": {
+     "nombre": "Tablatura · Ultimate Guitar",
+     "url": "https://tabs.ultimate-guitar.com/tab/the-who/i-cant-explain-tabs-55780"
+    },
+    "t3": {
+     "nombre": "Acordes · Songsterr",
+     "url": "https://www.songsterr.com/a/wsa/who-i-cant-explain-chords-s21045"
+    }
+   }
+  },
+  "c71": {
+   "titulo": "I shall be released",
+   "artista": "The Band",
+   "duda": "¿Versión de The Band o de Bob Dylan? El último enlace es el de Dylan.",
+   "tabs": {
+    "t1": {
+     "nombre": "Acordes · Ultimate Guitar",
+     "url": "https://tabs.ultimate-guitar.com/tab/the-band/i-shall-be-released-chords-473385"
+    },
+    "t2": {
+     "nombre": "Acordes · Songsterr",
+     "url": "https://www.songsterr.com/a/wsa/band-i-shall-be-released-chords-s259742"
+    },
+    "t3": {
+     "nombre": "Acordes · Ultimate Guitar · versión Bob Dylan",
+     "url": "https://tabs.ultimate-guitar.com/tab/bob-dylan/i-shall-be-released-chords-14873"
+    }
+   }
+  },
+  "c72": {
+   "titulo": "I’ll be back",
+   "artista": "The Beatles",
+   "tabs": {
+    "t1": {
+     "nombre": "Acordes · Ultimate Guitar",
+     "url": "https://tabs.ultimate-guitar.com/tab/the-beatles/ill-be-back-chords-17291"
+    },
+    "t2": {
+     "nombre": "Tablatura · Ultimate Guitar",
+     "url": "https://tabs.ultimate-guitar.com/tab/the-beatles/ill-be-back-tabs-1714195"
+    },
+    "t3": {
+     "nombre": "Acordes · Songsterr",
+     "url": "https://www.songsterr.com/a/wsa/beatles-ill-be-back-chords-s22798"
+    }
+   }
+  },
+  "c73": {
+   "titulo": "I’ve just seen a face",
+   "artista": "The Beatles",
+   "tabs": {
+    "t1": {
+     "nombre": "Acordes · Ultimate Guitar",
+     "url": "https://tabs.ultimate-guitar.com/tab/the-beatles/ive-just-seen-a-face-chords-17424"
+    },
+    "t2": {
+     "nombre": "Tablatura · Ultimate Guitar",
+     "url": "https://tabs.ultimate-guitar.com/tab/the-beatles/ive-just-seen-a-face-tabs-110934"
+    },
+    "t3": {
+     "nombre": "Acordes · Songsterr",
+     "url": "https://www.songsterr.com/a/wsa/beatles-ive-just-seen-a-face-chords-s59157"
+    }
+   }
+  },
+  "c74": {
+   "titulo": "Leaving here",
+   "artista": "The Who",
+   "duda": "Original de Eddie Holland; la han hecho The Who, The Birds, Motörhead y Pearl Jam. ¿Cuál seguís? El último enlace es el de Pearl Jam.",
+   "tabs": {
+    "t1": {
+     "nombre": "Tablatura · Whotabs",
+     "url": "https://www.thewho.net/whotabs/leavinghere.txt"
+    },
+    "t2": {
+     "nombre": "Bajo · Whotabs",
+     "url": "https://www.thewho.net/whotabs/leavinghere-bass.txt"
+    },
+    "t3": {
+     "nombre": "Tablatura · Ultimate Guitar · versión Pearl Jam",
+     "url": "https://tabs.ultimate-guitar.com/tab/pearl-jam/leaving-here-tabs-79351"
+    }
+   }
+  },
+  "c75": {
+   "titulo": "No particular place to go",
+   "artista": "Chuck Berry",
+   "tabs": {
+    "t1": {
+     "nombre": "Acordes · Songsterr",
+     "url": "https://www.songsterr.com/a/wsa/chuck-berry-no-particular-place-to-go-chords-s2531"
+    },
+    "t2": {
+     "nombre": "Acordes · Ultimate Guitar",
+     "url": "https://pt.ultimate-guitar.com/tab/chuck-berry/no-particular-place-to-go-chords-16991"
+    },
+    "t3": {
+     "nombre": "Tablatura · Ultimate Guitar",
+     "url": "https://pt.ultimate-guitar.com/tab/chuck-berry/no-particular-place-to-go-tabs-419714"
+    }
+   }
+  },
+  "c76": {
+   "titulo": "On the road again",
+   "artista": "Canned Heat",
+   "duda": "Supongo la de Canned Heat; Willie Nelson tiene otra canción con este título (último enlace).",
+   "tabs": {
+    "t1": {
+     "nombre": "Acordes · Ultimate Guitar",
+     "url": "https://tabs.ultimate-guitar.com/tab/canned-heat/on-the-road-again-chords-877946"
+    },
+    "t2": {
+     "nombre": "Tablatura · Ultimate Guitar",
+     "url": "https://tabs.ultimate-guitar.com/tab/canned-heat/on-the-road-again-tabs-64361"
+    },
+    "t3": {
+     "nombre": "Acordes · Songsterr",
+     "url": "https://www.songsterr.com/a/wsa/canned-heat-on-the-road-again-chords-s27858"
+    },
+    "t4": {
+     "nombre": "Acordes · Ultimate Guitar · versión Willie Nelson",
+     "url": "https://tabs.ultimate-guitar.com/tab/willie-nelson/on-the-road-again-chords-77936"
+    }
+   }
+  },
+  "c77": {
+   "titulo": "One way or another",
+   "artista": "Blondie",
+   "tabs": {
+    "t1": {
+     "nombre": "Acordes · Ultimate Guitar",
+     "url": "https://tabs.ultimate-guitar.com/tab/blondie/one-way-or-another-chords-467678"
+    },
+    "t2": {
+     "nombre": "Tablatura · Ultimate Guitar",
+     "url": "https://tabs.ultimate-guitar.com/tab/blondie/one-way-or-another-tabs-272190"
+    },
+    "t3": {
+     "nombre": "Acordes · Songsterr",
+     "url": "https://www.songsterr.com/a/wsa/blondie-one-way-or-another-chords-s22628"
+    }
+   }
+  },
+  "c78": {
+   "titulo": "Play that funky music",
+   "artista": "Wild Cherry",
+   "tabs": {
+    "t1": {
+     "nombre": "Acordes · Ultimate Guitar",
+     "url": "https://tabs.ultimate-guitar.com/tab/wild-cherry/play-that-funky-music-chords-1397383"
+    },
+    "t2": {
+     "nombre": "Tablatura · Ultimate Guitar",
+     "url": "https://tabs.ultimate-guitar.com/tab/wild-cherry/play-that-funky-music-tabs-58037"
+    }
+   }
+  },
+  "c79": {
+   "titulo": "Playing Bogart",
+   "artista": "Any Trouble",
+   "duda": "¿Versión de Any Trouble o la original de 23 Jewels? Solo hay acordes automáticos.",
+   "tabs": {
+    "t1": {
+     "nombre": "Acordes · Chordify (automático)",
+     "url": "https://chordify.net/chords/any-trouble-songs/playing-bogart-chords"
+    },
+    "t2": {
+     "nombre": "Tablatura · ChordU (automático)",
+     "url": "https://chordu.com/chords-tabs-any-trouble-playing-bogart-id_95KYEoheL1E"
+    }
+   }
+  },
+  "c80": {
+   "titulo": "Psycho",
+   "artista": "The Sonics",
+   "duda": "Supongo la de The Sonics; hay otras canciones con este título.",
+   "tabs": {
+    "t1": {
+     "nombre": "Acordes · Ultimate Guitar",
+     "url": "https://tabs.ultimate-guitar.com/tab/the-sonics/psycho-chords-335947"
+    },
+    "t2": {
+     "nombre": "Tablatura · Ultimate Guitar",
+     "url": "https://tabs.ultimate-guitar.com/tab/the-sonics/psycho-tabs-608997"
+    },
+    "t3": {
+     "nombre": "Acordes · Songsterr",
+     "url": "https://www.songsterr.com/a/wsa/sonics-psycho-chords-s248646"
+    }
+   }
+  },
+  "c81": {
+   "titulo": "Sittin’ on the dock of the bay",
+   "artista": "Otis Redding",
+   "tabs": {
+    "t1": {
+     "nombre": "Acordes · Ultimate Guitar",
+     "url": "https://tabs.ultimate-guitar.com/tab/otis-redding/sittin-on-the-dock-of-the-bay-chords-81840"
+    },
+    "t2": {
+     "nombre": "Acordes · Songsterr",
+     "url": "https://www.songsterr.com/a/wsa/otis-redding-sittin-on-the-dock-of-the-bay-chords-s17070"
+    }
+   }
+  },
+  "c82": {
+   "titulo": "Someday, somewhere",
+   "artista": "Marshall Crenshaw",
+   "duda": "Creo que es \"Someday, Someway\" de Marshall Crenshaw, que también grabó Robert Gordon. Demis Roussos tiene una \"Someday, Somewhere\". Por confirmar.",
+   "tabs": {
+    "t1": {
+     "nombre": "Acordes · Ultimate Guitar",
+     "url": "https://tabs.ultimate-guitar.com/tab/marshall-crenshaw/someday-someway-chords-850172"
+    },
+    "t2": {
+     "nombre": "Tablatura · Ultimate Guitar",
+     "url": "https://tabs.ultimate-guitar.com/tab/marshall-crenshaw/someday-someway-tabs-1540369"
+    },
+    "t3": {
+     "nombre": "Acordes · Songsterr",
+     "url": "https://www.songsterr.com/a/wsa/marshall-crenshaw-someday-someway-chords-s217171"
+    }
+   }
+  },
+  "c83": {
+   "titulo": "Sorry Suzanne",
+   "artista": "The Hollies",
+   "tabs": {
+    "t1": {
+     "nombre": "Acordes · Ultimate Guitar (1)",
+     "url": "https://tabs.ultimate-guitar.com/tab/the-hollies/sorry-suzanne-chords-904447"
+    },
+    "t2": {
+     "nombre": "Acordes · Ultimate Guitar (2)",
+     "url": "https://tabs.ultimate-guitar.com/tab/the-hollies/sorry-suzanne-chords-1191425"
+    }
+   }
+  },
+  "c84": {
+   "titulo": "Space oddity",
+   "artista": "David Bowie",
+   "tabs": {
+    "t1": {
+     "nombre": "Acordes · Ultimate Guitar",
+     "url": "https://tabs.ultimate-guitar.com/tab/david-bowie/space-oddity-chords-105869"
+    },
+    "t2": {
+     "nombre": "Tablatura · Ultimate Guitar",
+     "url": "https://tabs.ultimate-guitar.com/tab/david-bowie/space-oddity-tabs-456034"
+    },
+    "t3": {
+     "nombre": "Acordes · Songsterr",
+     "url": "https://www.songsterr.com/a/wsa/david-bowie-space-oddity-chords-s365"
+    }
+   }
+  },
+  "c85": {
+   "titulo": "Summertime blues",
+   "artista": "Eddie Cochran",
+   "tabs": {
+    "t1": {
+     "nombre": "Acordes · Ultimate Guitar",
+     "url": "https://tabs.ultimate-guitar.com/tab/eddie-cochran/summertime-blues-chords-676964"
+    },
+    "t2": {
+     "nombre": "Tablatura · Ultimate Guitar",
+     "url": "https://tabs.ultimate-guitar.com/tab/eddie-cochran/summertime-blues-tabs-1408127"
+    },
+    "t3": {
+     "nombre": "Acordes · Songsterr",
+     "url": "https://www.songsterr.com/a/wsa/eddie-cochran-summertime-blues-chords-s4295"
+    }
+   }
+  },
+  "c86": {
+   "titulo": "Sunny",
+   "artista": "Bobby Hebb",
+   "tabs": {
+    "t1": {
+     "nombre": "Acordes · Ultimate Guitar",
+     "url": "https://tabs.ultimate-guitar.com/tab/bobby-hebb/sunny-chords-70791"
+    },
+    "t2": {
+     "nombre": "Acordes · Songsterr",
+     "url": "https://www.songsterr.com/a/wsa/bobby-hebb-sunny-chords-s27226"
+    },
+    "t3": {
+     "nombre": "Bajo · Ultimate Guitar",
+     "url": "https://tabs.ultimate-guitar.com/tab/bobby-hebb/sunny-bass-11545"
+    }
+   }
+  },
+  "c87": {
+   "titulo": "The boys are back in town",
+   "artista": "Thin Lizzy",
+   "tabs": {
+    "t1": {
+     "nombre": "Acordes · Ultimate Guitar",
+     "url": "https://tabs.ultimate-guitar.com/tab/thin-lizzy/the-boys-are-back-in-town-chords-86465"
+    },
+    "t2": {
+     "nombre": "Tablatura · Ultimate Guitar",
+     "url": "https://tabs.ultimate-guitar.com/tab/thin-lizzy/the-boys-are-back-in-town-tabs-86461"
+    },
+    "t3": {
+     "nombre": "Acordes · Songsterr",
+     "url": "https://www.songsterr.com/a/wsa/thin-lizzy-the-boys-are-back-in-town-chords-s19634"
+    }
+   }
+  },
+  "c88": {
+   "titulo": "The kids are alright",
+   "artista": "The Who",
+   "tabs": {
+    "t1": {
+     "nombre": "Acordes · Ultimate Guitar",
+     "url": "https://tabs.ultimate-guitar.com/tab/the-who/the-kids-are-alright-chords-88253"
+    },
+    "t2": {
+     "nombre": "Acordes · Songsterr",
+     "url": "https://www.songsterr.com/a/wsa/who-the-kids-are-alright-chords-s21009"
+    },
+    "t3": {
+     "nombre": "Bajo · Ultimate Guitar",
+     "url": "https://tabs.ultimate-guitar.com/tab/the-who/the-kids-are-alright-bass-351114"
+    }
+   }
+  },
+  "c89": {
+   "titulo": "The thrill is gone",
+   "artista": "B.B. King",
+   "tabs": {
+    "t1": {
+     "nombre": "Acordes · Ultimate Guitar",
+     "url": "https://tabs.ultimate-guitar.com/tab/b-b-king/the-thrill-is-gone-chords-712526"
+    },
+    "t2": {
+     "nombre": "Tablatura · Ultimate Guitar",
+     "url": "https://tabs.ultimate-guitar.com/tab/b-b-king/the-thrill-is-gone-tabs-206969"
+    },
+    "t3": {
+     "nombre": "Acordes · Songsterr",
+     "url": "https://www.songsterr.com/a/wsa/bb-king-the-thrill-is-gone-chords-s2316"
+    }
+   }
+  },
+  "c90": {
+   "titulo": "Turn turn turn",
+   "artista": "The Byrds",
+   "tabs": {
+    "t1": {
+     "nombre": "Acordes · Ultimate Guitar",
+     "url": "https://tabs.ultimate-guitar.com/tab/the-byrds/turn-turn-turn-to-everything-there-is-a-season-chords-1055233"
+    },
+    "t2": {
+     "nombre": "Tablatura · Ultimate Guitar",
+     "url": "https://tabs.ultimate-guitar.com/tab/the-byrds/turn-turn-turn-to-everything-there-is-a-season-tabs-62990"
+    },
+    "t3": {
+     "nombre": "Acordes · Songsterr",
+     "url": "https://www.songsterr.com/a/wsa/byrds-turn-turn-turn-chords-s61474"
+    }
+   }
+  },
+  "c91": {
+   "titulo": "Under my thumb",
+   "artista": "The Rolling Stones",
+   "tabs": {
+    "t1": {
+     "nombre": "Acordes · Ultimate Guitar",
+     "url": "https://tabs.ultimate-guitar.com/tab/the-rolling-stones/under-my-thumb-chords-4084"
+    },
+    "t2": {
+     "nombre": "Tablatura · Ultimate Guitar",
+     "url": "https://tabs.ultimate-guitar.com/tab/the-rolling-stones/under-my-thumb-tabs-81072"
+    },
+    "t3": {
+     "nombre": "Acordes · Songsterr",
+     "url": "https://www.songsterr.com/a/wsa/rolling-stones-under-my-thumb-chords-s17100"
+    }
+   }
+  },
+  "c92": {
+   "titulo": "Waterloo Sunset",
+   "artista": "The Kinks",
+   "tabs": {
+    "t1": {
+     "nombre": "Acordes · Ultimate Guitar",
+     "url": "https://tabs.ultimate-guitar.com/tab/the-kinks/waterloo-sunset-chords-10226"
+    },
+    "t2": {
+     "nombre": "Tablatura · Ultimate Guitar",
+     "url": "https://tabs.ultimate-guitar.com/tab/the-kinks/waterloo-sunset-tabs-146038"
+    },
+    "t3": {
+     "nombre": "Acordes · Songsterr",
+     "url": "https://www.songsterr.com/a/wsa/kinks-waterloo-sunset-chords-s60835"
+    }
+   }
+  },
+  "c93": {
+   "titulo": "Where have all the good times gone",
+   "artista": "The Kinks",
+   "tabs": {
+    "t1": {
+     "nombre": "Acordes · Ultimate Guitar",
+     "url": "https://tabs.ultimate-guitar.com/tab/the-kinks/where-have-all-the-good-times-gone-chords-1055882"
+    },
+    "t2": {
+     "nombre": "Acordes · Songsterr",
+     "url": "https://www.songsterr.com/a/wsa/kinks-where-have-all-the-good-times-gone-chords-s209940"
+    },
+    "t3": {
+     "nombre": "Tablatura · Songsterr",
+     "url": "https://www.songsterr.com/a/wsa/kinks-where-have-all-the-good-times-gone-tab-s209940"
+    }
+   }
+  },
+  "c94": {
+   "titulo": "Who’ll stop the rain",
+   "artista": "Creedence Clearwater Revival",
+   "tabs": {
+    "t1": {
+     "nombre": "Acordes · Ultimate Guitar",
+     "url": "https://tabs.ultimate-guitar.com/tab/creedence-clearwater-revival/wholl-stop-the-rain-chords-45704"
+    },
+    "t2": {
+     "nombre": "Tablatura · Ultimate Guitar",
+     "url": "https://tabs.ultimate-guitar.com/tab/creedence-clearwater-revival/wholl-stop-the-rain-tabs-672791"
+    },
+    "t3": {
+     "nombre": "Acordes · Songsterr",
+     "url": "https://www.songsterr.com/a/wsa/creedence-clearwater-revival-wholl-stop-the-rain-chords-s4322"
+    }
+   }
+  },
+  "c95": {
+   "titulo": "Wild horses",
+   "artista": "The Rolling Stones",
+   "tabs": {
+    "t1": {
+     "nombre": "Acordes · Ultimate Guitar",
+     "url": "https://tabs.ultimate-guitar.com/tab/the-rolling-stones/wild-horses-chords-4017"
+    },
+    "t2": {
+     "nombre": "Tablatura · Ultimate Guitar",
+     "url": "https://tabs.ultimate-guitar.com/tab/the-rolling-stones/wild-horses-tabs-4134949"
+    },
+    "t3": {
+     "nombre": "Acordes · Songsterr",
+     "url": "https://www.songsterr.com/a/wsa/rolling-stones-wild-horses-chords-s163"
+    }
+   }
+  },
+  "c96": {
+   "titulo": "You never can tell",
+   "artista": "Chuck Berry",
+   "tabs": {
+    "t1": {
+     "nombre": "Acordes · Songsterr",
+     "url": "https://www.songsterr.com/a/wsa/chuck-berry-you-never-can-tell-chords-s174657"
+    },
+    "t2": {
+     "nombre": "Bajo · Songsterr",
+     "url": "https://www.songsterr.com/a/wsa/chuck-berry-you-never-can-tell-bass-tab-s415253"
+    }
+   }
+  },
+  "c97": {
+   "titulo": "Ziggy Stardust",
+   "artista": "David Bowie",
+   "tabs": {
+    "t1": {
+     "nombre": "Acordes · Ultimate Guitar",
+     "url": "https://tabs.ultimate-guitar.com/tab/david-bowie/ziggy-stardust-chords-17031"
+    },
+    "t2": {
+     "nombre": "Tablatura · Ultimate Guitar",
+     "url": "https://tabs.ultimate-guitar.com/tab/david-bowie/ziggy-stardust-tabs-430588"
+    },
+    "t3": {
+     "nombre": "Acordes · Songsterr",
+     "url": "https://www.songsterr.com/a/wsa/david-bowie-ziggy-stardust-chords-s366"
+    }
+   }
+  }
+ }
+}
