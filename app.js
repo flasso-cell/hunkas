@@ -274,6 +274,7 @@ function abrir(id) {
     nTabs.replaceChildren(...(mejor ? [
       enlace(mejor, instrumento === 'letra' ? 'Ver letra' : esAcordes(mejor) ? `Ver acordes de ${que}` : `Ver tablatura de ${que}`, 'principal'),
       suyos.length > 1 && el('p', { className: 'otras' }, 'Otras opciones: ', suyos.filter(t => t !== mejor).map(t => enlace(t, t.nombre || new URL(t.u).hostname))),
+    ] : instrumento === 'letra' && c.instrumental ? [el('p', { className: 'suave' }, 'Es instrumental: no tiene letra.')
     ] : instrumento === 'letra' ? [
       // Sin enlace guardado se abre la búsqueda, para no quedarse sin letra en pleno ensayo.
       enlace({ u: `https://genius.com/search?q=${encodeURIComponent(`${c.titulo} ${c.artista || ''}`.trim())}` }, 'Buscar la letra', 'principal'),
