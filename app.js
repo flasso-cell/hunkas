@@ -78,8 +78,9 @@ async function sincronizar() {
 
 function programar(ms = 1200) { clearTimeout(temporizador); temporizador = setTimeout(sincronizar, ms); }
 
-function cambiar(ruta, valor) {
-  cola.push({ ruta, valor });
+function cambiar(...cambios) {
+  // Un solo cambio se pasa como (ruta, valor); varios, como objetos {ruta, valor}.
+  cola.push(...(Array.isArray(cambios[0]) ? [{ ruta: cambios[0], valor: cambios[1] }] : cambios));
   mem.poner('cola', cola);
   pintar();
   programar();
@@ -114,7 +115,7 @@ function pantallaEnlace() {
 }
 
 const claves = Object.keys(INSTRUMENTOS);
-const elegirInstrumento = (grupo, luego) => opciones(grupo, 'Mi instrumento', Object.values(INSTRUMENTOS), claves.indexOf(instrumento), i => {
+const elegirInstrumento = (grupo, luego) => opciones(grupo, 'Quiero ver', Object.values(INSTRUMENTOS), claves.indexOf(instrumento), i => {
   instrumento = claves[i]; mem.poner('instrumento', instrumento); luego?.();
 });
 
@@ -149,7 +150,7 @@ function botonVotar(id, luego) {
 function botonFijar(id, luego) {
   const fija = !!datos().canciones[id]?.fija;
   return el('button', { type: 'button', className: 'fijar', 'aria-pressed': String(fija),
-    onclick: () => { cambiar(['canciones', id, 'fija'], fija ? null : true); luego(); } }, fija ? 'Fija en el repertorio' : 'Fijar al repertorio');
+    onclick: () => { fija ? cambiar({ ruta: ['canciones', id, 'fija'], valor: null }, { ruta: ['canciones', id, 'orden'], valor: null }) : cambiar(['canciones', id, 'fija'], true); luego(); } }, fija ? 'Fija en el repertorio' : 'Fijar al repertorio');
 }
 
 const quienes = id => { const v = votantes(datos(), id); return v.length ? el('span', { className: 'quienes' }, v.join(', ')) : ''; };
@@ -178,7 +179,56 @@ const VACIAS = {
   repertorio: 'Aún no hay canciones fijas. Abre una canción y pulsa «Fijar al repertorio».',
 };
 
+// ---------- Ordenar el repertorio: arrastrando el asa, o con las flechas del teclado ----------
+let arrastrando = false;
+
+function guardarOrden() {
+  const d = datos();
+  const ids = [...document.querySelectorAll('#lista .cancion')].map(b => b.dataset.id);
+  const nuevos = ids.map((id, i) => ({ ruta: ['canciones', id, 'orden'], valor: i + 1 })).filter(c => d.canciones[c.ruta[1]] && d.canciones[c.ruta[1]].orden !== c.valor);
+  if (nuevos.length) cambiar(...nuevos); else pintarLista();
+}
+
+function asa(c) {
+  const mover = (li, y) => {
+    // Se mueven las vecinas y no la fila arrastrada, para no cortar el gesto táctil.
+    let v;
+    while ((v = li.nextElementSibling) && y > v.getBoundingClientRect().top + v.offsetHeight / 2) li.before(v);
+    while ((v = li.previousElementSibling) && y < v.getBoundingClientRect().top + v.offsetHeight / 2) li.after(v);
+  };
+  return el('button', { type: 'button', className: 'asa', 'data-foco': 'o-' + c.id, 'aria-label': `Mover ${c.titulo}. Arrastra o usa las flechas arriba y abajo`,
+    onkeydown: e => {
+      const li = e.currentTarget.closest('li');
+      const v = e.key === 'ArrowUp' ? li.previousElementSibling : e.key === 'ArrowDown' ? li.nextElementSibling : null;
+      if (!v) return;
+      e.preventDefault();
+      e.key === 'ArrowUp' ? li.after(v) : li.before(v);
+      guardarOrden();
+    },
+    onpointerdown: e => {
+      if (e.button || arrastrando) return;
+      e.preventDefault();
+      const li = e.currentTarget.closest('li'), dedo = e.pointerId;
+      let y = e.clientY;
+      arrastrando = true; li.classList.add('en-mano');
+      const reloj = setInterval(() => {
+        const paso = y < 70 ? -12 : y > innerHeight - 70 ? 12 : 0;
+        if (paso) { scrollBy(0, paso); mover(li, y); }
+      }, 25);
+      const mueve = ev => { if (ev.pointerId === dedo) { y = ev.clientY; mover(li, y); } };
+      const suelta = ev => {
+        if (ev.pointerId !== dedo) return;
+        clearInterval(reloj);
+        removeEventListener('pointermove', mueve); removeEventListener('pointerup', suelta); removeEventListener('pointercancel', suelta);
+        arrastrando = false;
+        ev.type === 'pointerup' ? guardarOrden() : pintarLista();
+      };
+      addEventListener('pointermove', mueve); addEventListener('pointerup', suelta); addEventListener('pointercancel', suelta);
+    } }, el('span', { 'aria-hidden': 'true' }));
+}
+
 function pintarLista() {
+  if (arrastrando) return;
   const d = datos();
   const foco = document.activeElement?.dataset?.foco;
   const cuantas = v => listar(d, { ver: v }).length;
@@ -188,11 +238,13 @@ function pintarLista() {
   }, texto)));
 
   const canciones = listar(d, filtro);
+  const ordenable = filtro.ver === 'repertorio' && !filtro.texto;
   $('#lista').replaceChildren(...canciones.map(c => el('li', { className: 'tira' },
     el('button', { type: 'button', className: 'cancion', 'data-id': c.id, 'data-foco': 'c-' + c.id, onclick: () => abrir(c.id) },
       el('strong', {}, c.titulo), el('span', { className: 'artista' }, c.artista || ''), filtro.ver === 'ensayo' && quienes(c.id), c.fija && filtro.ver !== 'repertorio' && el('span', { className: 'fija' }, 'En el repertorio')),
-    botonVotar(c.id))));
-  $('#lista').classList.toggle('ranking', filtro.ver === 'ensayo');
+    ordenable ? asa(c) : botonVotar(c.id))));
+  $('#lista').classList.toggle('ranking', filtro.ver !== 'todas');
+  $('#lista').classList.toggle('numerada', ordenable);
   if (!canciones.length) $('#lista').append(el('li', { className: 'vacio' },
     (!filtro.texto && VACIAS[filtro.ver]) || 'Ninguna canción coincide. Prueba con otra búsqueda.'));
   const r = $('#reiniciar');
@@ -220,8 +272,11 @@ function abrir(id) {
     const enlace = (t, texto, clase) => el('a', { href: t.u, target: '_blank', rel: 'noopener noreferrer', className: clase }, texto);
     const que = INSTRUMENTOS[instrumento].toLowerCase();
     nTabs.replaceChildren(...(mejor ? [
-      enlace(mejor, esAcordes(mejor) ? `Ver acordes de ${que}` : `Ver tablatura de ${que}`, 'principal'),
+      enlace(mejor, instrumento === 'letra' ? 'Ver letra' : esAcordes(mejor) ? `Ver acordes de ${que}` : `Ver tablatura de ${que}`, 'principal'),
       suyos.length > 1 && el('p', { className: 'otras' }, 'Otras opciones: ', suyos.filter(t => t !== mejor).map(t => enlace(t, t.nombre || new URL(t.u).hostname))),
+    ] : instrumento === 'letra' ? [
+      // Sin enlace guardado se abre la búsqueda, para no quedarse sin letra en pleno ensayo.
+      enlace({ u: `https://genius.com/search?q=${encodeURIComponent(`${c.titulo} ${c.artista || ''}`.trim())}` }, 'Buscar la letra', 'principal'),
     ] : [el('p', { className: 'suave' }, `Todavía no hay tablatura de ${que} para esta canción.`)]).filter(Boolean));
     nEditar.replaceChildren(...todos.map(([tid, t]) => el('li', {},
       el('span', {}, `${INSTRUMENTOS[instrumentoDe(t)]}: ${t.nombre || t.url}`),
@@ -252,7 +307,7 @@ function abrir(id) {
     } },
     el('div', { className: 'campo' }, el('label', { htmlFor: 't-url' }, 'Enlace'), url),
     el('div', { className: 'campo' }, el('label', { htmlFor: 't-nom' }, 'Qué es'), nom),
-    el('button', { type: 'submit' }, 'Añadir enlace'), error, el('p', { className: 'suave' }, 'Se añade al instrumento elegido arriba.')),
+    el('button', { type: 'submit' }, 'Añadir enlace'), error, el('p', { className: 'suave' }, 'Se añade a lo que tengas elegido arriba: guitarra, bajo, batería o letra.')),
     el('button', { type: 'button', className: 'plano borrar', onclick: e => {
       if (e.target.dataset.seguro) { ficha.close(); cambiar(['canciones', id], null); }
       else { e.target.dataset.seguro = '1'; e.target.textContent = 'Pulsa otra vez para borrarla para todos'; }

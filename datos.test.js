@@ -28,6 +28,7 @@ test('el repertorio inicial tiene las 97 canciones', () => {
 });
 test('clasifica los enlaces por instrumento', () => {
   assert.equal(instrumentoDe({ nombre: 'Bajo · Songsterr' }), 'bajo');
+  assert.equal(instrumentoDe({ nombre: 'Letra · Genius' }), 'letra');
   assert.equal(instrumentoDe({ nombre: 'Batería · Songsterr' }), 'bateria');
   assert.equal(instrumentoDe({ nombre: 'Acordes · Ultimate Guitar' }), 'guitarra');
   assert.equal(instrumentoDe({ nombre: 'Solo', instrumento: 'bajo' }), 'bajo');
@@ -50,4 +51,9 @@ test('Songsterr va primero, y las tablaturas antes que los acordes', () => {
 });
 test('el repertorio solo lista las canciones fijas', () => {
   assert.deepEqual(listar({ canciones: { a: { titulo: 'A' }, b: { titulo: 'B', fija: true } } }, { ver: 'repertorio' }).map(c => c.id), ['b']);
+});
+test('el repertorio respeta el orden a mano y pone las nuevas al final', () => {
+  const canciones = { a: { titulo: 'A', fija: true }, b: { titulo: 'B', fija: true, orden: 2 }, c: { titulo: 'C', fija: true, orden: 1 } };
+  assert.deepEqual(listar({ canciones }, { ver: 'repertorio' }).map(c => c.id), ['c', 'b', 'a']);
+  assert.deepEqual(listar({ canciones }).map(c => c.id), ['a', 'b', 'c']);
 });

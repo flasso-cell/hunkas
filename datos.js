@@ -19,12 +19,13 @@ export function aplicar(datos, cambios) {
   return d;
 }
 
-export const INSTRUMENTOS = { guitarra: 'Guitarra', bajo: 'Bajo', bateria: 'Batería' };
+export const INSTRUMENTOS = { guitarra: 'Guitarra', bajo: 'Bajo', bateria: 'Batería', letra: 'Letra' };
 
 // Los enlaces antiguos no llevan instrumento: se deduce del nombre.
 export function instrumentoDe(tab) {
   if (Object.hasOwn(INSTRUMENTOS, tab.instrumento || '')) return tab.instrumento;
   const n = limpiar(tab.nombre);
+  if (/\b(letra|lyrics)\b/.test(n)) return 'letra';
   return /\b(bajo|bass)\b/.test(n) ? 'bajo' : /\b(bateria|drums?)\b/.test(n) ? 'bateria' : 'guitarra';
 }
 
@@ -46,7 +47,9 @@ export function listar(datos, { texto = '', ver = 'todas' } = {}) {
     .filter(c => c.titulo)
     .filter(c => ver === 'ensayo' ? votantes(datos, c.id).length : ver !== 'repertorio' || c.fija)
     .filter(c => !t || limpiar(`${c.titulo} ${c.artista || ''}`).includes(t))
-    .sort((a, b) => (ver === 'ensayo' ? votantes(datos, b.id).length - votantes(datos, a.id).length : 0) || a.titulo.localeCompare(b.titulo, 'es', { numeric: true }));
+    .sort((a, b) => (ver === 'ensayo' ? votantes(datos, b.id).length - votantes(datos, a.id).length : 0)
+      // En el repertorio manda el orden puesto a mano; las recién fijadas van al final.
+      || (ver === 'repertorio' ? (a.orden ?? 1e6) - (b.orden ?? 1e6) : 0) || a.titulo.localeCompare(b.titulo, 'es', { numeric: true }));
 }
 
 export function urlSegura(u) {
