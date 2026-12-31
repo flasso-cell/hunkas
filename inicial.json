@@ -8,15 +8,28 @@
    "tabs": {
     "t1": {
      "nombre": "Acordes · Ultimate Guitar",
-     "url": "https://tabs.ultimate-guitar.com/tab/elvis-presley/youre-the-devil-in-disguise-chords-79707"
+     "url": "https://tabs.ultimate-guitar.com/tab/elvis-presley/youre-the-devil-in-disguise-chords-79707",
+     "instrumento": "guitarra"
     },
     "t2": {
      "nombre": "Tablatura · Ultimate Guitar",
-     "url": "https://tabs.ultimate-guitar.com/tab/elvis-presley/youre-the-devil-in-disguise-tabs-1722327"
+     "url": "https://tabs.ultimate-guitar.com/tab/elvis-presley/youre-the-devil-in-disguise-tabs-1722327",
+     "instrumento": "guitarra"
     },
     "t3": {
      "nombre": "Acordes · Songsterr",
-     "url": "https://www.songsterr.com/a/wsa/elvis-presley-devil-in-disguise-chords-s183764"
+     "url": "https://www.songsterr.com/a/wsa/elvis-presley-devil-in-disguise-chords-s183764",
+     "instrumento": "guitarra"
+    },
+    "t4": {
+     "nombre": "Bajo · Songsterr",
+     "url": "https://www.songsterr.com/a/wsa/elvis-presley-youre-the-devil-in-disguise-bass-tab-s411783t6",
+     "instrumento": "bajo"
+    },
+    "t5": {
+     "nombre": "Batería · Songsterr",
+     "url": "https://www.songsterr.com/a/wsa/elvis-presley-devil-in-disguise-drum-tab-s183764",
+     "instrumento": "bateria"
     }
    }
   },
@@ -26,15 +39,33 @@
    "tabs": {
     "t1": {
      "nombre": "Acordes · Ultimate Guitar",
-     "url": "https://tabs.ultimate-guitar.com/tab/the-contours/do-you-love-me-chords-191231"
+     "url": "https://tabs.ultimate-guitar.com/tab/the-contours/do-you-love-me-chords-191231",
+     "instrumento": "guitarra"
     },
     "t2": {
      "nombre": "Acordes · Songsterr",
-     "url": "https://www.songsterr.com/a/wsa/contours-do-you-love-me-chords-s55877"
+     "url": "https://www.songsterr.com/a/wsa/contours-do-you-love-me-chords-s55877",
+     "instrumento": "guitarra"
     },
     "t3": {
      "nombre": "Bajo · Ultimate Guitar",
-     "url": "https://tabs.ultimate-guitar.com/tab/the-contours/do-you-love-me-bass-1499850"
+     "url": "https://tabs.ultimate-guitar.com/tab/the-contours/do-you-love-me-bass-1499850",
+     "instrumento": "bajo"
+    },
+    "t4": {
+     "nombre": "Bajo · Songsterr",
+     "url": "https://www.songsterr.com/a/wsa/contours-do-you-love-me-bass-tab-s55877",
+     "instrumento": "bajo"
+    },
+    "t5": {
+     "nombre": "Batería · Songsterr",
+     "url": "https://www.songsterr.com/a/wsa/the-contours-do-you-love-me-drum-tab-s55877t7",
+     "instrumento": "bateria"
+    },
+    "t6": {
+     "nombre": "Tablatura · Songsterr",
+     "url": "https://www.songsterr.com/a/wsa/contours-do-you-love-me-now-that-i-can-dance-tab-s1703985",
+     "instrumento": "guitarra"
     }
    }
   },
@@ -44,11 +75,13 @@
    "tabs": {
     "t1": {
      "nombre": "Acordes · Chordify (automático)",
-     "url": "https://chordify.net/chords/chuck-jackson-songs/hand-it-over-4-chords"
+     "url": "https://chordify.net/chords/chuck-jackson-songs/hand-it-over-4-chords",
+     "instrumento": "guitarra"
     },
     "t2": {
-     "nombre": "Tablatura · ChordU (automático)",
-     "url": "https://chordu.com/chords-tabs-chuck-jackson-hand-it-over-wand--id_Q6cnw9JJNM8"
+     "nombre": "Acordes · ChordU (automático)",
+     "url": "https://chordu.com/chords-tabs-chuck-jackson-hand-it-over-wand--id_Q6cnw9JJNM8",
+     "instrumento": "guitarra"
     }
    }
   },
@@ -58,15 +91,28 @@
    "tabs": {
     "t1": {
      "nombre": "Acordes · Ultimate Guitar",
-     "url": "https://tabs.ultimate-guitar.com/tab/the-turtles/happy-together-chords-87214"
+     "url": "https://tabs.ultimate-guitar.com/tab/the-turtles/happy-together-chords-87214",
+     "instrumento": "guitarra"
     },
     "t2": {
      "nombre": "Tablatura · Ultimate Guitar",
-     "url": "https://tabs.ultimate-guitar.com/tab/the-turtles/happy-together-tabs-2331313"
+     "url": "https://tabs.ultimate-guitar.com/tab/the-turtles/happy-together-tabs-2331313",
+     "instrumento": "guitarra"
     },
     "t3": {
      "nombre": "Acordes · Songsterr",
-     "url": "https://www.songsterr.com/a/wsa/turtles-happy-together-chords-s11884"
+     "url": "https://www.songsterr.com/a/wsa/turtles-happy-together-chords-s11884",
+     "instrumento": "guitarra"
+    },
+    "t4": {
+     "nombre": "Bajo · Songsterr",
+     "url": "https://www.songsterr.com/a/wsa/turtles-happy-together-bass-tab-s11884",
+     "instrumento": "bajo"
+    },
+    "t5": {
+     "nombre": "Batería · Songsterr",
+     "url": "https://www.songsterr.com/a/wsa/turtles-happy-together-drum-tab-s11884",
+     "instrumento": "bateria"
     }
    }
   },
@@ -76,15 +122,28 @@
    "tabs": {
     "t1": {
      "nombre": "Acordes · Ultimate Guitar",
-     "url": "https://tabs.ultimate-guitar.com/tab/the-beatles/youre-going-to-lose-that-girl-chords-17402"
+     "url": "https://tabs.ultimate-guitar.com/tab/the-beatles/youre-going-to-lose-that-girl-chords-17402",
+     "instrumento": "guitarra"
     },
     "t2": {
      "nombre": "Tablatura · Ultimate Guitar",
-     "url": "https://tabs.ultimate-guitar.com/tab/the-beatles/youre-going-to-lose-that-girl-tabs-115252"
+     "url": "https://tabs.ultimate-guitar.com/tab/the-beatles/youre-going-to-lose-that-girl-tabs-115252",
+     "instrumento": "guitarra"
     },
     "t3": {
      "nombre": "Acordes · Songsterr",
-     "url": "https://www.songsterr.com/a/wsa/beatles-youre-going-to-lose-that-girl-chords-s66562"
+     "url": "https://www.songsterr.com/a/wsa/beatles-youre-going-to-lose-that-girl-chords-s66562",
+     "instrumento": "guitarra"
+    },
+    "t4": {
+     "nombre": "Bajo · Songsterr",
+     "url": "https://www.songsterr.com/a/wsa/beatles-youre-gonna-lose-that-girl-bass-tab-s2655",
+     "instrumento": "bajo"
+    },
+    "t5": {
+     "nombre": "Batería · Songsterr",
+     "url": "https://www.songsterr.com/a/wsa/beatles-youre-going-to-lose-that-girl-drum-tab-s66562",
+     "instrumento": "bateria"
     }
    }
   },
@@ -94,15 +153,28 @@
    "tabs": {
     "t1": {
      "nombre": "Acordes · Ultimate Guitar",
-     "url": "https://tabs.ultimate-guitar.com/tab/tom-petty/free-fallin-chords-5655"
+     "url": "https://tabs.ultimate-guitar.com/tab/tom-petty/free-fallin-chords-5655",
+     "instrumento": "guitarra"
     },
     "t2": {
      "nombre": "Tablatura · Ultimate Guitar",
-     "url": "https://tabs.ultimate-guitar.com/tab/tom-petty/free-fallin-tabs-180977"
+     "url": "https://tabs.ultimate-guitar.com/tab/tom-petty/free-fallin-tabs-180977",
+     "instrumento": "guitarra"
     },
     "t3": {
      "nombre": "Acordes · Songsterr",
-     "url": "https://www.songsterr.com/a/wsa/tom-petty-free-fallin-chords-s15887"
+     "url": "https://www.songsterr.com/a/wsa/tom-petty-free-fallin-chords-s15887",
+     "instrumento": "guitarra"
+    },
+    "t4": {
+     "nombre": "Bajo · Songsterr",
+     "url": "https://www.songsterr.com/a/wsa/tom-petty-free-fallin-bass-tab-s15887",
+     "instrumento": "bajo"
+    },
+    "t5": {
+     "nombre": "Batería · Songsterr",
+     "url": "https://www.songsterr.com/a/wsa/tom-petty-free-fallin-drums-drum-tab-s5165060",
+     "instrumento": "bateria"
     }
    }
   },
@@ -112,11 +184,28 @@
    "tabs": {
     "t1": {
      "nombre": "Acordes · Ultimate Guitar",
-     "url": "https://tabs.ultimate-guitar.com/tab/dion-the-belmonts/a-teenager-in-love-chords-67097"
+     "url": "https://tabs.ultimate-guitar.com/tab/dion-the-belmonts/a-teenager-in-love-chords-67097",
+     "instrumento": "guitarra"
     },
     "t2": {
      "nombre": "Acordes · Songsterr",
-     "url": "https://www.songsterr.com/a/wsa/dion-and-the-belmonts-teenager-in-love-chords-s180615"
+     "url": "https://www.songsterr.com/a/wsa/dion-and-the-belmonts-teenager-in-love-chords-s180615",
+     "instrumento": "guitarra"
+    },
+    "t3": {
+     "nombre": "Bajo · Songsterr",
+     "url": "https://www.songsterr.com/a/wsa/dion-and-the-belmonts-a-teenager-in-love-bass-tab-s2383586",
+     "instrumento": "bajo"
+    },
+    "t4": {
+     "nombre": "Batería · Songsterr",
+     "url": "https://www.songsterr.com/a/wsa/dion-and-the-belmonts-a-teenager-in-love-drum-tab-s2383586",
+     "instrumento": "bateria"
+    },
+    "t5": {
+     "nombre": "Tablatura · Songsterr",
+     "url": "https://www.songsterr.com/a/wsa/dion-and-the-belmonts-a-teenager-in-love-tab-s2383586",
+     "instrumento": "guitarra"
     }
    }
   },
@@ -126,15 +215,28 @@
    "tabs": {
     "t1": {
      "nombre": "Acordes · Ultimate Guitar",
-     "url": "https://tabs.ultimate-guitar.com/tab/the-foundations/build-me-up-buttercup-chords-815490"
+     "url": "https://tabs.ultimate-guitar.com/tab/the-foundations/build-me-up-buttercup-chords-815490",
+     "instrumento": "guitarra"
     },
     "t2": {
      "nombre": "Tablatura · Ultimate Guitar",
-     "url": "https://tabs.ultimate-guitar.com/tab/the-foundations/build-me-up-buttercup-guitar-pro-1446529"
+     "url": "https://tabs.ultimate-guitar.com/tab/the-foundations/build-me-up-buttercup-guitar-pro-1446529",
+     "instrumento": "guitarra"
     },
     "t3": {
      "nombre": "Acordes · Songsterr",
-     "url": "https://www.songsterr.com/a/wsa/foundations-build-me-up-buttercup-chords-s186614"
+     "url": "https://www.songsterr.com/a/wsa/foundations-build-me-up-buttercup-chords-s186614",
+     "instrumento": "guitarra"
+    },
+    "t4": {
+     "nombre": "Bajo · Songsterr",
+     "url": "https://www.songsterr.com/a/wsa/foundations-build-me-up-buttercup-bass-tab-s393421",
+     "instrumento": "bajo"
+    },
+    "t5": {
+     "nombre": "Batería · Songsterr",
+     "url": "https://www.songsterr.com/a/wsa/foundations-build-me-up-buttercup-drum-tab-s393421",
+     "instrumento": "bateria"
     }
    }
   },
@@ -144,15 +246,33 @@
    "tabs": {
     "t1": {
      "nombre": "Acordes · Ultimate Guitar",
-     "url": "https://tabs.ultimate-guitar.com/tab/eddie-cochran/cmon-everybody-chords-625337"
+     "url": "https://tabs.ultimate-guitar.com/tab/eddie-cochran/cmon-everybody-chords-625337",
+     "instrumento": "guitarra"
     },
     "t2": {
      "nombre": "Acordes · Songsterr",
-     "url": "https://www.songsterr.com/a/wsa/eddie-cochran-cmon-everybody-chords-s67874"
+     "url": "https://www.songsterr.com/a/wsa/eddie-cochran-cmon-everybody-chords-s67874",
+     "instrumento": "guitarra"
     },
     "t3": {
      "nombre": "Bajo · Songsterr",
-     "url": "https://www.songsterr.com/a/wsa/eddie-cochran-cmon-everybody-bass-tab-s67874t1"
+     "url": "https://www.songsterr.com/a/wsa/eddie-cochran-cmon-everybody-bass-tab-s67874t1",
+     "instrumento": "bajo"
+    },
+    "t4": {
+     "nombre": "Tablatura · Ultimate Guitar",
+     "url": "https://tabs.ultimate-guitar.com/tab/eddie-cochran/cmon-everybody-tabs-769021",
+     "instrumento": "guitarra"
+    },
+    "t5": {
+     "nombre": "Tablatura · Songsterr",
+     "url": "https://www.songsterr.com/a/wsa/eddie-cochran-cmon-everybody-tab-s67874",
+     "instrumento": "guitarra"
+    },
+    "t6": {
+     "nombre": "Batería · Songsterr",
+     "url": "https://www.songsterr.com/a/wsa/eddie-cochran-cmon-everybody-drum-tab-s67874",
+     "instrumento": "bateria"
     }
    }
   },
@@ -162,34 +282,65 @@
    "tabs": {
     "t1": {
      "nombre": "Acordes · Ultimate Guitar",
-     "url": "https://tabs.ultimate-guitar.com/tab/the-rolling-stones/dead-flowers-chords-29889"
+     "url": "https://tabs.ultimate-guitar.com/tab/the-rolling-stones/dead-flowers-chords-29889",
+     "instrumento": "guitarra"
     },
     "t2": {
      "nombre": "Tablatura · Ultimate Guitar",
-     "url": "https://tabs.ultimate-guitar.com/tab/the-rolling-stones/dead-flowers-tabs-81156"
+     "url": "https://tabs.ultimate-guitar.com/tab/the-rolling-stones/dead-flowers-tabs-81156",
+     "instrumento": "guitarra"
     },
     "t3": {
      "nombre": "Acordes · Songsterr",
-     "url": "https://www.songsterr.com/a/wsa/rolling-stones-dead-flowers-chords-s16650"
+     "url": "https://www.songsterr.com/a/wsa/rolling-stones-dead-flowers-chords-s16650",
+     "instrumento": "guitarra"
+    },
+    "t4": {
+     "nombre": "Bajo · Songsterr",
+     "url": "https://www.songsterr.com/a/wsa/rolling-stones-dead-flowers-bass-tab-s16650",
+     "instrumento": "bajo"
+    },
+    "t5": {
+     "nombre": "Batería · Songsterr",
+     "url": "https://www.songsterr.com/a/wsa/rolling-stones-dead-flowers-drum-tab-s16650",
+     "instrumento": "bateria"
     }
    }
   },
   "c11": {
    "titulo": "I got a woman",
    "artista": "Elvis Presley",
-   "duda": "¿Versión de Elvis o la original de Ray Charles? El último enlace es el de Ray Charles.",
+   "duda": "¿Versión de Elvis o la original de Ray Charles? La otra versión va indicada en su enlace.",
    "tabs": {
     "t1": {
      "nombre": "Acordes · Ultimate Guitar",
-     "url": "https://tabs.ultimate-guitar.com/tab/elvis-presley/i-got-a-woman-chords-374431"
+     "url": "https://tabs.ultimate-guitar.com/tab/elvis-presley/i-got-a-woman-chords-374431",
+     "instrumento": "guitarra"
     },
     "t2": {
      "nombre": "Acordes · Songsterr",
-     "url": "https://www.songsterr.com/a/wsa/elvis-presley-i-got-a-woman-chords-s192235"
+     "url": "https://www.songsterr.com/a/wsa/elvis-presley-i-got-a-woman-chords-s192235",
+     "instrumento": "guitarra"
     },
     "t3": {
      "nombre": "Acordes · Ultimate Guitar · versión Ray Charles",
-     "url": "https://tabs.ultimate-guitar.com/tab/ray-charles/i-got-a-woman-chords-1492199"
+     "url": "https://tabs.ultimate-guitar.com/tab/ray-charles/i-got-a-woman-chords-1492199",
+     "instrumento": "guitarra"
+    },
+    "t4": {
+     "nombre": "Bajo · Songsterr",
+     "url": "https://www.songsterr.com/a/wsa/elvis-presley-i-got-a-woman-bass-tab-s690849",
+     "instrumento": "bajo"
+    },
+    "t5": {
+     "nombre": "Tablatura · Songsterr",
+     "url": "https://www.songsterr.com/a/wsa/elvis-presley-i-got-a-woman-tab-s690849",
+     "instrumento": "guitarra"
+    },
+    "t6": {
+     "nombre": "Batería · Songsterr · versión Ray Charles",
+     "url": "https://www.songsterr.com/a/wsa/ray-charles-i-got-a-woman-drum-tab-s238857",
+     "instrumento": "bateria"
     }
    }
   },
@@ -199,15 +350,23 @@
    "tabs": {
     "t1": {
      "nombre": "Acordes · Ultimate Guitar",
-     "url": "https://tabs.ultimate-guitar.com/tab/buddy-holly/lonesome-tears-chords-864292"
+     "url": "https://tabs.ultimate-guitar.com/tab/buddy-holly/lonesome-tears-chords-864292",
+     "instrumento": "guitarra"
     },
     "t2": {
      "nombre": "Tablatura · Ultimate Guitar",
-     "url": "https://tabs.ultimate-guitar.com/tab/buddy-holly/lonesome-tears-tabs-1710592"
+     "url": "https://tabs.ultimate-guitar.com/tab/buddy-holly/lonesome-tears-tabs-1710592",
+     "instrumento": "guitarra"
     },
     "t3": {
      "nombre": "Tablatura · Songsterr",
-     "url": "https://www.songsterr.com/a/wsa/buddy-holly-lonesome-tears-tab-s416490t0"
+     "url": "https://www.songsterr.com/a/wsa/buddy-holly-lonesome-tears-tab-s416490t0",
+     "instrumento": "guitarra"
+    },
+    "t4": {
+     "nombre": "Bajo · Ultimate Guitar",
+     "url": "https://tabs.ultimate-guitar.com/tab/buddy-holly/lonesome-tears-bass-1710593",
+     "instrumento": "bajo"
     }
    }
   },
@@ -217,7 +376,23 @@
    "tabs": {
     "t1": {
      "nombre": "Acordes · Ultimate Guitar",
-     "url": "https://tabs.ultimate-guitar.com/tab/billy-lee-riley/red-hot-chords-993591"
+     "url": "https://tabs.ultimate-guitar.com/tab/billy-lee-riley/red-hot-chords-993591",
+     "instrumento": "guitarra"
+    },
+    "t2": {
+     "nombre": "Bajo · Songsterr",
+     "url": "https://www.songsterr.com/a/wsa/billy-lee-riley-red-hot-bass-tab-s1623147",
+     "instrumento": "bajo"
+    },
+    "t3": {
+     "nombre": "Batería · Songsterr",
+     "url": "https://www.songsterr.com/a/wsa/billy-lee-riley-red-hot-drum-tab-s1623147",
+     "instrumento": "bateria"
+    },
+    "t4": {
+     "nombre": "Tablatura · Songsterr",
+     "url": "https://www.songsterr.com/a/wsa/billy-lee-riley-red-hot-tab-s1623147",
+     "instrumento": "guitarra"
     }
    }
   },
@@ -227,15 +402,28 @@
    "tabs": {
     "t1": {
      "nombre": "Acordes · Ultimate Guitar",
-     "url": "https://tabs.ultimate-guitar.com/tab/del-shannon/runaway-chords-606812"
+     "url": "https://tabs.ultimate-guitar.com/tab/del-shannon/runaway-chords-606812",
+     "instrumento": "guitarra"
     },
     "t2": {
      "nombre": "Tablatura · Ultimate Guitar",
-     "url": "https://tabs.ultimate-guitar.com/tab/del-shannon/runaway-tabs-97422"
+     "url": "https://tabs.ultimate-guitar.com/tab/del-shannon/runaway-tabs-97422",
+     "instrumento": "guitarra"
     },
     "t3": {
      "nombre": "Acordes · Songsterr",
-     "url": "https://www.songsterr.com/a/wsa/del-shannon-runaway-chords-s29259"
+     "url": "https://www.songsterr.com/a/wsa/del-shannon-runaway-chords-s29259",
+     "instrumento": "guitarra"
+    },
+    "t4": {
+     "nombre": "Bajo · Songsterr",
+     "url": "https://www.songsterr.com/a/wsa/del-shannon-runaway-bass-tab-s609845",
+     "instrumento": "bajo"
+    },
+    "t5": {
+     "nombre": "Batería · Songsterr",
+     "url": "https://www.songsterr.com/a/wsa/del-shannon-runaway-drum-tab-s29259",
+     "instrumento": "bateria"
     }
    }
   },
@@ -245,15 +433,28 @@
    "tabs": {
     "t1": {
      "nombre": "Acordes · Ultimate Guitar",
-     "url": "https://tabs.ultimate-guitar.com/tab/eagles/take-it-easy-chords-14303"
+     "url": "https://tabs.ultimate-guitar.com/tab/eagles/take-it-easy-chords-14303",
+     "instrumento": "guitarra"
     },
     "t2": {
      "nombre": "Tablatura · Ultimate Guitar",
-     "url": "https://tabs.ultimate-guitar.com/tab/eagles/take-it-easy-tabs-791148"
+     "url": "https://tabs.ultimate-guitar.com/tab/eagles/take-it-easy-tabs-791148",
+     "instrumento": "guitarra"
     },
     "t3": {
      "nombre": "Acordes · Songsterr",
-     "url": "https://www.songsterr.com/a/wsa/eagles-take-it-easy-chords-s6959"
+     "url": "https://www.songsterr.com/a/wsa/eagles-take-it-easy-chords-s6959",
+     "instrumento": "guitarra"
+    },
+    "t4": {
+     "nombre": "Bajo · Songsterr",
+     "url": "https://www.songsterr.com/a/wsa/eagles-take-it-easy-bass-tab-s6959t3",
+     "instrumento": "bajo"
+    },
+    "t5": {
+     "nombre": "Batería · Songsterr · directo 1977",
+     "url": "https://www.songsterr.com/a/wsa/eagles-take-it-easy-live-1977-drum-tab-s675467",
+     "instrumento": "bateria"
     }
    }
   },
@@ -267,15 +468,28 @@
    "tabs": {
     "t1": {
      "nombre": "Acordes · Ultimate Guitar",
-     "url": "https://tabs.ultimate-guitar.com/tab/the-kinks/victoria-chords-10223"
+     "url": "https://tabs.ultimate-guitar.com/tab/the-kinks/victoria-chords-10223",
+     "instrumento": "guitarra"
     },
     "t2": {
      "nombre": "Tablatura · Ultimate Guitar",
-     "url": "https://tabs.ultimate-guitar.com/tab/the-kinks/victoria-tabs-322862"
+     "url": "https://tabs.ultimate-guitar.com/tab/the-kinks/victoria-tabs-322862",
+     "instrumento": "guitarra"
     },
     "t3": {
      "nombre": "Acordes · Songsterr",
-     "url": "https://www.songsterr.com/a/wsa/kinks-victoria-chords-s89749"
+     "url": "https://www.songsterr.com/a/wsa/kinks-victoria-chords-s89749",
+     "instrumento": "guitarra"
+    },
+    "t4": {
+     "nombre": "Bajo · Songsterr",
+     "url": "https://www.songsterr.com/a/wsa/kinks-victoria-bass-tab-s89749",
+     "instrumento": "bajo"
+    },
+    "t5": {
+     "nombre": "Batería · Songsterr",
+     "url": "https://www.songsterr.com/a/wsa/kinks-victoria-drum-tab-s89749",
+     "instrumento": "bateria"
     }
    }
   },
@@ -285,15 +499,28 @@
    "tabs": {
     "t1": {
      "nombre": "Acordes · Ultimate Guitar",
-     "url": "https://tabs.ultimate-guitar.com/tab/the-del-vikings/come-go-with-me-chords-156901"
+     "url": "https://tabs.ultimate-guitar.com/tab/the-del-vikings/come-go-with-me-chords-156901",
+     "instrumento": "guitarra"
     },
     "t2": {
      "nombre": "Acordes · Songsterr",
-     "url": "https://www.songsterr.com/a/wsa/del-vikings-come-go-with-me-chords-s179262"
+     "url": "https://www.songsterr.com/a/wsa/del-vikings-come-go-with-me-chords-s179262",
+     "instrumento": "guitarra"
     },
     "t3": {
      "nombre": "Bajo · Songsterr",
-     "url": "https://www.songsterr.com/a/wsa/del-vikings-come-go-with-me-bass-tab-s1918133"
+     "url": "https://www.songsterr.com/a/wsa/del-vikings-come-go-with-me-bass-tab-s1918133",
+     "instrumento": "bajo"
+    },
+    "t4": {
+     "nombre": "Tablatura · Ultimate Guitar",
+     "url": "https://tabs.ultimate-guitar.com/tab/the-del-vikings/come-go-with-me-power-1466967",
+     "instrumento": "guitarra"
+    },
+    "t5": {
+     "nombre": "Batería · Songsterr",
+     "url": "https://www.songsterr.com/a/wsa/del-vikings-come-go-with-me-drum-tab-s1918133",
+     "instrumento": "bateria"
     }
    }
   },
@@ -303,30 +530,65 @@
    "tabs": {
     "t1": {
      "nombre": "Acordes · Ultimate Guitar",
-     "url": "https://tabs.ultimate-guitar.com/tab/the-everly-brothers/bye-bye-love-chords-67949"
+     "url": "https://tabs.ultimate-guitar.com/tab/the-everly-brothers/bye-bye-love-chords-67949",
+     "instrumento": "guitarra"
     },
     "t2": {
      "nombre": "Tablatura · Ultimate Guitar",
-     "url": "https://tabs.ultimate-guitar.com/tab/the-everly-brothers/bye-bye-love-tabs-1004283"
+     "url": "https://tabs.ultimate-guitar.com/tab/the-everly-brothers/bye-bye-love-tabs-1004283",
+     "instrumento": "guitarra"
+    },
+    "t3": {
+     "nombre": "Bajo · Songsterr",
+     "url": "https://www.songsterr.com/a/wsa/everly-brothers-bye-bye-love-bass-tab-s2324211",
+     "instrumento": "bajo"
+    },
+    "t4": {
+     "nombre": "Batería · Songsterr",
+     "url": "https://www.songsterr.com/a/wsa/everly-brothers-bye-bye-love-drum-tab-s2324211",
+     "instrumento": "bateria"
+    },
+    "t5": {
+     "nombre": "Tablatura · Songsterr",
+     "url": "https://www.songsterr.com/a/wsa/everly-brothers-bye-bye-love-tab-s2324211",
+     "instrumento": "guitarra"
     }
    }
   },
   "c20": {
    "titulo": "You’re sixteen",
    "artista": "Johnny Burnette",
-   "duda": "¿Versión de Johnny Burnette o de Ringo Starr? El último enlace es el de Ringo.",
+   "duda": "¿Versión de Johnny Burnette o de Ringo Starr? La otra versión va indicada en su enlace.",
    "tabs": {
     "t1": {
      "nombre": "Acordes · Ultimate Guitar",
-     "url": "https://tabs.ultimate-guitar.com/tab/johnny-burnette/youre-sixteen-chords-655533"
+     "url": "https://tabs.ultimate-guitar.com/tab/johnny-burnette/youre-sixteen-chords-655533",
+     "instrumento": "guitarra"
     },
     "t2": {
      "nombre": "Acordes · Songsterr",
-     "url": "https://www.songsterr.com/a/wsa/johnny-burnette-youre-sixteen-chords-s224801"
+     "url": "https://www.songsterr.com/a/wsa/johnny-burnette-youre-sixteen-chords-s224801",
+     "instrumento": "guitarra"
     },
     "t3": {
      "nombre": "Acordes · Songsterr · versión Ringo Starr",
-     "url": "https://www.songsterr.com/a/wsa/ringo-starr-youre-sixteen-chords-s240697"
+     "url": "https://www.songsterr.com/a/wsa/ringo-starr-youre-sixteen-chords-s240697",
+     "instrumento": "guitarra"
+    },
+    "t4": {
+     "nombre": "Bajo · Songsterr · versión Ringo Starr",
+     "url": "https://songsterr.com/a/wsa/ringo-starr-youre-sixteen-bass-tab-s688744",
+     "instrumento": "bajo"
+    },
+    "t5": {
+     "nombre": "Batería · Songsterr · versión Ringo Starr",
+     "url": "https://www.songsterr.com/a/wsa/ringo-starr-youre-sixteen-youre-beautiful-and-youre-mine-drum-tab-s688744",
+     "instrumento": "bateria"
+    },
+    "t6": {
+     "nombre": "Tablatura · Songsterr · versión Ringo Starr",
+     "url": "https://www.songsterr.com/a/wsa/ringo-starr-youre-sixteen-youre-beautiful-and-youre-mine-tab-s688744",
+     "instrumento": "guitarra"
     }
    }
   },
@@ -336,15 +598,28 @@
    "tabs": {
     "t1": {
      "nombre": "Acordes · Ultimate Guitar",
-     "url": "https://tabs.ultimate-guitar.com/tab/bill-withers/aint-no-sunshine-chords-468744"
+     "url": "https://tabs.ultimate-guitar.com/tab/bill-withers/aint-no-sunshine-chords-468744",
+     "instrumento": "guitarra"
     },
     "t2": {
      "nombre": "Tablatura · Ultimate Guitar",
-     "url": "https://tabs.ultimate-guitar.com/tab/bill-withers/aint-no-sunshine-tabs-951361"
+     "url": "https://tabs.ultimate-guitar.com/tab/bill-withers/aint-no-sunshine-tabs-951361",
+     "instrumento": "guitarra"
     },
     "t3": {
      "nombre": "Acordes · Songsterr",
-     "url": "https://www.songsterr.com/a/wsa/bill-withers-aint-no-sunshine-chords-s26737"
+     "url": "https://www.songsterr.com/a/wsa/bill-withers-aint-no-sunshine-chords-s26737",
+     "instrumento": "guitarra"
+    },
+    "t4": {
+     "nombre": "Bajo · Songsterr",
+     "url": "https://www.songsterr.com/a/wsa/bill-withers-aint-no-sunshine-bass-tab-s26737",
+     "instrumento": "bajo"
+    },
+    "t5": {
+     "nombre": "Batería · Songsterr",
+     "url": "https://www.songsterr.com/a/wsa/bill-withers-aint-no-sunshine-drum-tab-s385673",
+     "instrumento": "bateria"
     }
    }
   },
@@ -355,15 +630,33 @@
    "tabs": {
     "t1": {
      "nombre": "Acordes · Ultimate Guitar",
-     "url": "https://tabs.ultimate-guitar.com/tab/abba/waterloo-chords-33891"
+     "url": "https://tabs.ultimate-guitar.com/tab/abba/waterloo-chords-33891",
+     "instrumento": "guitarra"
     },
     "t2": {
      "nombre": "Acordes · Songsterr",
-     "url": "https://www.songsterr.com/a/wsa/abba-waterloo-chords-s30750"
+     "url": "https://www.songsterr.com/a/wsa/abba-waterloo-chords-s30750",
+     "instrumento": "guitarra"
     },
     "t3": {
      "nombre": "Bajo · Ultimate Guitar",
-     "url": "https://tabs.ultimate-guitar.com/tab/abba/waterloo-bass-854197"
+     "url": "https://tabs.ultimate-guitar.com/tab/abba/waterloo-bass-854197",
+     "instrumento": "bajo"
+    },
+    "t4": {
+     "nombre": "Bajo · Songsterr",
+     "url": "https://www.songsterr.com/a/wsa/abba-waterloo-bass-tab-s30750",
+     "instrumento": "bajo"
+    },
+    "t5": {
+     "nombre": "Batería · Songsterr",
+     "url": "https://www.songsterr.com/a/wsa/abba-waterloo-aaa-drum-tab-s724203",
+     "instrumento": "bateria"
+    },
+    "t6": {
+     "nombre": "Tablatura · Ultimate Guitar",
+     "url": "https://tabs.ultimate-guitar.com/tab/abba/waterloo-guitar-pro-863907",
+     "instrumento": "guitarra"
     }
    }
   },
@@ -373,15 +666,28 @@
    "tabs": {
     "t1": {
      "nombre": "Acordes · Ultimate Guitar",
-     "url": "https://tabs.ultimate-guitar.com/tab/elvis-presley/suspicious-minds-chords-79701"
+     "url": "https://tabs.ultimate-guitar.com/tab/elvis-presley/suspicious-minds-chords-79701",
+     "instrumento": "guitarra"
     },
     "t2": {
      "nombre": "Tablatura · Ultimate Guitar",
-     "url": "https://tabs.ultimate-guitar.com/tab/elvis-presley/suspicious-minds-tabs-1722330"
+     "url": "https://tabs.ultimate-guitar.com/tab/elvis-presley/suspicious-minds-tabs-1722330",
+     "instrumento": "guitarra"
     },
     "t3": {
      "nombre": "Acordes · Songsterr",
-     "url": "https://www.songsterr.com/a/wsa/elvis-presley-suspicious-minds-chords-s15291"
+     "url": "https://www.songsterr.com/a/wsa/elvis-presley-suspicious-minds-chords-s15291",
+     "instrumento": "guitarra"
+    },
+    "t4": {
+     "nombre": "Bajo · Songsterr",
+     "url": "https://www.songsterr.com/a/wsa/elvis-presley-suspicious-minds-bass-tab-s15291",
+     "instrumento": "bajo"
+    },
+    "t5": {
+     "nombre": "Batería · Songsterr",
+     "url": "https://www.songsterr.com/a/wsa/elvis-presley-suspicious-minds-drum-tab-s15291",
+     "instrumento": "bateria"
     }
    }
   },
@@ -391,15 +697,28 @@
    "tabs": {
     "t1": {
      "nombre": "Acordes · Ultimate Guitar",
-     "url": "https://tabs.ultimate-guitar.com/tab/the-beach-boys/i-get-around-chords-16778"
+     "url": "https://tabs.ultimate-guitar.com/tab/the-beach-boys/i-get-around-chords-16778",
+     "instrumento": "guitarra"
     },
     "t2": {
      "nombre": "Tablatura · Ultimate Guitar",
-     "url": "https://tabs.ultimate-guitar.com/tab/the-beach-boys/i-get-around-tabs-60620"
+     "url": "https://tabs.ultimate-guitar.com/tab/the-beach-boys/i-get-around-tabs-60620",
+     "instrumento": "guitarra"
     },
     "t3": {
      "nombre": "Acordes · Songsterr",
-     "url": "https://www.songsterr.com/a/wsa/beach-boys-i-get-around-chords-s22192"
+     "url": "https://www.songsterr.com/a/wsa/beach-boys-i-get-around-chords-s22192",
+     "instrumento": "guitarra"
+    },
+    "t4": {
+     "nombre": "Bajo · Songsterr",
+     "url": "https://www.songsterr.com/a/wsa/beach-boys-i-get-around-bass-tab-s22192",
+     "instrumento": "bajo"
+    },
+    "t5": {
+     "nombre": "Batería · Songsterr",
+     "url": "https://www.songsterr.com/a/wsa/beach-boys-i-get-around-drum-tab-s22192",
+     "instrumento": "bateria"
     }
    }
   },
@@ -409,15 +728,28 @@
    "tabs": {
     "t1": {
      "nombre": "Acordes · Ultimate Guitar",
-     "url": "https://tabs.ultimate-guitar.com/tab/the-rolling-stones/paint-it-black-chords-606572"
+     "url": "https://tabs.ultimate-guitar.com/tab/the-rolling-stones/paint-it-black-chords-606572",
+     "instrumento": "guitarra"
     },
     "t2": {
      "nombre": "Tablatura · Ultimate Guitar",
-     "url": "https://tabs.ultimate-guitar.com/tab/the-rolling-stones/paint-it-black-tabs-4035"
+     "url": "https://tabs.ultimate-guitar.com/tab/the-rolling-stones/paint-it-black-tabs-4035",
+     "instrumento": "guitarra"
     },
     "t3": {
      "nombre": "Acordes · Songsterr",
-     "url": "https://www.songsterr.com/a/wsa/rolling-stones-paint-it-black-chords-s5"
+     "url": "https://www.songsterr.com/a/wsa/rolling-stones-paint-it-black-chords-s5",
+     "instrumento": "guitarra"
+    },
+    "t4": {
+     "nombre": "Bajo · Songsterr",
+     "url": "https://www.songsterr.com/a/wsa/rolling-stones-paint-it-black-bass-tab-s5",
+     "instrumento": "bajo"
+    },
+    "t5": {
+     "nombre": "Batería · Ultimate Guitar",
+     "url": "https://tabs.ultimate-guitar.com/tab/the-rolling-stones/paint-it-black-drums-869114",
+     "instrumento": "bateria"
     }
    }
   },
@@ -427,15 +759,18 @@
    "tabs": {
     "t1": {
      "nombre": "Acordes · Ultimate Guitar",
-     "url": "https://tabs.ultimate-guitar.com/tab/sam-cooke/twistin-the-night-away-chords-258829"
+     "url": "https://tabs.ultimate-guitar.com/tab/sam-cooke/twistin-the-night-away-chords-258829",
+     "instrumento": "guitarra"
     },
     "t2": {
      "nombre": "Acordes · Songsterr",
-     "url": "https://www.songsterr.com/a/wsa/sam-cooke-twistin-the-night-away-chords-s243624"
+     "url": "https://www.songsterr.com/a/wsa/sam-cooke-twistin-the-night-away-chords-s243624",
+     "instrumento": "guitarra"
     },
     "t3": {
      "nombre": "Bajo · Songsterr",
-     "url": "https://www.songsterr.com/a/wsa/sam-cooke-twistin-the-night-away-bass-tab-s395741t0"
+     "url": "https://www.songsterr.com/a/wsa/sam-cooke-twistin-the-night-away-bass-tab-s395741t0",
+     "instrumento": "bajo"
     }
    }
   },
@@ -445,15 +780,28 @@
    "tabs": {
     "t1": {
      "nombre": "Acordes · Ultimate Guitar",
-     "url": "https://tabs.ultimate-guitar.com/tab/the-beatles/you-cant-do-that-chords-17395"
+     "url": "https://tabs.ultimate-guitar.com/tab/the-beatles/you-cant-do-that-chords-17395",
+     "instrumento": "guitarra"
     },
     "t2": {
      "nombre": "Tablatura · Ultimate Guitar",
-     "url": "https://tabs.ultimate-guitar.com/tab/the-beatles/you-cant-do-that-tabs-22550"
+     "url": "https://tabs.ultimate-guitar.com/tab/the-beatles/you-cant-do-that-tabs-22550",
+     "instrumento": "guitarra"
     },
     "t3": {
      "nombre": "Acordes · Songsterr",
-     "url": "https://www.songsterr.com/a/wsa/beatles-you-cant-do-that-chords-s31805"
+     "url": "https://www.songsterr.com/a/wsa/beatles-you-cant-do-that-chords-s31805",
+     "instrumento": "guitarra"
+    },
+    "t4": {
+     "nombre": "Bajo · Songsterr",
+     "url": "https://www.songsterr.com/a/wsa/beatles-you-cant-do-that-bass-tab-s31805",
+     "instrumento": "bajo"
+    },
+    "t5": {
+     "nombre": "Batería · Songsterr",
+     "url": "https://www.songsterr.com/a/wsa/beatles-you-cant-do-that-drum-tab-s31805t4",
+     "instrumento": "bateria"
     }
    }
   },
@@ -463,15 +811,28 @@
    "tabs": {
     "t1": {
      "nombre": "Acordes · Ultimate Guitar",
-     "url": "https://tabs.ultimate-guitar.com/tab/chris-isaak/blue-hotel-chords-11027"
+     "url": "https://tabs.ultimate-guitar.com/tab/chris-isaak/blue-hotel-chords-11027",
+     "instrumento": "guitarra"
     },
     "t2": {
      "nombre": "Tablatura · Ultimate Guitar",
-     "url": "https://tabs.ultimate-guitar.com/tab/chris-isaak/blue-hotel-tabs-1042261"
+     "url": "https://tabs.ultimate-guitar.com/tab/chris-isaak/blue-hotel-tabs-1042261",
+     "instrumento": "guitarra"
     },
     "t3": {
      "nombre": "Acordes · Songsterr",
-     "url": "https://www.songsterr.com/a/wsa/chris-isaak-blue-hotel-chords-s10014"
+     "url": "https://www.songsterr.com/a/wsa/chris-isaak-blue-hotel-chords-s10014",
+     "instrumento": "guitarra"
+    },
+    "t4": {
+     "nombre": "Bajo · Songsterr",
+     "url": "https://www.songsterr.com/a/wsa/chris-isaak-blue-hotel-bass-tab-s10014",
+     "instrumento": "bajo"
+    },
+    "t5": {
+     "nombre": "Batería · Songsterr",
+     "url": "https://www.songsterr.com/a/wsa/chris-isaak-blue-hotel-drum-tab-s10014",
+     "instrumento": "bateria"
     }
    }
   },
@@ -482,11 +843,23 @@
    "tabs": {
     "t1": {
      "nombre": "Acordes · Ultimate Guitar",
-     "url": "https://tabs.ultimate-guitar.com/tab/elvis-presley/blue-moon-of-kentucky-chords-150574"
+     "url": "https://tabs.ultimate-guitar.com/tab/elvis-presley/blue-moon-of-kentucky-chords-150574",
+     "instrumento": "guitarra"
     },
     "t2": {
      "nombre": "Acordes · Songsterr",
-     "url": "https://www.songsterr.com/a/wsa/elvis-presley-blue-moon-of-kentucky-chords-s192233"
+     "url": "https://www.songsterr.com/a/wsa/elvis-presley-blue-moon-of-kentucky-chords-s192233",
+     "instrumento": "guitarra"
+    },
+    "t3": {
+     "nombre": "Bajo · Songsterr · versión Bill Monroe",
+     "url": "https://www.songsterr.com/a/wsa/bill-monroe-blue-moon-of-kentucky-bass-tab-s171467",
+     "instrumento": "bajo"
+    },
+    "t4": {
+     "nombre": "Tablatura · Songsterr · versión Elvis Presley",
+     "url": "https://www.songsterr.com/a/wsa/elvis-presley-blue-moon-of-kentucky-tab-s192233",
+     "instrumento": "guitarra"
     }
    }
   },
@@ -496,11 +869,28 @@
    "tabs": {
     "t1": {
      "nombre": "Acordes · Ultimate Guitar",
-     "url": "https://tabs.ultimate-guitar.com/tab/johnny-cash/folsom-prison-blues-chords-202632"
+     "url": "https://tabs.ultimate-guitar.com/tab/johnny-cash/folsom-prison-blues-chords-202632",
+     "instrumento": "guitarra"
     },
     "t2": {
      "nombre": "Acordes · Songsterr",
-     "url": "https://www.songsterr.com/a/wsa/johnny-cash-folsom-prison-blues-chords-s61250"
+     "url": "https://www.songsterr.com/a/wsa/johnny-cash-folsom-prison-blues-chords-s61250",
+     "instrumento": "guitarra"
+    },
+    "t3": {
+     "nombre": "Bajo · Songsterr",
+     "url": "https://www.songsterr.com/a/wsa/johnny-cash-folsom-prison-blues-bass-tab-s61250",
+     "instrumento": "bajo"
+    },
+    "t4": {
+     "nombre": "Batería · Songsterr · directo 1968",
+     "url": "https://www.songsterr.com/a/wsa/johnny-cash-folsom-prison-blues-live-at-folsom-state-prison-folsom-ca-january-1968-drum-tab-s709578",
+     "instrumento": "bateria"
+    },
+    "t5": {
+     "nombre": "Tablatura · Ultimate Guitar",
+     "url": "https://tabs.ultimate-guitar.com/tab/johnny-cash/folsom-prison-blues-tabs-332252",
+     "instrumento": "guitarra"
     }
    }
   },
@@ -510,15 +900,28 @@
    "tabs": {
     "t1": {
      "nombre": "Acordes · Ultimate Guitar",
-     "url": "https://tabs.ultimate-guitar.com/tab/traveling-wilburys/handle-with-care-chords-350538"
+     "url": "https://tabs.ultimate-guitar.com/tab/traveling-wilburys/handle-with-care-chords-350538",
+     "instrumento": "guitarra"
     },
     "t2": {
      "nombre": "Tablatura · Ultimate Guitar",
-     "url": "https://tabs.ultimate-guitar.com/tab/traveling-wilburys/handle-with-care-tabs-58322"
+     "url": "https://tabs.ultimate-guitar.com/tab/traveling-wilburys/handle-with-care-tabs-58322",
+     "instrumento": "guitarra"
     },
     "t3": {
      "nombre": "Acordes · Songsterr",
-     "url": "https://www.songsterr.com/a/wsa/traveling-wilburys-handle-with-care-chords-s2437"
+     "url": "https://www.songsterr.com/a/wsa/traveling-wilburys-handle-with-care-chords-s2437",
+     "instrumento": "guitarra"
+    },
+    "t4": {
+     "nombre": "Bajo · Songsterr",
+     "url": "https://www.songsterr.com/a/wsa/traveling-wilburys-handle-with-care-bass-tab-s2437",
+     "instrumento": "bajo"
+    },
+    "t5": {
+     "nombre": "Batería · Songsterr",
+     "url": "https://www.songsterr.com/a/wsa/traveling-wilburys-handle-with-care-drum-tab-s2437",
+     "instrumento": "bateria"
     }
    }
   },
@@ -529,11 +932,23 @@
    "tabs": {
     "t1": {
      "nombre": "Acordes · Ultimate Guitar",
-     "url": "https://tabs.ultimate-guitar.com/tab/hank-williams/i-saw-the-light-chords-873754"
+     "url": "https://tabs.ultimate-guitar.com/tab/hank-williams/i-saw-the-light-chords-873754",
+     "instrumento": "guitarra"
     },
     "t2": {
      "nombre": "Tablatura · Ultimate Guitar",
-     "url": "https://tabs.ultimate-guitar.com/tab/hank-williams/i-saw-the-light-tabs-775334"
+     "url": "https://tabs.ultimate-guitar.com/tab/hank-williams/i-saw-the-light-tabs-775334",
+     "instrumento": "guitarra"
+    },
+    "t3": {
+     "nombre": "Bajo · Songsterr · bluegrass",
+     "url": "https://www.songsterr.com/a/wsa/hank-williams-i-saw-the-light-bluegrass-bass-tab-s3456499",
+     "instrumento": "bajo"
+    },
+    "t4": {
+     "nombre": "Tablatura · Songsterr",
+     "url": "https://www.songsterr.com/a/wsa/hank-williams-i-saw-the-light-tab-s3143795",
+     "instrumento": "guitarra"
     }
    }
   },
@@ -543,15 +958,33 @@
    "tabs": {
     "t1": {
      "nombre": "Acordes · Ultimate Guitar",
-     "url": "https://tabs.ultimate-guitar.com/tab/the-searchers/love-potion-no-9-chords-84687"
+     "url": "https://tabs.ultimate-guitar.com/tab/the-searchers/love-potion-no-9-chords-84687",
+     "instrumento": "guitarra"
     },
     "t2": {
      "nombre": "Acordes · Songsterr",
-     "url": "https://www.songsterr.com/a/wsa/searchers-love-potion-no-9-chords-s245069"
+     "url": "https://www.songsterr.com/a/wsa/searchers-love-potion-no-9-chords-s245069",
+     "instrumento": "guitarra"
     },
     "t3": {
      "nombre": "Acordes · Ultimate Guitar · versión The Clovers",
-     "url": "https://tabs.ultimate-guitar.com/tab/the-clovers/love-potion-no-9-chords-867288"
+     "url": "https://tabs.ultimate-guitar.com/tab/the-clovers/love-potion-no-9-chords-867288",
+     "instrumento": "guitarra"
+    },
+    "t4": {
+     "nombre": "Bajo · Songsterr",
+     "url": "https://www.songsterr.com/a/wsa/searchers-love-potion-no-9-bass-tab-s1187446",
+     "instrumento": "bajo"
+    },
+    "t5": {
+     "nombre": "Batería · Songsterr",
+     "url": "https://www.songsterr.com/a/wsa/searchers-love-potion-no-9-drum-tab-s1187446",
+     "instrumento": "bateria"
+    },
+    "t6": {
+     "nombre": "Tablatura · Songsterr",
+     "url": "https://www.songsterr.com/a/wsa/searchers-love-potion-no-9-tab-s1187446",
+     "instrumento": "guitarra"
     }
    }
   },
@@ -561,15 +994,28 @@
    "tabs": {
     "t1": {
      "nombre": "Acordes · Ultimate Guitar",
-     "url": "https://tabs.ultimate-guitar.com/tab/the-beatles/nowhere-man-chords-694427"
+     "url": "https://tabs.ultimate-guitar.com/tab/the-beatles/nowhere-man-chords-694427",
+     "instrumento": "guitarra"
     },
     "t2": {
      "nombre": "Tablatura · Ultimate Guitar",
-     "url": "https://tabs.ultimate-guitar.com/tab/the-beatles/nowhere-man-tabs-98825"
+     "url": "https://tabs.ultimate-guitar.com/tab/the-beatles/nowhere-man-tabs-98825",
+     "instrumento": "guitarra"
     },
     "t3": {
      "nombre": "Acordes · Songsterr",
-     "url": "https://www.songsterr.com/a/wsa/beatles-nowhere-man-chords-s26418"
+     "url": "https://www.songsterr.com/a/wsa/beatles-nowhere-man-chords-s26418",
+     "instrumento": "guitarra"
+    },
+    "t4": {
+     "nombre": "Bajo · Ultimate Guitar",
+     "url": "https://tabs.ultimate-guitar.com/tab/the-beatles/nowhere-man-bass-515993",
+     "instrumento": "bajo"
+    },
+    "t5": {
+     "nombre": "Batería · Songsterr",
+     "url": "https://www.songsterr.com/a/wsa/beatles-nowhere-man-drum-tab-s26418",
+     "instrumento": "bateria"
     }
    }
   },
@@ -579,15 +1025,28 @@
    "tabs": {
     "t1": {
      "nombre": "Acordes · Ultimate Guitar",
-     "url": "https://tabs.ultimate-guitar.com/tab/the-coasters/poison-ivy-chords-64851"
+     "url": "https://tabs.ultimate-guitar.com/tab/the-coasters/poison-ivy-chords-64851",
+     "instrumento": "guitarra"
     },
     "t2": {
      "nombre": "Tablatura · Ultimate Guitar",
-     "url": "https://tabs.ultimate-guitar.com/tab/the-coasters/poison-ivy-tabs-757865"
+     "url": "https://tabs.ultimate-guitar.com/tab/the-coasters/poison-ivy-tabs-757865",
+     "instrumento": "guitarra"
     },
     "t3": {
      "nombre": "Acordes · Songsterr",
-     "url": "https://www.songsterr.com/a/wsa/coasters-poison-ivy-chords-s175287"
+     "url": "https://www.songsterr.com/a/wsa/coasters-poison-ivy-chords-s175287",
+     "instrumento": "guitarra"
+    },
+    "t4": {
+     "nombre": "Bajo · Songsterr",
+     "url": "https://www.songsterr.com/a/wsa/coasters-poison-ivy-bass-tab-s1772548",
+     "instrumento": "bajo"
+    },
+    "t5": {
+     "nombre": "Batería · Songsterr",
+     "url": "https://www.songsterr.com/a/wsa/coasters-poison-ivy-drum-tab-s1772548",
+     "instrumento": "bateria"
     }
    }
   },
@@ -597,15 +1056,28 @@
    "tabs": {
     "t1": {
      "nombre": "Acordes · Ultimate Guitar",
-     "url": "https://tabs.ultimate-guitar.com/tab/the-animals/weve-gotta-get-out-of-this-place-chords-1024662"
+     "url": "https://tabs.ultimate-guitar.com/tab/the-animals/weve-gotta-get-out-of-this-place-chords-1024662",
+     "instrumento": "guitarra"
     },
     "t2": {
      "nombre": "Tablatura · Ultimate Guitar",
-     "url": "https://tabs.ultimate-guitar.com/tab/the-animals/weve-gotta-get-out-of-this-place-tabs-59631"
+     "url": "https://tabs.ultimate-guitar.com/tab/the-animals/weve-gotta-get-out-of-this-place-tabs-59631",
+     "instrumento": "guitarra"
     },
     "t3": {
      "nombre": "Acordes · Songsterr",
-     "url": "https://www.songsterr.com/a/wsa/animals-we-gotta-get-out-of-this-place-chords-s24090"
+     "url": "https://www.songsterr.com/a/wsa/animals-we-gotta-get-out-of-this-place-chords-s24090",
+     "instrumento": "guitarra"
+    },
+    "t4": {
+     "nombre": "Bajo · Songsterr",
+     "url": "https://www.songsterr.com/a/wsa/animals-we-gotta-get-out-of-this-place-bass-tab-s24090",
+     "instrumento": "bajo"
+    },
+    "t5": {
+     "nombre": "Batería · Songsterr",
+     "url": "https://www.songsterr.com/a/wsa/animals-we-gotta-get-out-of-this-place-drum-tab-s24090",
+     "instrumento": "bateria"
     }
    }
   },
@@ -615,15 +1087,23 @@
    "tabs": {
     "t1": {
      "nombre": "Acordes · Ultimate Guitar",
-     "url": "https://tabs.ultimate-guitar.com/tab/the-kinks/sunny-afternoon-chords-10219"
+     "url": "https://tabs.ultimate-guitar.com/tab/the-kinks/sunny-afternoon-chords-10219",
+     "instrumento": "guitarra"
     },
     "t2": {
      "nombre": "Tablatura · Ultimate Guitar",
-     "url": "https://tabs.ultimate-guitar.com/tab/the-kinks/sunny-afternoon-guitar-pro-268970"
+     "url": "https://tabs.ultimate-guitar.com/tab/the-kinks/sunny-afternoon-guitar-pro-268970",
+     "instrumento": "guitarra"
     },
     "t3": {
      "nombre": "Tablatura · Songsterr",
-     "url": "https://www.songsterr.com/a/wsa/kinks-sunny-afternoon-tab-s10822"
+     "url": "https://www.songsterr.com/a/wsa/kinks-sunny-afternoon-tab-s10822",
+     "instrumento": "guitarra"
+    },
+    "t4": {
+     "nombre": "Bajo · Ultimate Guitar",
+     "url": "https://tabs.ultimate-guitar.com/tab/the-kinks/sunny-afternoon-bass-1183803",
+     "instrumento": "bajo"
     }
    }
   },
@@ -633,15 +1113,28 @@
    "tabs": {
     "t1": {
      "nombre": "Acordes · Ultimate Guitar",
-     "url": "https://tabs.ultimate-guitar.com/tab/the-jam/town-called-malice-chords-71870"
+     "url": "https://tabs.ultimate-guitar.com/tab/the-jam/town-called-malice-chords-71870",
+     "instrumento": "guitarra"
     },
     "t2": {
      "nombre": "Tablatura · Ultimate Guitar",
-     "url": "https://tabs.ultimate-guitar.com/tab/the-jam/town-called-malice-tabs-182610"
+     "url": "https://tabs.ultimate-guitar.com/tab/the-jam/town-called-malice-tabs-182610",
+     "instrumento": "guitarra"
     },
     "t3": {
      "nombre": "Acordes · Songsterr",
-     "url": "https://www.songsterr.com/a/wsa/jam-town-called-malice-chords-s10495"
+     "url": "https://www.songsterr.com/a/wsa/jam-town-called-malice-chords-s10495",
+     "instrumento": "guitarra"
+    },
+    "t4": {
+     "nombre": "Bajo · Ultimate Guitar",
+     "url": "https://tabs.ultimate-guitar.com/tab/the-jam/town-called-malice-bass-10835",
+     "instrumento": "bajo"
+    },
+    "t5": {
+     "nombre": "Batería · Songsterr",
+     "url": "https://www.songsterr.com/a/wsa/jam-town-called-malice-with-drum-tab-s2369906",
+     "instrumento": "bateria"
     }
    }
   },
@@ -651,15 +1144,28 @@
    "tabs": {
     "t1": {
      "nombre": "Acordes · Ultimate Guitar",
-     "url": "https://tabs.ultimate-guitar.com/tab/elvis-presley/burning-love-chords-79685"
+     "url": "https://tabs.ultimate-guitar.com/tab/elvis-presley/burning-love-chords-79685",
+     "instrumento": "guitarra"
     },
     "t2": {
      "nombre": "Tablatura · Ultimate Guitar",
-     "url": "https://tabs.ultimate-guitar.com/tab/elvis-presley/burning-love-tabs-929337"
+     "url": "https://tabs.ultimate-guitar.com/tab/elvis-presley/burning-love-tabs-929337",
+     "instrumento": "guitarra"
     },
     "t3": {
      "nombre": "Acordes · Songsterr",
-     "url": "https://www.songsterr.com/a/wsa/elvis-presley-burning-love-chords-s33967"
+     "url": "https://www.songsterr.com/a/wsa/elvis-presley-burning-love-chords-s33967",
+     "instrumento": "guitarra"
+    },
+    "t4": {
+     "nombre": "Bajo · Songsterr",
+     "url": "https://www.songsterr.com/a/wsa/elvis-presley-burning-love-bass-tab-s33967",
+     "instrumento": "bajo"
+    },
+    "t5": {
+     "nombre": "Batería · Songsterr",
+     "url": "https://www.songsterr.com/a/wsa/elvis-presley-burning-love-drum-tab-s33967",
+     "instrumento": "bateria"
     }
    }
   },
@@ -669,15 +1175,28 @@
    "tabs": {
     "t1": {
      "nombre": "Acordes · Ultimate Guitar",
-     "url": "https://tabs.ultimate-guitar.com/tab/the-hollies/bus-stop-chords-647739"
+     "url": "https://tabs.ultimate-guitar.com/tab/the-hollies/bus-stop-chords-647739",
+     "instrumento": "guitarra"
     },
     "t2": {
      "nombre": "Tablatura · Ultimate Guitar",
-     "url": "https://tabs.ultimate-guitar.com/tab/the-hollies/bus-stop-tabs-774370"
+     "url": "https://tabs.ultimate-guitar.com/tab/the-hollies/bus-stop-tabs-774370",
+     "instrumento": "guitarra"
     },
     "t3": {
      "nombre": "Acordes · Songsterr",
-     "url": "https://www.songsterr.com/a/wsa/hollies-bus-stop-chords-s197615"
+     "url": "https://www.songsterr.com/a/wsa/hollies-bus-stop-chords-s197615",
+     "instrumento": "guitarra"
+    },
+    "t4": {
+     "nombre": "Bajo · Songsterr",
+     "url": "https://www.songsterr.com/a/wsa/hollies-bus-stop-bass-tab-s197615",
+     "instrumento": "bajo"
+    },
+    "t5": {
+     "nombre": "Batería · Songsterr",
+     "url": "https://www.songsterr.com/a/wsa/hollies-bus-stop-drum-tab-s197615",
+     "instrumento": "bateria"
     }
    }
   },
@@ -687,15 +1206,28 @@
    "tabs": {
     "t1": {
      "nombre": "Acordes · Ultimate Guitar",
-     "url": "https://tabs.ultimate-guitar.com/tab/the-beatles/day-tripper-chords-116557"
+     "url": "https://tabs.ultimate-guitar.com/tab/the-beatles/day-tripper-chords-116557",
+     "instrumento": "guitarra"
     },
     "t2": {
      "nombre": "Tablatura · Ultimate Guitar",
-     "url": "https://tabs.ultimate-guitar.com/tab/the-beatles/day-tripper-tabs-21611"
+     "url": "https://tabs.ultimate-guitar.com/tab/the-beatles/day-tripper-tabs-21611",
+     "instrumento": "guitarra"
     },
     "t3": {
      "nombre": "Acordes · Songsterr",
-     "url": "https://www.songsterr.com/a/wsa/beatles-day-tripper-chords-s354"
+     "url": "https://www.songsterr.com/a/wsa/beatles-day-tripper-chords-s354",
+     "instrumento": "guitarra"
+    },
+    "t4": {
+     "nombre": "Bajo · Songsterr",
+     "url": "https://www.songsterr.com/a/wsa/beatles-day-tripper-bass-tab-s354",
+     "instrumento": "bajo"
+    },
+    "t5": {
+     "nombre": "Batería · Songsterr",
+     "url": "https://www.songsterr.com/a/wsa/beatles-day-tripper-drum-tab-s354",
+     "instrumento": "bateria"
     }
    }
   },
@@ -705,45 +1237,97 @@
    "tabs": {
     "t1": {
      "nombre": "Acordes · Ultimate Guitar",
-     "url": "https://tabs.ultimate-guitar.com/tab/the-beatles/im-a-loser-chords-744323"
+     "url": "https://tabs.ultimate-guitar.com/tab/the-beatles/im-a-loser-chords-744323",
+     "instrumento": "guitarra"
     },
     "t2": {
      "nombre": "Tablatura · Ultimate Guitar",
-     "url": "https://tabs.ultimate-guitar.com/tab/the-beatles/im-a-loser-tabs-1714192"
+     "url": "https://tabs.ultimate-guitar.com/tab/the-beatles/im-a-loser-tabs-1714192",
+     "instrumento": "guitarra"
     },
     "t3": {
      "nombre": "Acordes · Songsterr",
-     "url": "https://www.songsterr.com/a/wsa/beatles-im-a-loser-chords-s26444"
+     "url": "https://www.songsterr.com/a/wsa/beatles-im-a-loser-chords-s26444",
+     "instrumento": "guitarra"
+    },
+    "t4": {
+     "nombre": "Bajo · Songsterr",
+     "url": "https://www.songsterr.com/a/wsa/beatles-im-a-loser-bass-tab-s26444",
+     "instrumento": "bajo"
+    },
+    "t5": {
+     "nombre": "Batería · Songsterr",
+     "url": "https://www.songsterr.com/a/wsa/beatles-im-a-loser-drum-tab-s26444",
+     "instrumento": "bateria"
     }
    }
   },
   "c43": {
    "titulo": "If I could only be sure",
    "artista": "Nolan Porter",
-   "duda": "¿Versión de Nolan Porter o de Paul Weller? Solo he encontrado acordes automáticos.",
+   "duda": "¿Versión de Nolan Porter o de Paul Weller?",
    "tabs": {
     "t1": {
-     "nombre": "Tablatura · ChordU (automático)",
-     "url": "https://chordu.com/chords-tabs-nolan-porter-if-i-could-only-be-sure-id_D5VAt9bh_yE"
+     "nombre": "Acordes · ChordU (automático)",
+     "url": "https://chordu.com/chords-tabs-nolan-porter-if-i-could-only-be-sure-id_D5VAt9bh_yE",
+     "instrumento": "guitarra"
+    },
+    "t2": {
+     "nombre": "Bajo · Songsterr",
+     "url": "https://www.songsterr.com/a/wsa/nolan-porter-if-i-could-only-be-sure-bass-tab-s3780115",
+     "instrumento": "bajo"
+    },
+    "t3": {
+     "nombre": "Batería · Songsterr",
+     "url": "https://www.songsterr.com/a/wsa/nolan-porter-if-i-could-only-be-sure-drum-tab-s3780115",
+     "instrumento": "bateria"
+    },
+    "t4": {
+     "nombre": "Tablatura · Ultimate Guitar",
+     "url": "https://tabs.ultimate-guitar.com/tab/nolan-porter/if-i-could-only-be-sure-tabs-1985169",
+     "instrumento": "guitarra"
+    },
+    "t5": {
+     "nombre": "Acordes · Ultimate Guitar",
+     "url": "https://tabs.ultimate-guitar.com/tab/nolan-porter/if-i-could-only-be-sure-chords-3039300",
+     "instrumento": "guitarra"
+    },
+    "t6": {
+     "nombre": "Acordes · Ultimate Guitar · versión Paul Weller",
+     "url": "https://tabs.ultimate-guitar.com/tab/paul-weller/if-i-could-only-be-sure-chords-5909798",
+     "instrumento": "guitarra"
     }
    }
   },
   "c44": {
    "titulo": "Needles and pins",
    "artista": "The Searchers",
-   "duda": "¿Versión de The Searchers o de Ramones? El último enlace es el de Ramones.",
+   "duda": "¿Versión de The Searchers o de Ramones? La otra versión va indicada en su enlace.",
    "tabs": {
     "t1": {
      "nombre": "Acordes · Ultimate Guitar",
-     "url": "https://tabs.ultimate-guitar.com/tab/the-searchers/needles-and-pins-chords-967413"
+     "url": "https://tabs.ultimate-guitar.com/tab/the-searchers/needles-and-pins-chords-967413",
+     "instrumento": "guitarra"
     },
     "t2": {
      "nombre": "Tablatura · Ultimate Guitar",
-     "url": "https://tabs.ultimate-guitar.com/tab/the-searchers/needles-and-pins-tabs-84688"
+     "url": "https://tabs.ultimate-guitar.com/tab/the-searchers/needles-and-pins-tabs-84688",
+     "instrumento": "guitarra"
     },
     "t3": {
      "nombre": "Acordes · Ultimate Guitar · versión Ramones",
-     "url": "https://tabs.ultimate-guitar.com/tab/ramones/needles-and-pins-chords-81264"
+     "url": "https://tabs.ultimate-guitar.com/tab/ramones/needles-and-pins-chords-81264",
+     "instrumento": "guitarra"
+    },
+    "t4": {
+     "nombre": "Bajo · Songsterr",
+     "url": "https://www.songsterr.com/a/wsa/searchers-needles-and-pins-bass-tab-s2392568",
+     "instrumento": "bajo"
+    },
+    "t5": {
+     "nombre": "Batería · Songsterr",
+     "url": "https://www.songsterr.com/a/wsa/searchers-needles-and-pins-drum-tab-s2392568",
+     "instrumento": "bateria"
     }
    }
   },
@@ -753,15 +1337,28 @@
    "tabs": {
     "t1": {
      "nombre": "Acordes · Ultimate Guitar",
-     "url": "https://tabs.ultimate-guitar.com/tab/elvis-costello-the-attractions/whats-so-funny-bout-peace-love-and-understanding-chords-63948"
+     "url": "https://tabs.ultimate-guitar.com/tab/elvis-costello-the-attractions/whats-so-funny-bout-peace-love-and-understanding-chords-63948",
+     "instrumento": "guitarra"
     },
     "t2": {
      "nombre": "Acordes · Songsterr",
-     "url": "https://www.songsterr.com/a/wsa/elvis-costello-whats-so-funny-chords-s183553"
+     "url": "https://www.songsterr.com/a/wsa/elvis-costello-whats-so-funny-chords-s183553",
+     "instrumento": "guitarra"
     },
     "t3": {
      "nombre": "Acordes · Ultimate Guitar · versión Nick Lowe",
-     "url": "https://tabs.ultimate-guitar.com/tab/nick-lowe/whats-so-funny-bout-peace-love-and-understanding-chords-1145407"
+     "url": "https://tabs.ultimate-guitar.com/tab/nick-lowe/whats-so-funny-bout-peace-love-and-understanding-chords-1145407",
+     "instrumento": "guitarra"
+    },
+    "t4": {
+     "nombre": "Bajo · Songsterr",
+     "url": "https://www.songsterr.com/a/wsa/elvis-costello-whats-so-funny-bout-peace-love-and-understanding-bass-tab-s404387",
+     "instrumento": "bajo"
+    },
+    "t5": {
+     "nombre": "Batería · Songsterr",
+     "url": "https://www.songsterr.com/a/wsa/elvis-costello-whats-so-funny-bout-peace-love-and-understanding-drum-tab-s404387",
+     "instrumento": "bateria"
     }
    }
   },
@@ -772,15 +1369,28 @@
    "tabs": {
     "t1": {
      "nombre": "Acordes · Ultimate Guitar",
-     "url": "https://tabs.ultimate-guitar.com/tab/creedence-clearwater-revival/proud-mary-chords-64067"
+     "url": "https://tabs.ultimate-guitar.com/tab/creedence-clearwater-revival/proud-mary-chords-64067",
+     "instrumento": "guitarra"
     },
     "t2": {
      "nombre": "Tablatura · Ultimate Guitar",
-     "url": "https://tabs.ultimate-guitar.com/tab/creedence-clearwater-revival/proud-mary-tabs-53276"
+     "url": "https://tabs.ultimate-guitar.com/tab/creedence-clearwater-revival/proud-mary-tabs-53276",
+     "instrumento": "guitarra"
     },
     "t3": {
      "nombre": "Acordes · Songsterr",
-     "url": "https://www.songsterr.com/a/wsa/creedence-clearwater-revival-proud-mary-chords-s23318"
+     "url": "https://www.songsterr.com/a/wsa/creedence-clearwater-revival-proud-mary-chords-s23318",
+     "instrumento": "guitarra"
+    },
+    "t4": {
+     "nombre": "Bajo · Songsterr",
+     "url": "https://www.songsterr.com/a/wsa/creedence-clearwater-revival-proud-mary-bass-tab-s23318",
+     "instrumento": "bajo"
+    },
+    "t5": {
+     "nombre": "Batería · Songsterr",
+     "url": "https://www.songsterr.com/a/wsa/creedence-clearwater-revival-proud-mary-creedence-clearwater-revival-drum-tab-s1200068",
+     "instrumento": "bateria"
     }
    }
   },
@@ -790,19 +1400,43 @@
    "tabs": {
     "t1": {
      "nombre": "Rumble · Tablatura · Ultimate Guitar",
-     "url": "https://tabs.ultimate-guitar.com/tab/link-wray-his-ray-men/rumble-tabs-138063"
+     "url": "https://tabs.ultimate-guitar.com/tab/link-wray-his-ray-men/rumble-tabs-138063",
+     "instrumento": "guitarra"
     },
     "t2": {
      "nombre": "Rumble · Acordes · Ultimate Guitar",
-     "url": "https://tabs.ultimate-guitar.com/tab/link-wray-his-ray-men/rumble-chords-1051753"
+     "url": "https://tabs.ultimate-guitar.com/tab/link-wray-his-ray-men/rumble-chords-1051753",
+     "instrumento": "guitarra"
     },
     "t3": {
      "nombre": "Children of the revolution · Acordes · Ultimate Guitar",
-     "url": "https://tabs.ultimate-guitar.com/tab/t-rex/children-of-the-revolution-chords-163204"
+     "url": "https://tabs.ultimate-guitar.com/tab/t-rex/children-of-the-revolution-chords-163204",
+     "instrumento": "guitarra"
     },
     "t4": {
      "nombre": "Children of the revolution · Tablatura · Ultimate Guitar",
-     "url": "https://tabs.ultimate-guitar.com/tab/t-rex/children-of-the-revolution-tabs-212308"
+     "url": "https://tabs.ultimate-guitar.com/tab/t-rex/children-of-the-revolution-tabs-212308",
+     "instrumento": "guitarra"
+    },
+    "t5": {
+     "nombre": "Rumble · Bajo · Songsterr",
+     "url": "https://www.songsterr.com/a/wsa/link-wray-rumble-bass-tab-s12027",
+     "instrumento": "bajo"
+    },
+    "t6": {
+     "nombre": "Rumble · Batería · Songsterr",
+     "url": "https://www.songsterr.com/a/wsa/link-wray-rumble-drum-tab-s12027",
+     "instrumento": "bateria"
+    },
+    "t7": {
+     "nombre": "Children of the revolution · Bajo · Songsterr",
+     "url": "https://www.songsterr.com/a/wsa/t-rex-children-of-the-revolution-bass-tab-s425055t2",
+     "instrumento": "bajo"
+    },
+    "t8": {
+     "nombre": "Children of the revolution · Batería · Songsterr",
+     "url": "https://www.songsterr.com/a/wsa/t-rex-children-of-the-revolution-drum-tab-s522925",
+     "instrumento": "bateria"
     }
    }
   },
@@ -812,38 +1446,65 @@
    "tabs": {
     "t1": {
      "nombre": "Acordes · Ultimate Guitar",
-     "url": "https://tabs.ultimate-guitar.com/tab/john-lennon/just-like-starting-over-chords-156779"
+     "url": "https://tabs.ultimate-guitar.com/tab/john-lennon/just-like-starting-over-chords-156779",
+     "instrumento": "guitarra"
     },
     "t2": {
      "nombre": "Tablatura · Ultimate Guitar",
-     "url": "https://tabs.ultimate-guitar.com/tab/john-lennon/just-like-starting-over-guitar-pro-2035830"
+     "url": "https://tabs.ultimate-guitar.com/tab/john-lennon/just-like-starting-over-guitar-pro-2035830",
+     "instrumento": "guitarra"
     },
     "t3": {
      "nombre": "Acordes · Songsterr",
-     "url": "https://www.songsterr.com/a/wsa/john-lennon-just-like-starting-over-chords-s11882"
+     "url": "https://www.songsterr.com/a/wsa/john-lennon-just-like-starting-over-chords-s11882",
+     "instrumento": "guitarra"
+    },
+    "t4": {
+     "nombre": "Bajo · Songsterr",
+     "url": "https://www.songsterr.com/a/wsa/john-lennon-just-like-starting-over-bass-tab-s11882",
+     "instrumento": "bajo"
+    },
+    "t5": {
+     "nombre": "Batería · Songsterr",
+     "url": "https://www.songsterr.com/a/wsa/john-lennon-just-like-starting-over-drum-tab-s11882",
+     "instrumento": "bateria"
     }
    }
   },
   "c49": {
    "titulo": "Sweet home Chicago",
    "artista": "The Blues Brothers",
-   "duda": "Supongo la de The Blues Brothers. El último enlace es el original de Robert Johnson.",
+   "duda": "Supongo la de The Blues Brothers. La otra versión va indicada en su enlace.",
    "tabs": {
     "t1": {
      "nombre": "Acordes · Ultimate Guitar",
-     "url": "https://tabs.ultimate-guitar.com/tab/the-blues-brothers/sweet-home-chicago-chords-482208"
+     "url": "https://tabs.ultimate-guitar.com/tab/the-blues-brothers/sweet-home-chicago-chords-482208",
+     "instrumento": "guitarra"
     },
     "t2": {
      "nombre": "Tablatura · Ultimate Guitar",
-     "url": "https://tabs.ultimate-guitar.com/tab/the-blues-brothers/sweet-home-chicago-tabs-1044299"
+     "url": "https://tabs.ultimate-guitar.com/tab/the-blues-brothers/sweet-home-chicago-tabs-1044299",
+     "instrumento": "guitarra"
     },
     "t3": {
      "nombre": "Acordes · Songsterr",
-     "url": "https://www.songsterr.com/a/wsa/blues-brothers-sweet-home-chicago-chords-s89769"
+     "url": "https://www.songsterr.com/a/wsa/blues-brothers-sweet-home-chicago-chords-s89769",
+     "instrumento": "guitarra"
     },
     "t4": {
      "nombre": "Tablatura · Ultimate Guitar · versión Robert Johnson",
-     "url": "https://tabs.ultimate-guitar.com/tab/robert-johnson/sweet-home-chicago-tabs-72547"
+     "url": "https://tabs.ultimate-guitar.com/tab/robert-johnson/sweet-home-chicago-tabs-72547",
+     "instrumento": "guitarra"
+    },
+    "t5": {
+     "nombre": "Bajo · Songsterr",
+     "url": "https://www.songsterr.com/a/wsa/blues-brothers-sweet-home-chicago-v3-bass-tab-s447212",
+     "instrumento": "bajo"
+    },
+    "t6": {
+     "nombre": "Batería · Songsterr",
+     "url": "https://www.songsterr.com/a/wsa/blues-brothers-sweet-home-chicago-v3-drum-tab-s447212",
+     "instrumento": "bateria"
     }
    }
   },
@@ -853,15 +1514,28 @@
    "tabs": {
     "t1": {
      "nombre": "Acordes · Ultimate Guitar",
-     "url": "https://tabs.ultimate-guitar.com/tab/the-beatles/things-we-said-today-chords-274991"
+     "url": "https://tabs.ultimate-guitar.com/tab/the-beatles/things-we-said-today-chords-274991",
+     "instrumento": "guitarra"
     },
     "t2": {
      "nombre": "Tablatura · Ultimate Guitar",
-     "url": "https://tabs.ultimate-guitar.com/tab/the-beatles/things-we-said-today-tabs-111017"
+     "url": "https://tabs.ultimate-guitar.com/tab/the-beatles/things-we-said-today-tabs-111017",
+     "instrumento": "guitarra"
     },
     "t3": {
      "nombre": "Acordes · Songsterr",
-     "url": "https://www.songsterr.com/a/wsa/beatles-things-we-said-today-chords-s31811"
+     "url": "https://www.songsterr.com/a/wsa/beatles-things-we-said-today-chords-s31811",
+     "instrumento": "guitarra"
+    },
+    "t4": {
+     "nombre": "Bajo · Songsterr",
+     "url": "https://www.songsterr.com/a/wsa/beatles-things-we-said-today-bass-tab-s31811",
+     "instrumento": "bajo"
+    },
+    "t5": {
+     "nombre": "Batería · Songsterr",
+     "url": "https://www.songsterr.com/a/wsa/beatles-things-we-said-today-drum-tab-s31811",
+     "instrumento": "bateria"
     }
    }
   },
@@ -871,15 +1545,28 @@
    "tabs": {
     "t1": {
      "nombre": "Acordes · Ultimate Guitar",
-     "url": "https://tabs.ultimate-guitar.com/tab/the-cure/boys-dont-cry-chords-40525"
+     "url": "https://tabs.ultimate-guitar.com/tab/the-cure/boys-dont-cry-chords-40525",
+     "instrumento": "guitarra"
     },
     "t2": {
      "nombre": "Tablatura · Ultimate Guitar",
-     "url": "https://tabs.ultimate-guitar.com/tab/the-cure/boys-dont-cry-tabs-196724"
+     "url": "https://tabs.ultimate-guitar.com/tab/the-cure/boys-dont-cry-tabs-196724",
+     "instrumento": "guitarra"
     },
     "t3": {
      "nombre": "Acordes · Songsterr",
-     "url": "https://www.songsterr.com/a/wsa/cure-boys-dont-cry-chords-s92"
+     "url": "https://www.songsterr.com/a/wsa/cure-boys-dont-cry-chords-s92",
+     "instrumento": "guitarra"
+    },
+    "t4": {
+     "nombre": "Bajo · Songsterr",
+     "url": "https://www.songsterr.com/a/wsa/cure-boys-dont-cry-bass-tab-s92",
+     "instrumento": "bajo"
+    },
+    "t5": {
+     "nombre": "Batería · Songsterr",
+     "url": "https://www.songsterr.com/a/wsa/cure-boys-dont-cry-flja-drum-tab-s571658",
+     "instrumento": "bateria"
     }
    }
   },
@@ -889,15 +1576,28 @@
    "tabs": {
     "t1": {
      "nombre": "Acordes · Ultimate Guitar",
-     "url": "https://tabs.ultimate-guitar.com/tab/nick-lowe/cruel-to-be-kind-chords-74463"
+     "url": "https://tabs.ultimate-guitar.com/tab/nick-lowe/cruel-to-be-kind-chords-74463",
+     "instrumento": "guitarra"
     },
     "t2": {
      "nombre": "Tablatura · Ultimate Guitar",
-     "url": "https://tabs.ultimate-guitar.com/tab/nick-lowe/cruel-to-be-kind-tabs-1745758"
+     "url": "https://tabs.ultimate-guitar.com/tab/nick-lowe/cruel-to-be-kind-tabs-1745758",
+     "instrumento": "guitarra"
     },
     "t3": {
      "nombre": "Acordes · Songsterr",
-     "url": "https://www.songsterr.com/a/wsa/nick-lowe-cruel-to-be-kind-chords-s230738"
+     "url": "https://www.songsterr.com/a/wsa/nick-lowe-cruel-to-be-kind-chords-s230738",
+     "instrumento": "guitarra"
+    },
+    "t4": {
+     "nombre": "Bajo · Songsterr",
+     "url": "https://www.songsterr.com/a/wsa/nick-lowe-cruel-to-be-kind-bass-tab-s230738",
+     "instrumento": "bajo"
+    },
+    "t5": {
+     "nombre": "Batería · Songsterr",
+     "url": "https://www.songsterr.com/a/wsa/nick-lowe-cruel-to-be-kind-drum-tab-s230738",
+     "instrumento": "bateria"
     }
    }
   },
@@ -907,15 +1607,28 @@
    "tabs": {
     "t1": {
      "nombre": "Acordes · Ultimate Guitar",
-     "url": "https://tabs.ultimate-guitar.com/tab/the-beatles/ill-get-you-chords-749130"
+     "url": "https://tabs.ultimate-guitar.com/tab/the-beatles/ill-get-you-chords-749130",
+     "instrumento": "guitarra"
     },
     "t2": {
      "nombre": "Tablatura · Ultimate Guitar",
-     "url": "https://tabs.ultimate-guitar.com/tab/the-beatles/ill-get-you-tabs-114323"
+     "url": "https://tabs.ultimate-guitar.com/tab/the-beatles/ill-get-you-tabs-114323",
+     "instrumento": "guitarra"
     },
     "t3": {
      "nombre": "Acordes · Songsterr",
-     "url": "https://www.songsterr.com/a/wsa/beatles-ill-get-you-chords-s2619"
+     "url": "https://www.songsterr.com/a/wsa/beatles-ill-get-you-chords-s2619",
+     "instrumento": "guitarra"
+    },
+    "t4": {
+     "nombre": "Bajo · Songsterr",
+     "url": "https://www.songsterr.com/a/wsa/beatles-ill-get-you-bass-tab-s443537",
+     "instrumento": "bajo"
+    },
+    "t5": {
+     "nombre": "Batería · Songsterr",
+     "url": "https://www.songsterr.com/a/wsa/beatles-ill-get-you-drum-tab-s443537",
+     "instrumento": "bateria"
     }
    }
   },
@@ -925,15 +1638,28 @@
    "tabs": {
     "t1": {
      "nombre": "Acordes · Ultimate Guitar",
-     "url": "https://tabs.ultimate-guitar.com/tab/roy-orbison/only-the-lonely-know-the-way-i-feel-chords-78798"
+     "url": "https://tabs.ultimate-guitar.com/tab/roy-orbison/only-the-lonely-know-the-way-i-feel-chords-78798",
+     "instrumento": "guitarra"
     },
     "t2": {
      "nombre": "Tablatura · Ultimate Guitar",
-     "url": "https://tabs.ultimate-guitar.com/tab/roy-orbison/only-the-lonely-know-the-way-i-feel-tabs-3978505"
+     "url": "https://tabs.ultimate-guitar.com/tab/roy-orbison/only-the-lonely-know-the-way-i-feel-tabs-3978505",
+     "instrumento": "guitarra"
     },
     "t3": {
      "nombre": "Acordes · Songsterr",
-     "url": "https://www.songsterr.com/a/wsa/roy-orbison-only-the-lonely-chords-s15567"
+     "url": "https://www.songsterr.com/a/wsa/roy-orbison-only-the-lonely-chords-s15567",
+     "instrumento": "guitarra"
+    },
+    "t4": {
+     "nombre": "Bajo · Songsterr",
+     "url": "https://www.songsterr.com/a/wsa/roy-orbison-only-the-lonely-bass-tab-s15567t5",
+     "instrumento": "bajo"
+    },
+    "t5": {
+     "nombre": "Batería · Songsterr",
+     "url": "https://www.songsterr.com/a/wsa/roy-orbison-only-the-lonely-drum-tab-s15567",
+     "instrumento": "bateria"
     }
    }
   },
@@ -943,15 +1669,28 @@
    "tabs": {
     "t1": {
      "nombre": "Acordes · Ultimate Guitar",
-     "url": "https://tabs.ultimate-guitar.com/tab/buddy-holly/thatll-be-the-day-chords-61398"
+     "url": "https://tabs.ultimate-guitar.com/tab/buddy-holly/thatll-be-the-day-chords-61398",
+     "instrumento": "guitarra"
     },
     "t2": {
      "nombre": "Tablatura · Ultimate Guitar",
-     "url": "https://tabs.ultimate-guitar.com/tab/buddy-holly/thatll-be-the-day-tabs-61384"
+     "url": "https://tabs.ultimate-guitar.com/tab/buddy-holly/thatll-be-the-day-tabs-61384",
+     "instrumento": "guitarra"
     },
     "t3": {
      "nombre": "Acordes · Songsterr",
-     "url": "https://www.songsterr.com/a/wsa/buddy-holly-thatll-be-the-day-chords-s8722"
+     "url": "https://www.songsterr.com/a/wsa/buddy-holly-thatll-be-the-day-chords-s8722",
+     "instrumento": "guitarra"
+    },
+    "t4": {
+     "nombre": "Bajo · Songsterr",
+     "url": "https://www.songsterr.com/a/wsa/buddy-holly-thatll-be-the-day-bass-tab-s8722",
+     "instrumento": "bajo"
+    },
+    "t5": {
+     "nombre": "Batería · Songsterr",
+     "url": "https://www.songsterr.com/a/wsa/buddy-holly-thatll-be-the-day-drum-tab-s8722",
+     "instrumento": "bateria"
     }
    }
   },
@@ -962,11 +1701,28 @@
    "tabs": {
     "t1": {
      "nombre": "Acordes · Ultimate Guitar",
-     "url": "https://tabs.ultimate-guitar.com/tab/sam-cooke/wonderful-world-chords-258832"
+     "url": "https://tabs.ultimate-guitar.com/tab/sam-cooke/wonderful-world-chords-258832",
+     "instrumento": "guitarra"
     },
     "t2": {
      "nombre": "Acordes · Songsterr",
-     "url": "https://www.songsterr.com/a/wsa/sam-cooke-wonderful-world-chords-s243637"
+     "url": "https://www.songsterr.com/a/wsa/sam-cooke-wonderful-world-chords-s243637",
+     "instrumento": "guitarra"
+    },
+    "t3": {
+     "nombre": "Bajo · Songsterr",
+     "url": "https://www.songsterr.com/a/wsa/sam-cooke-what-a-wonderful-world-bass-tab-s920442",
+     "instrumento": "bajo"
+    },
+    "t4": {
+     "nombre": "Batería · Songsterr",
+     "url": "https://www.songsterr.com/a/wsa/sam-cooke-what-a-wonderful-world-drum-tab-s920442",
+     "instrumento": "bateria"
+    },
+    "t5": {
+     "nombre": "Tablatura · Ultimate Guitar",
+     "url": "https://tabs.ultimate-guitar.com/tab/sam-cooke/wonderful-world-guitar-pro-2811422",
+     "instrumento": "guitarra"
     }
    }
   },
@@ -976,15 +1732,23 @@
    "tabs": {
     "t1": {
      "nombre": "Tablatura · Ultimate Guitar",
-     "url": "https://tabs.ultimate-guitar.com/tab/the-ventures/walk-dont-run-guitar-pro-998947"
+     "url": "https://tabs.ultimate-guitar.com/tab/the-ventures/walk-dont-run-guitar-pro-998947",
+     "instrumento": "guitarra"
     },
     "t2": {
      "nombre": "Acordes · Ultimate Guitar",
-     "url": "https://tabs.ultimate-guitar.com/tab/the-ventures/walk-dont-run-chords-2771482"
+     "url": "https://tabs.ultimate-guitar.com/tab/the-ventures/walk-dont-run-chords-2771482",
+     "instrumento": "guitarra"
     },
     "t3": {
      "nombre": "Bajo · Songsterr",
-     "url": "https://www.songsterr.com/a/wsa/the-ventures-walk-dont-run-tab-s23896t2"
+     "url": "https://www.songsterr.com/a/wsa/the-ventures-walk-dont-run-tab-s23896t2",
+     "instrumento": "bajo"
+    },
+    "t4": {
+     "nombre": "Batería · Songsterr",
+     "url": "https://www.songsterr.com/a/wsa/ventures-walk-dont-run-drum-tab-s23896",
+     "instrumento": "bateria"
     }
    }
   },
@@ -994,15 +1758,23 @@
    "tabs": {
     "t1": {
      "nombre": "Acordes · Ultimate Guitar",
-     "url": "https://tabs.ultimate-guitar.com/tab/gene-vincent/be-bop-a-lula-chords-116918"
+     "url": "https://tabs.ultimate-guitar.com/tab/gene-vincent/be-bop-a-lula-chords-116918",
+     "instrumento": "guitarra"
     },
     "t2": {
      "nombre": "Tablatura · Ultimate Guitar",
-     "url": "https://tabs.ultimate-guitar.com/tab/gene-vincent/be-bop-a-lula-tabs-1713585"
+     "url": "https://tabs.ultimate-guitar.com/tab/gene-vincent/be-bop-a-lula-tabs-1713585",
+     "instrumento": "guitarra"
     },
     "t3": {
      "nombre": "Acordes · Songsterr",
-     "url": "https://www.songsterr.com/a/wsa/gene-vincent-be-bop-a-lula-chords-s21208"
+     "url": "https://www.songsterr.com/a/wsa/gene-vincent-be-bop-a-lula-chords-s21208",
+     "instrumento": "guitarra"
+    },
+    "t4": {
+     "nombre": "Bajo · Ultimate Guitar",
+     "url": "https://tabs.ultimate-guitar.com/tab/gene-vincent/be-bop-a-lula-bass-2143973",
+     "instrumento": "bajo"
     }
    }
   },
@@ -1012,15 +1784,28 @@
    "tabs": {
     "t1": {
      "nombre": "Acordes · Ultimate Guitar",
-     "url": "https://tabs.ultimate-guitar.com/tab/the-sonics/have-love-will-travel-chords-4965229"
+     "url": "https://tabs.ultimate-guitar.com/tab/the-sonics/have-love-will-travel-chords-4965229",
+     "instrumento": "guitarra"
     },
     "t2": {
      "nombre": "Tablatura · Ultimate Guitar",
-     "url": "https://tabs.ultimate-guitar.com/tab/the-sonics/have-love-will-travel-tabs-269297"
+     "url": "https://tabs.ultimate-guitar.com/tab/the-sonics/have-love-will-travel-tabs-269297",
+     "instrumento": "guitarra"
     },
     "t3": {
      "nombre": "Bajo · Ultimate Guitar",
-     "url": "https://tabs.ultimate-guitar.com/tab/the-sonics/have-love-will-travel-bass-206488"
+     "url": "https://tabs.ultimate-guitar.com/tab/the-sonics/have-love-will-travel-bass-206488",
+     "instrumento": "bajo"
+    },
+    "t4": {
+     "nombre": "Bajo · Songsterr",
+     "url": "https://www.songsterr.com/a/wsa/sonics-have-love-will-travel-bass-tab-s459909",
+     "instrumento": "bajo"
+    },
+    "t5": {
+     "nombre": "Batería · Songsterr",
+     "url": "https://www.songsterr.com/a/wsa/sonics-have-love-will-travel-drum-tab-s459909",
+     "instrumento": "bateria"
     }
    }
   },
@@ -1030,15 +1815,28 @@
    "tabs": {
     "t1": {
      "nombre": "Acordes · Ultimate Guitar",
-     "url": "https://tabs.ultimate-guitar.com/tab/the-box-tops/the-letter-chords-165348"
+     "url": "https://tabs.ultimate-guitar.com/tab/the-box-tops/the-letter-chords-165348",
+     "instrumento": "guitarra"
     },
     "t2": {
      "nombre": "Tablatura · Ultimate Guitar",
-     "url": "https://tabs.ultimate-guitar.com/tab/the-box-tops/the-letter-tabs-1702098"
+     "url": "https://tabs.ultimate-guitar.com/tab/the-box-tops/the-letter-tabs-1702098",
+     "instrumento": "guitarra"
     },
     "t3": {
      "nombre": "Acordes · Songsterr",
-     "url": "https://www.songsterr.com/a/wsa/box-tops-the-letter-chords-s3482"
+     "url": "https://www.songsterr.com/a/wsa/box-tops-the-letter-chords-s3482",
+     "instrumento": "guitarra"
+    },
+    "t4": {
+     "nombre": "Bajo · Songsterr",
+     "url": "https://www.songsterr.com/a/wsa/box-tops-the-letter-bass-tab-s3482",
+     "instrumento": "bajo"
+    },
+    "t5": {
+     "nombre": "Batería · Songsterr",
+     "url": "https://www.songsterr.com/a/wsa/boxtops-the-letter-drum-tab-s1069446",
+     "instrumento": "bateria"
     }
    }
   },
@@ -1048,34 +1846,60 @@
    "tabs": {
     "t1": {
      "nombre": "Acordes · Ultimate Guitar",
-     "url": "https://tabs.ultimate-guitar.com/tab/the-beach-boys/dont-worry-baby-chords-16769"
+     "url": "https://tabs.ultimate-guitar.com/tab/the-beach-boys/dont-worry-baby-chords-16769",
+     "instrumento": "guitarra"
     },
     "t2": {
      "nombre": "Tablatura · Ultimate Guitar",
-     "url": "https://tabs.ultimate-guitar.com/tab/the-beach-boys/dont-worry-baby-tabs-96321"
+     "url": "https://tabs.ultimate-guitar.com/tab/the-beach-boys/dont-worry-baby-tabs-96321",
+     "instrumento": "guitarra"
     },
     "t3": {
      "nombre": "Acordes · Songsterr",
-     "url": "https://www.songsterr.com/a/wsa/beach-boys-dont-worry-baby-chords-s62399"
+     "url": "https://www.songsterr.com/a/wsa/beach-boys-dont-worry-baby-chords-s62399",
+     "instrumento": "guitarra"
+    },
+    "t4": {
+     "nombre": "Bajo · Songsterr",
+     "url": "https://www.songsterr.com/a/wsa/beach-boys-dont-worry-baby-bass-tab-s62399",
+     "instrumento": "bajo"
+    },
+    "t5": {
+     "nombre": "Batería · Songsterr",
+     "url": "https://www.songsterr.com/a/wsa/beach-boys-dont-worry-baby-drum-tab-s62399",
+     "instrumento": "bateria"
     }
    }
   },
   "c62": {
    "titulo": "A girl like you",
    "artista": "Edwyn Collins",
-   "duda": "Supongo la de Edwyn Collins; The Smithereens tiene otra canción con este título (último enlace).",
+   "duda": "Supongo la de Edwyn Collins; The Smithereens tiene otra canción con este título (indicada en su enlace).",
    "tabs": {
     "t1": {
      "nombre": "Acordes · Ultimate Guitar",
-     "url": "https://tabs.ultimate-guitar.com/tab/edwyn-collins/a-girl-like-you-chords-65044"
+     "url": "https://tabs.ultimate-guitar.com/tab/edwyn-collins/a-girl-like-you-chords-65044",
+     "instrumento": "guitarra"
     },
     "t2": {
      "nombre": "Tablatura · Ultimate Guitar",
-     "url": "https://tabs.ultimate-guitar.com/tab/edwyn-collins/a-girl-like-you-tabs-264025"
+     "url": "https://tabs.ultimate-guitar.com/tab/edwyn-collins/a-girl-like-you-tabs-264025",
+     "instrumento": "guitarra"
     },
     "t3": {
      "nombre": "Acordes · Ultimate Guitar · versión The Smithereens",
-     "url": "https://tabs.ultimate-guitar.com/tab/the-smithereens/a-girl-like-you-chords-1710771"
+     "url": "https://tabs.ultimate-guitar.com/tab/the-smithereens/a-girl-like-you-chords-1710771",
+     "instrumento": "guitarra"
+    },
+    "t4": {
+     "nombre": "Bajo · Songsterr",
+     "url": "https://www.songsterr.com/a/wsa/edwyn-collins-a-girl-like-you-bass-tab-s33772",
+     "instrumento": "bajo"
+    },
+    "t5": {
+     "nombre": "Batería · Songsterr",
+     "url": "https://www.songsterr.com/a/wsa/edwyn-collins-a-girl-like-you-drum-tab-s33772",
+     "instrumento": "bateria"
     }
    }
   },
@@ -1085,15 +1909,28 @@
    "tabs": {
     "t1": {
      "nombre": "Tablatura · Ultimate Guitar",
-     "url": "https://tabs.ultimate-guitar.com/tab/the-shadows/apache-tabs-55492"
+     "url": "https://tabs.ultimate-guitar.com/tab/the-shadows/apache-tabs-55492",
+     "instrumento": "guitarra"
     },
     "t2": {
      "nombre": "Acordes · Ultimate Guitar",
-     "url": "https://tabs.ultimate-guitar.com/tab/the-shadows/apache-chords-317476"
+     "url": "https://tabs.ultimate-guitar.com/tab/the-shadows/apache-chords-317476",
+     "instrumento": "guitarra"
     },
     "t3": {
      "nombre": "Acordes · Songsterr",
-     "url": "https://www.songsterr.com/a/wsa/shadows-apache-chords-s17298"
+     "url": "https://www.songsterr.com/a/wsa/shadows-apache-chords-s17298",
+     "instrumento": "guitarra"
+    },
+    "t4": {
+     "nombre": "Bajo · Ultimate Guitar",
+     "url": "https://tabs.ultimate-guitar.com/tab/the-shadows/apache-bass-1704393",
+     "instrumento": "bajo"
+    },
+    "t5": {
+     "nombre": "Batería · Songsterr",
+     "url": "https://www.songsterr.com/a/wsa/shadows-apache-bass-version-drum-tab-s498351",
+     "instrumento": "bateria"
     }
    }
   },
@@ -1103,34 +1940,55 @@
    "tabs": {
     "t1": {
      "nombre": "Acordes · Ultimate Guitar",
-     "url": "https://tabs.ultimate-guitar.com/tab/creedence-clearwater-revival/bad-moon-rising-chords-15892"
+     "url": "https://tabs.ultimate-guitar.com/tab/creedence-clearwater-revival/bad-moon-rising-chords-15892",
+     "instrumento": "guitarra"
     },
     "t2": {
      "nombre": "Tablatura · Ultimate Guitar",
-     "url": "https://tabs.ultimate-guitar.com/tab/creedence-clearwater-revival/bad-moon-rising-tabs-53934"
+     "url": "https://tabs.ultimate-guitar.com/tab/creedence-clearwater-revival/bad-moon-rising-tabs-53934",
+     "instrumento": "guitarra"
     },
     "t3": {
      "nombre": "Acordes · Songsterr",
-     "url": "https://www.songsterr.com/a/wsa/creedence-clearwater-revival-bad-moon-rising-chords-s4232"
+     "url": "https://www.songsterr.com/a/wsa/creedence-clearwater-revival-bad-moon-rising-chords-s4232",
+     "instrumento": "guitarra"
+    },
+    "t4": {
+     "nombre": "Bajo · Songsterr",
+     "url": "https://www.songsterr.com/a/wsa/creedence-clearwater-revival-bad-moon-rising-bass-tab-s4232",
+     "instrumento": "bajo"
+    },
+    "t5": {
+     "nombre": "Batería · Songsterr · directo The Concert",
+     "url": "https://www.songsterr.com/a/wsa/creedence-clearwater-revival-bad-moon-rising-the-concert-drum-tab-s2022244",
+     "instrumento": "bateria"
     }
    }
   },
   "c65": {
    "titulo": "Bad time",
    "artista": "Grand Funk Railroad",
-   "duda": "¿Versión de Grand Funk Railroad o de The Jayhawks? El último enlace es el de The Jayhawks.",
+   "duda": "¿Versión de Grand Funk Railroad o de The Jayhawks? La otra versión va indicada en su enlace.",
    "tabs": {
     "t1": {
      "nombre": "Acordes · Ultimate Guitar",
-     "url": "https://tabs.ultimate-guitar.com/tab/grand-funk-railroad/bad-time-chords-1021414"
+     "url": "https://tabs.ultimate-guitar.com/tab/grand-funk-railroad/bad-time-chords-1021414",
+     "instrumento": "guitarra"
     },
     "t2": {
      "nombre": "Tablatura · Ultimate Guitar",
-     "url": "https://tabs.ultimate-guitar.com/tab/grand-funk-railroad/bad-time-tabs-355792"
+     "url": "https://tabs.ultimate-guitar.com/tab/grand-funk-railroad/bad-time-tabs-355792",
+     "instrumento": "guitarra"
     },
     "t3": {
      "nombre": "Acordes · Ultimate Guitar · versión The Jayhawks",
-     "url": "https://tabs.ultimate-guitar.com/tab/the-jayhawks/bad-time-chords-72333"
+     "url": "https://tabs.ultimate-guitar.com/tab/the-jayhawks/bad-time-chords-72333",
+     "instrumento": "guitarra"
+    },
+    "t4": {
+     "nombre": "Bajo · Songsterr",
+     "url": "https://www.songsterr.com/a/wsa/grand-funk-railroad-bad-time-tab-s418006t8",
+     "instrumento": "bajo"
     }
    }
   },
@@ -1140,11 +1998,23 @@
    "tabs": {
     "t1": {
      "nombre": "Acordes · Ultimate Guitar",
-     "url": "https://tabs.ultimate-guitar.com/tab/van-morrison/brown-eyed-girl-chords-8332"
+     "url": "https://tabs.ultimate-guitar.com/tab/van-morrison/brown-eyed-girl-chords-8332",
+     "instrumento": "guitarra"
     },
     "t2": {
      "nombre": "Tablatura · Ultimate Guitar",
-     "url": "https://tabs.ultimate-guitar.com/tab/van-morrison/brown-eyed-girl-tabs-97120"
+     "url": "https://tabs.ultimate-guitar.com/tab/van-morrison/brown-eyed-girl-tabs-97120",
+     "instrumento": "guitarra"
+    },
+    "t3": {
+     "nombre": "Bajo · Songsterr",
+     "url": "https://www.songsterr.com/a/wsa/van-morrison-brown-eyed-girl-bass-tab-s309",
+     "instrumento": "bajo"
+    },
+    "t4": {
+     "nombre": "Batería · Songsterr",
+     "url": "https://www.songsterr.com/a/wsa/van-morrison-brown-eyed-girl-drums-drum-tab-s5187433",
+     "instrumento": "bateria"
     }
    }
   },
@@ -1154,15 +2024,28 @@
    "tabs": {
     "t1": {
      "nombre": "Acordes · Ultimate Guitar",
-     "url": "https://tabs.ultimate-guitar.com/tab/the-beatles/dont-bother-me-chords-60695"
+     "url": "https://tabs.ultimate-guitar.com/tab/the-beatles/dont-bother-me-chords-60695",
+     "instrumento": "guitarra"
     },
     "t2": {
      "nombre": "Tablatura · Ultimate Guitar",
-     "url": "https://tabs.ultimate-guitar.com/tab/the-beatles/dont-bother-me-tabs-107462"
+     "url": "https://tabs.ultimate-guitar.com/tab/the-beatles/dont-bother-me-tabs-107462",
+     "instrumento": "guitarra"
     },
     "t3": {
      "nombre": "Acordes · Songsterr",
-     "url": "https://www.songsterr.com/a/wsa/beatles-dont-bother-me-chords-s22762"
+     "url": "https://www.songsterr.com/a/wsa/beatles-dont-bother-me-chords-s22762",
+     "instrumento": "guitarra"
+    },
+    "t4": {
+     "nombre": "Bajo · Songsterr",
+     "url": "https://www.songsterr.com/a/wsa/beatles-dont-bother-me-bass-tab-s22762",
+     "instrumento": "bajo"
+    },
+    "t5": {
+     "nombre": "Batería · Songsterr",
+     "url": "https://www.songsterr.com/a/wsa/beatles-dont-bother-me-drum-tab-s22762",
+     "instrumento": "bateria"
     }
    }
   },
@@ -1173,15 +2056,28 @@
    "tabs": {
     "t1": {
      "nombre": "Acordes · Ultimate Guitar",
-     "url": "https://tabs.ultimate-guitar.com/tab/commodores/easy-chords-829907"
+     "url": "https://tabs.ultimate-guitar.com/tab/commodores/easy-chords-829907",
+     "instrumento": "guitarra"
     },
     "t2": {
      "nombre": "Tablatura · Ultimate Guitar",
-     "url": "https://tabs.ultimate-guitar.com/tab/commodores/easy-tabs-3793670"
+     "url": "https://tabs.ultimate-guitar.com/tab/commodores/easy-tabs-3793670",
+     "instrumento": "guitarra"
     },
     "t3": {
      "nombre": "Acordes · Songsterr",
-     "url": "https://www.songsterr.com/a/wsa/commodores-easy-chords-s66884"
+     "url": "https://www.songsterr.com/a/wsa/commodores-easy-chords-s66884",
+     "instrumento": "guitarra"
+    },
+    "t4": {
+     "nombre": "Bajo · Songsterr",
+     "url": "https://www.songsterr.com/a/wsa/commodores-easy-bass-tab-s66884",
+     "instrumento": "bajo"
+    },
+    "t5": {
+     "nombre": "Batería · Songsterr",
+     "url": "https://www.songsterr.com/a/wsa/commodores-easy-drum-tab-s66884",
+     "instrumento": "bateria"
     }
    }
   },
@@ -1191,15 +2087,28 @@
    "tabs": {
     "t1": {
      "nombre": "Acordes · Ultimate Guitar",
-     "url": "https://tabs.ultimate-guitar.com/tab/david-bowie/heroes-chords-150414"
+     "url": "https://tabs.ultimate-guitar.com/tab/david-bowie/heroes-chords-150414",
+     "instrumento": "guitarra"
     },
     "t2": {
      "nombre": "Tablatura · Ultimate Guitar",
-     "url": "https://tabs.ultimate-guitar.com/tab/david-bowie/heroes-tabs-399843"
+     "url": "https://tabs.ultimate-guitar.com/tab/david-bowie/heroes-tabs-399843",
+     "instrumento": "guitarra"
     },
     "t3": {
      "nombre": "Acordes · Songsterr",
-     "url": "https://www.songsterr.com/a/wsa/david-bowie-heroes-chords-s3291"
+     "url": "https://www.songsterr.com/a/wsa/david-bowie-heroes-chords-s3291",
+     "instrumento": "guitarra"
+    },
+    "t4": {
+     "nombre": "Bajo · Songsterr",
+     "url": "https://www.songsterr.com/a/wsa/david-bowie-heroes-album-version-bass-tab-s1329947",
+     "instrumento": "bajo"
+    },
+    "t5": {
+     "nombre": "Batería · Songsterr",
+     "url": "https://www.songsterr.com/a/wsa/david-bowie-heroes-drum-tab-s3291",
+     "instrumento": "bateria"
     }
    }
   },
@@ -1209,34 +2118,65 @@
    "tabs": {
     "t1": {
      "nombre": "Acordes · Ultimate Guitar",
-     "url": "https://tabs.ultimate-guitar.com/tab/the-who/i-cant-explain-chords-1043093"
+     "url": "https://tabs.ultimate-guitar.com/tab/the-who/i-cant-explain-chords-1043093",
+     "instrumento": "guitarra"
     },
     "t2": {
      "nombre": "Tablatura · Ultimate Guitar",
-     "url": "https://tabs.ultimate-guitar.com/tab/the-who/i-cant-explain-tabs-55780"
+     "url": "https://tabs.ultimate-guitar.com/tab/the-who/i-cant-explain-tabs-55780",
+     "instrumento": "guitarra"
     },
     "t3": {
      "nombre": "Acordes · Songsterr",
-     "url": "https://www.songsterr.com/a/wsa/who-i-cant-explain-chords-s21045"
+     "url": "https://www.songsterr.com/a/wsa/who-i-cant-explain-chords-s21045",
+     "instrumento": "guitarra"
+    },
+    "t4": {
+     "nombre": "Bajo · Songsterr",
+     "url": "https://www.songsterr.com/a/wsa/who-i-cant-explain-bass-tab-s21045",
+     "instrumento": "bajo"
+    },
+    "t5": {
+     "nombre": "Batería · Songsterr",
+     "url": "https://www.songsterr.com/a/wsa/who-i-cant-explain-drum-tab-s21045",
+     "instrumento": "bateria"
     }
    }
   },
   "c71": {
    "titulo": "I shall be released",
    "artista": "The Band",
-   "duda": "¿Versión de The Band o de Bob Dylan? El último enlace es el de Dylan.",
+   "duda": "¿Versión de The Band o de Bob Dylan? La otra versión va indicada en su enlace.",
    "tabs": {
     "t1": {
      "nombre": "Acordes · Ultimate Guitar",
-     "url": "https://tabs.ultimate-guitar.com/tab/the-band/i-shall-be-released-chords-473385"
+     "url": "https://tabs.ultimate-guitar.com/tab/the-band/i-shall-be-released-chords-473385",
+     "instrumento": "guitarra"
     },
     "t2": {
      "nombre": "Acordes · Songsterr",
-     "url": "https://www.songsterr.com/a/wsa/band-i-shall-be-released-chords-s259742"
+     "url": "https://www.songsterr.com/a/wsa/band-i-shall-be-released-chords-s259742",
+     "instrumento": "guitarra"
     },
     "t3": {
      "nombre": "Acordes · Ultimate Guitar · versión Bob Dylan",
-     "url": "https://tabs.ultimate-guitar.com/tab/bob-dylan/i-shall-be-released-chords-14873"
+     "url": "https://tabs.ultimate-guitar.com/tab/bob-dylan/i-shall-be-released-chords-14873",
+     "instrumento": "guitarra"
+    },
+    "t4": {
+     "nombre": "Bajo · Songsterr",
+     "url": "https://www.songsterr.com/a/wsa/band-i-shall-be-released-bass-tab-s259742",
+     "instrumento": "bajo"
+    },
+    "t5": {
+     "nombre": "Batería · Songsterr",
+     "url": "https://www.songsterr.com/a/wsa/band-i-shall-be-released-drum-tab-s259742",
+     "instrumento": "bateria"
+    },
+    "t6": {
+     "nombre": "Tablatura · Songsterr",
+     "url": "https://www.songsterr.com/a/wsa/band-i-shall-be-released-tab-s259742",
+     "instrumento": "guitarra"
     }
    }
   },
@@ -1246,15 +2186,28 @@
    "tabs": {
     "t1": {
      "nombre": "Acordes · Ultimate Guitar",
-     "url": "https://tabs.ultimate-guitar.com/tab/the-beatles/ill-be-back-chords-17291"
+     "url": "https://tabs.ultimate-guitar.com/tab/the-beatles/ill-be-back-chords-17291",
+     "instrumento": "guitarra"
     },
     "t2": {
      "nombre": "Tablatura · Ultimate Guitar",
-     "url": "https://tabs.ultimate-guitar.com/tab/the-beatles/ill-be-back-tabs-1714195"
+     "url": "https://tabs.ultimate-guitar.com/tab/the-beatles/ill-be-back-tabs-1714195",
+     "instrumento": "guitarra"
     },
     "t3": {
      "nombre": "Acordes · Songsterr",
-     "url": "https://www.songsterr.com/a/wsa/beatles-ill-be-back-chords-s22798"
+     "url": "https://www.songsterr.com/a/wsa/beatles-ill-be-back-chords-s22798",
+     "instrumento": "guitarra"
+    },
+    "t4": {
+     "nombre": "Bajo · Songsterr",
+     "url": "https://www.songsterr.com/a/wsa/beatles-ill-be-back-bass-tab-s22798",
+     "instrumento": "bajo"
+    },
+    "t5": {
+     "nombre": "Batería · Songsterr",
+     "url": "https://www.songsterr.com/a/wsa/beatles-ill-be-back-drum-tab-s22798",
+     "instrumento": "bateria"
     }
    }
   },
@@ -1264,34 +2217,50 @@
    "tabs": {
     "t1": {
      "nombre": "Acordes · Ultimate Guitar",
-     "url": "https://tabs.ultimate-guitar.com/tab/the-beatles/ive-just-seen-a-face-chords-17424"
+     "url": "https://tabs.ultimate-guitar.com/tab/the-beatles/ive-just-seen-a-face-chords-17424",
+     "instrumento": "guitarra"
     },
     "t2": {
      "nombre": "Tablatura · Ultimate Guitar",
-     "url": "https://tabs.ultimate-guitar.com/tab/the-beatles/ive-just-seen-a-face-tabs-110934"
+     "url": "https://tabs.ultimate-guitar.com/tab/the-beatles/ive-just-seen-a-face-tabs-110934",
+     "instrumento": "guitarra"
     },
     "t3": {
      "nombre": "Acordes · Songsterr",
-     "url": "https://www.songsterr.com/a/wsa/beatles-ive-just-seen-a-face-chords-s59157"
+     "url": "https://www.songsterr.com/a/wsa/beatles-ive-just-seen-a-face-chords-s59157",
+     "instrumento": "guitarra"
+    },
+    "t4": {
+     "nombre": "Bajo · Ultimate Guitar",
+     "url": "https://tabs.ultimate-guitar.com/tab/the-beatles/ive-just-seen-a-face-bass-638251",
+     "instrumento": "bajo"
+    },
+    "t5": {
+     "nombre": "Batería · Songsterr",
+     "url": "https://www.songsterr.com/a/wsa/beatles-ive-just-seen-a-face-drum-tab-s59157",
+     "instrumento": "bateria"
     }
    }
   },
   "c74": {
    "titulo": "Leaving here",
    "artista": "The Who",
-   "duda": "Original de Eddie Holland; la han hecho The Who, The Birds, Motörhead y Pearl Jam. ¿Cuál seguís? El último enlace es el de Pearl Jam.",
+   "duda": "Original de Eddie Holland; la han hecho The Who, The Birds, Motörhead y Pearl Jam. ¿Cuál seguís? La otra versión va indicada en su enlace.",
    "tabs": {
     "t1": {
      "nombre": "Tablatura · Whotabs",
-     "url": "https://www.thewho.net/whotabs/leavinghere.txt"
+     "url": "https://www.thewho.net/whotabs/leavinghere.txt",
+     "instrumento": "guitarra"
     },
     "t2": {
      "nombre": "Bajo · Whotabs",
-     "url": "https://www.thewho.net/whotabs/leavinghere-bass.txt"
+     "url": "https://www.thewho.net/whotabs/leavinghere-bass.txt",
+     "instrumento": "bajo"
     },
     "t3": {
      "nombre": "Tablatura · Ultimate Guitar · versión Pearl Jam",
-     "url": "https://tabs.ultimate-guitar.com/tab/pearl-jam/leaving-here-tabs-79351"
+     "url": "https://tabs.ultimate-guitar.com/tab/pearl-jam/leaving-here-tabs-79351",
+     "instrumento": "guitarra"
     }
    }
   },
@@ -1301,38 +2270,60 @@
    "tabs": {
     "t1": {
      "nombre": "Acordes · Songsterr",
-     "url": "https://www.songsterr.com/a/wsa/chuck-berry-no-particular-place-to-go-chords-s2531"
+     "url": "https://www.songsterr.com/a/wsa/chuck-berry-no-particular-place-to-go-chords-s2531",
+     "instrumento": "guitarra"
     },
     "t2": {
      "nombre": "Acordes · GuitarTabs.cc",
-     "url": "https://guitartabs.cc/tabs/c/chuck_berry/no_particular_place_to_go_crd_ver_4.html"
+     "url": "https://guitartabs.cc/tabs/c/chuck_berry/no_particular_place_to_go_crd_ver_4.html",
+     "instrumento": "guitarra"
     },
     "t3": {
      "nombre": "Bajo · Songsterr",
-     "url": "https://www.songsterr.com/a/wsa/chuck-berry-no-particular-place-to-go-bass-tab-s2531"
+     "url": "https://www.songsterr.com/a/wsa/chuck-berry-no-particular-place-to-go-bass-tab-s2531",
+     "instrumento": "bajo"
+    },
+    "t4": {
+     "nombre": "Batería · Songsterr",
+     "url": "https://www.songsterr.com/a/wsa/chuck-berry-no-particular-place-to-go-drum-tab-s2531",
+     "instrumento": "bateria"
+    },
+    "t5": {
+     "nombre": "Tablatura · Songsterr",
+     "url": "https://www.songsterr.com/a/wsa/chuck-berry-no-particular-place-to-go-tab-s2531",
+     "instrumento": "guitarra"
     }
    }
   },
   "c76": {
    "titulo": "On the road again",
    "artista": "Canned Heat",
-   "duda": "Supongo la de Canned Heat; Willie Nelson tiene otra canción con este título (último enlace).",
+   "duda": "Supongo la de Canned Heat; Willie Nelson tiene otra canción con este título (indicada en su enlace).",
    "tabs": {
     "t1": {
      "nombre": "Acordes · Ultimate Guitar",
-     "url": "https://tabs.ultimate-guitar.com/tab/canned-heat/on-the-road-again-chords-877946"
+     "url": "https://tabs.ultimate-guitar.com/tab/canned-heat/on-the-road-again-chords-877946",
+     "instrumento": "guitarra"
     },
     "t2": {
      "nombre": "Tablatura · Ultimate Guitar",
-     "url": "https://tabs.ultimate-guitar.com/tab/canned-heat/on-the-road-again-tabs-64361"
+     "url": "https://tabs.ultimate-guitar.com/tab/canned-heat/on-the-road-again-tabs-64361",
+     "instrumento": "guitarra"
     },
     "t3": {
      "nombre": "Acordes · Songsterr",
-     "url": "https://www.songsterr.com/a/wsa/canned-heat-on-the-road-again-chords-s27858"
+     "url": "https://www.songsterr.com/a/wsa/canned-heat-on-the-road-again-chords-s27858",
+     "instrumento": "guitarra"
     },
     "t4": {
      "nombre": "Acordes · Ultimate Guitar · versión Willie Nelson",
-     "url": "https://tabs.ultimate-guitar.com/tab/willie-nelson/on-the-road-again-chords-77936"
+     "url": "https://tabs.ultimate-guitar.com/tab/willie-nelson/on-the-road-again-chords-77936",
+     "instrumento": "guitarra"
+    },
+    "t5": {
+     "nombre": "Bajo · Songsterr",
+     "url": "https://www.songsterr.com/a/wsa/canned-heat-on-the-road-again-bass-tab-s27858",
+     "instrumento": "bajo"
     }
    }
   },
@@ -1342,15 +2333,28 @@
    "tabs": {
     "t1": {
      "nombre": "Acordes · Ultimate Guitar",
-     "url": "https://tabs.ultimate-guitar.com/tab/blondie/one-way-or-another-chords-467678"
+     "url": "https://tabs.ultimate-guitar.com/tab/blondie/one-way-or-another-chords-467678",
+     "instrumento": "guitarra"
     },
     "t2": {
      "nombre": "Tablatura · Ultimate Guitar",
-     "url": "https://tabs.ultimate-guitar.com/tab/blondie/one-way-or-another-tabs-272190"
+     "url": "https://tabs.ultimate-guitar.com/tab/blondie/one-way-or-another-tabs-272190",
+     "instrumento": "guitarra"
     },
     "t3": {
      "nombre": "Acordes · Songsterr",
-     "url": "https://www.songsterr.com/a/wsa/blondie-one-way-or-another-chords-s22628"
+     "url": "https://www.songsterr.com/a/wsa/blondie-one-way-or-another-chords-s22628",
+     "instrumento": "guitarra"
+    },
+    "t4": {
+     "nombre": "Bajo · Songsterr",
+     "url": "https://www.songsterr.com/a/wsa/blondie-one-way-or-another-bass-tab-s22628",
+     "instrumento": "bajo"
+    },
+    "t5": {
+     "nombre": "Batería · Songsterr",
+     "url": "https://www.songsterr.com/a/wsa/blondie-one-way-or-another-drums-only-isolated-drum-track-drum-tab-s3043941",
+     "instrumento": "bateria"
     }
    }
   },
@@ -1360,11 +2364,23 @@
    "tabs": {
     "t1": {
      "nombre": "Acordes · Ultimate Guitar",
-     "url": "https://tabs.ultimate-guitar.com/tab/wild-cherry/play-that-funky-music-chords-1397383"
+     "url": "https://tabs.ultimate-guitar.com/tab/wild-cherry/play-that-funky-music-chords-1397383",
+     "instrumento": "guitarra"
     },
     "t2": {
      "nombre": "Tablatura · Ultimate Guitar",
-     "url": "https://tabs.ultimate-guitar.com/tab/wild-cherry/play-that-funky-music-tabs-58037"
+     "url": "https://tabs.ultimate-guitar.com/tab/wild-cherry/play-that-funky-music-tabs-58037",
+     "instrumento": "guitarra"
+    },
+    "t3": {
+     "nombre": "Bajo · Songsterr",
+     "url": "https://www.songsterr.com/a/wsa/wild-cherry-play-that-funky-music-bass-tab-s82658",
+     "instrumento": "bajo"
+    },
+    "t4": {
+     "nombre": "Batería · Songsterr",
+     "url": "https://www.songsterr.com/a/wsa/wild-cherry-play-that-funky-music-wild-cherry-drum-tab-s38842",
+     "instrumento": "bateria"
     }
    }
   },
@@ -1375,11 +2391,13 @@
    "tabs": {
     "t1": {
      "nombre": "Acordes · Chordify (automático)",
-     "url": "https://chordify.net/chords/any-trouble-songs/playing-bogart-chords"
+     "url": "https://chordify.net/chords/any-trouble-songs/playing-bogart-chords",
+     "instrumento": "guitarra"
     },
     "t2": {
-     "nombre": "Tablatura · ChordU (automático)",
-     "url": "https://chordu.com/chords-tabs-any-trouble-playing-bogart-id_95KYEoheL1E"
+     "nombre": "Acordes · ChordU (automático)",
+     "url": "https://chordu.com/chords-tabs-any-trouble-playing-bogart-id_95KYEoheL1E",
+     "instrumento": "guitarra"
     }
    }
   },
@@ -1390,15 +2408,28 @@
    "tabs": {
     "t1": {
      "nombre": "Acordes · Ultimate Guitar",
-     "url": "https://tabs.ultimate-guitar.com/tab/the-sonics/psycho-chords-335947"
+     "url": "https://tabs.ultimate-guitar.com/tab/the-sonics/psycho-chords-335947",
+     "instrumento": "guitarra"
     },
     "t2": {
      "nombre": "Tablatura · Ultimate Guitar",
-     "url": "https://tabs.ultimate-guitar.com/tab/the-sonics/psycho-tabs-608997"
+     "url": "https://tabs.ultimate-guitar.com/tab/the-sonics/psycho-tabs-608997",
+     "instrumento": "guitarra"
     },
     "t3": {
      "nombre": "Acordes · Songsterr",
-     "url": "https://www.songsterr.com/a/wsa/sonics-psycho-chords-s248646"
+     "url": "https://www.songsterr.com/a/wsa/sonics-psycho-chords-s248646",
+     "instrumento": "guitarra"
+    },
+    "t4": {
+     "nombre": "Bajo · Songsterr",
+     "url": "https://www.songsterr.com/a/wsa/sonics-psycho-bass-tab-s2508049",
+     "instrumento": "bajo"
+    },
+    "t5": {
+     "nombre": "Batería · Songsterr",
+     "url": "https://www.songsterr.com/a/wsa/sonics-psycho-drum-tab-s2508049",
+     "instrumento": "bateria"
     }
    }
   },
@@ -1408,11 +2439,28 @@
    "tabs": {
     "t1": {
      "nombre": "Acordes · Ultimate Guitar",
-     "url": "https://tabs.ultimate-guitar.com/tab/otis-redding/sittin-on-the-dock-of-the-bay-chords-81840"
+     "url": "https://tabs.ultimate-guitar.com/tab/otis-redding/sittin-on-the-dock-of-the-bay-chords-81840",
+     "instrumento": "guitarra"
     },
     "t2": {
      "nombre": "Acordes · Songsterr",
-     "url": "https://www.songsterr.com/a/wsa/otis-redding-sittin-on-the-dock-of-the-bay-chords-s17070"
+     "url": "https://www.songsterr.com/a/wsa/otis-redding-sittin-on-the-dock-of-the-bay-chords-s17070",
+     "instrumento": "guitarra"
+    },
+    "t3": {
+     "nombre": "Bajo · Songsterr",
+     "url": "https://www.songsterr.com/a/wsa/otis-redding-sittin-on-the-dock-of-the-bay-bass-tab-s17070",
+     "instrumento": "bajo"
+    },
+    "t4": {
+     "nombre": "Batería · Songsterr",
+     "url": "https://songsterr.com/a/wsa/otis-redding-sittin-in-the-dock-of-the-bay-drum-tab-s17021",
+     "instrumento": "bateria"
+    },
+    "t5": {
+     "nombre": "Tablatura · Songsterr",
+     "url": "https://www.songsterr.com/a/wsa/otis-redding-sittin-on-the-dock-of-the-bay-tab-s17070",
+     "instrumento": "guitarra"
     }
    }
   },
@@ -1422,11 +2470,23 @@
    "tabs": {
     "t1": {
      "nombre": "Acordes · Songsterr",
-     "url": "https://www.songsterr.com/a/wsa/marshall-crenshaw-someday-someway-chords-s217171"
+     "url": "https://www.songsterr.com/a/wsa/marshall-crenshaw-someday-someway-chords-s217171",
+     "instrumento": "guitarra"
     },
     "t2": {
      "nombre": "Tablatura · Ultimate Guitar",
-     "url": "https://tabs.ultimate-guitar.com/tab/marshall-crenshaw/someday-someway-tabs-1540369"
+     "url": "https://tabs.ultimate-guitar.com/tab/marshall-crenshaw/someday-someway-tabs-1540369",
+     "instrumento": "guitarra"
+    },
+    "t3": {
+     "nombre": "Bajo · Songsterr",
+     "url": "https://www.songsterr.com/a/wsa/marshall-crenshaw-someday-someway-bass-tab-s1083967",
+     "instrumento": "bajo"
+    },
+    "t4": {
+     "nombre": "Batería · Songsterr",
+     "url": "https://www.songsterr.com/a/wsa/marshall-crenshaw-someday-someway-drum-tab-s1083967",
+     "instrumento": "bateria"
     }
    }
   },
@@ -1436,11 +2496,13 @@
    "tabs": {
     "t1": {
      "nombre": "Acordes · Ultimate Guitar (1)",
-     "url": "https://tabs.ultimate-guitar.com/tab/the-hollies/sorry-suzanne-chords-904447"
+     "url": "https://tabs.ultimate-guitar.com/tab/the-hollies/sorry-suzanne-chords-904447",
+     "instrumento": "guitarra"
     },
     "t2": {
      "nombre": "Acordes · Ultimate Guitar (2)",
-     "url": "https://tabs.ultimate-guitar.com/tab/the-hollies/sorry-suzanne-chords-1191425"
+     "url": "https://tabs.ultimate-guitar.com/tab/the-hollies/sorry-suzanne-chords-1191425",
+     "instrumento": "guitarra"
     }
    }
   },
@@ -1450,15 +2512,28 @@
    "tabs": {
     "t1": {
      "nombre": "Acordes · Ultimate Guitar",
-     "url": "https://tabs.ultimate-guitar.com/tab/david-bowie/space-oddity-chords-105869"
+     "url": "https://tabs.ultimate-guitar.com/tab/david-bowie/space-oddity-chords-105869",
+     "instrumento": "guitarra"
     },
     "t2": {
      "nombre": "Tablatura · Ultimate Guitar",
-     "url": "https://tabs.ultimate-guitar.com/tab/david-bowie/space-oddity-tabs-456034"
+     "url": "https://tabs.ultimate-guitar.com/tab/david-bowie/space-oddity-tabs-456034",
+     "instrumento": "guitarra"
     },
     "t3": {
      "nombre": "Acordes · Songsterr",
-     "url": "https://www.songsterr.com/a/wsa/david-bowie-space-oddity-chords-s365"
+     "url": "https://www.songsterr.com/a/wsa/david-bowie-space-oddity-chords-s365",
+     "instrumento": "guitarra"
+    },
+    "t4": {
+     "nombre": "Bajo · Songsterr",
+     "url": "https://www.songsterr.com/a/wsa/david-bowie-space-oddity-bass-tab-s365",
+     "instrumento": "bajo"
+    },
+    "t5": {
+     "nombre": "Batería · Songsterr",
+     "url": "https://www.songsterr.com/a/wsa/david-bowie-space-oddity-drum-tab-s365",
+     "instrumento": "bateria"
     }
    }
   },
@@ -1468,15 +2543,28 @@
    "tabs": {
     "t1": {
      "nombre": "Acordes · Ultimate Guitar",
-     "url": "https://tabs.ultimate-guitar.com/tab/eddie-cochran/summertime-blues-chords-676964"
+     "url": "https://tabs.ultimate-guitar.com/tab/eddie-cochran/summertime-blues-chords-676964",
+     "instrumento": "guitarra"
     },
     "t2": {
      "nombre": "Tablatura · Ultimate Guitar",
-     "url": "https://tabs.ultimate-guitar.com/tab/eddie-cochran/summertime-blues-tabs-1408127"
+     "url": "https://tabs.ultimate-guitar.com/tab/eddie-cochran/summertime-blues-tabs-1408127",
+     "instrumento": "guitarra"
     },
     "t3": {
      "nombre": "Acordes · Songsterr",
-     "url": "https://www.songsterr.com/a/wsa/eddie-cochran-summertime-blues-chords-s4295"
+     "url": "https://www.songsterr.com/a/wsa/eddie-cochran-summertime-blues-chords-s4295",
+     "instrumento": "guitarra"
+    },
+    "t4": {
+     "nombre": "Bajo · Songsterr",
+     "url": "https://www.songsterr.com/a/wsa/eddie-cochran-summertime-blues-bass-tab-s490820",
+     "instrumento": "bajo"
+    },
+    "t5": {
+     "nombre": "Batería · Songsterr",
+     "url": "https://www.songsterr.com/a/wsa/eddie-cochran-summertime-blues-drum-tab-s490820",
+     "instrumento": "bateria"
     }
    }
   },
@@ -1486,15 +2574,33 @@
    "tabs": {
     "t1": {
      "nombre": "Acordes · Ultimate Guitar",
-     "url": "https://tabs.ultimate-guitar.com/tab/bobby-hebb/sunny-chords-70791"
+     "url": "https://tabs.ultimate-guitar.com/tab/bobby-hebb/sunny-chords-70791",
+     "instrumento": "guitarra"
     },
     "t2": {
      "nombre": "Acordes · Songsterr",
-     "url": "https://www.songsterr.com/a/wsa/bobby-hebb-sunny-chords-s27226"
+     "url": "https://www.songsterr.com/a/wsa/bobby-hebb-sunny-chords-s27226",
+     "instrumento": "guitarra"
     },
     "t3": {
      "nombre": "Bajo · Ultimate Guitar",
-     "url": "https://tabs.ultimate-guitar.com/tab/bobby-hebb/sunny-bass-11545"
+     "url": "https://tabs.ultimate-guitar.com/tab/bobby-hebb/sunny-bass-11545",
+     "instrumento": "bajo"
+    },
+    "t4": {
+     "nombre": "Bajo · Songsterr",
+     "url": "https://www.songsterr.com/a/wsa/bobby-hebb-sunny-bass-tab-s27226",
+     "instrumento": "bajo"
+    },
+    "t5": {
+     "nombre": "Batería · Songsterr · versión Martin Gioani",
+     "url": "https://www.songsterr.com/a/wsa/martin-gioani-sunny-bobby-hebb-drum-tab-s464573",
+     "instrumento": "bateria"
+    },
+    "t6": {
+     "nombre": "Tablatura · Songsterr",
+     "url": "https://www.songsterr.com/a/wsa/bobby-hebb-sunny-guitar-tab-s3534844",
+     "instrumento": "guitarra"
     }
    }
   },
@@ -1504,15 +2610,28 @@
    "tabs": {
     "t1": {
      "nombre": "Acordes · Ultimate Guitar",
-     "url": "https://tabs.ultimate-guitar.com/tab/thin-lizzy/the-boys-are-back-in-town-chords-86465"
+     "url": "https://tabs.ultimate-guitar.com/tab/thin-lizzy/the-boys-are-back-in-town-chords-86465",
+     "instrumento": "guitarra"
     },
     "t2": {
      "nombre": "Tablatura · Ultimate Guitar",
-     "url": "https://tabs.ultimate-guitar.com/tab/thin-lizzy/the-boys-are-back-in-town-tabs-86461"
+     "url": "https://tabs.ultimate-guitar.com/tab/thin-lizzy/the-boys-are-back-in-town-tabs-86461",
+     "instrumento": "guitarra"
     },
     "t3": {
      "nombre": "Acordes · Songsterr",
-     "url": "https://www.songsterr.com/a/wsa/thin-lizzy-the-boys-are-back-in-town-chords-s19634"
+     "url": "https://www.songsterr.com/a/wsa/thin-lizzy-the-boys-are-back-in-town-chords-s19634",
+     "instrumento": "guitarra"
+    },
+    "t4": {
+     "nombre": "Bajo · Songsterr",
+     "url": "https://www.songsterr.com/a/wsa/thin-lizzy-the-boys-are-back-in-town-e-standard-bass-tab-s1561243",
+     "instrumento": "bajo"
+    },
+    "t5": {
+     "nombre": "Batería · Songsterr",
+     "url": "https://www.songsterr.com/a/wsa/thin-lizzy-the-boys-are-back-in-town-drum-tab-s19634",
+     "instrumento": "bateria"
     }
    }
   },
@@ -1522,15 +2641,28 @@
    "tabs": {
     "t1": {
      "nombre": "Acordes · Ultimate Guitar",
-     "url": "https://tabs.ultimate-guitar.com/tab/the-who/the-kids-are-alright-chords-88253"
+     "url": "https://tabs.ultimate-guitar.com/tab/the-who/the-kids-are-alright-chords-88253",
+     "instrumento": "guitarra"
     },
     "t2": {
      "nombre": "Acordes · Songsterr",
-     "url": "https://www.songsterr.com/a/wsa/who-the-kids-are-alright-chords-s21009"
+     "url": "https://www.songsterr.com/a/wsa/who-the-kids-are-alright-chords-s21009",
+     "instrumento": "guitarra"
     },
     "t3": {
      "nombre": "Bajo · Ultimate Guitar",
-     "url": "https://tabs.ultimate-guitar.com/tab/the-who/the-kids-are-alright-bass-351114"
+     "url": "https://tabs.ultimate-guitar.com/tab/the-who/the-kids-are-alright-bass-351114",
+     "instrumento": "bajo"
+    },
+    "t4": {
+     "nombre": "Batería · Songsterr",
+     "url": "https://www.songsterr.com/a/wsa/who-the-kids-are-alright-official-drum-tab-s2640022",
+     "instrumento": "bateria"
+    },
+    "t5": {
+     "nombre": "Tablatura · Songsterr",
+     "url": "https://www.songsterr.com/a/wsa/who-the-kids-are-alright-tab-s21009",
+     "instrumento": "guitarra"
     }
    }
   },
@@ -1540,15 +2672,28 @@
    "tabs": {
     "t1": {
      "nombre": "Acordes · Ultimate Guitar",
-     "url": "https://tabs.ultimate-guitar.com/tab/b-b-king/the-thrill-is-gone-chords-712526"
+     "url": "https://tabs.ultimate-guitar.com/tab/b-b-king/the-thrill-is-gone-chords-712526",
+     "instrumento": "guitarra"
     },
     "t2": {
      "nombre": "Tablatura · Ultimate Guitar",
-     "url": "https://tabs.ultimate-guitar.com/tab/b-b-king/the-thrill-is-gone-tabs-206969"
+     "url": "https://tabs.ultimate-guitar.com/tab/b-b-king/the-thrill-is-gone-tabs-206969",
+     "instrumento": "guitarra"
     },
     "t3": {
      "nombre": "Acordes · Songsterr",
-     "url": "https://www.songsterr.com/a/wsa/bb-king-the-thrill-is-gone-chords-s2316"
+     "url": "https://www.songsterr.com/a/wsa/bb-king-the-thrill-is-gone-chords-s2316",
+     "instrumento": "guitarra"
+    },
+    "t4": {
+     "nombre": "Bajo · Songsterr",
+     "url": "https://www.songsterr.com/a/wsa/bb-king-the-thrill-is-gone-bass-tab-s2316",
+     "instrumento": "bajo"
+    },
+    "t5": {
+     "nombre": "Batería · Songsterr",
+     "url": "https://www.songsterr.com/a/wsa/bb-king-the-thrill-is-gone-drum-tab-s389816",
+     "instrumento": "bateria"
     }
    }
   },
@@ -1558,15 +2703,28 @@
    "tabs": {
     "t1": {
      "nombre": "Acordes · Ultimate Guitar",
-     "url": "https://tabs.ultimate-guitar.com/tab/the-byrds/turn-turn-turn-to-everything-there-is-a-season-chords-1055233"
+     "url": "https://tabs.ultimate-guitar.com/tab/the-byrds/turn-turn-turn-to-everything-there-is-a-season-chords-1055233",
+     "instrumento": "guitarra"
     },
     "t2": {
      "nombre": "Tablatura · Ultimate Guitar",
-     "url": "https://tabs.ultimate-guitar.com/tab/the-byrds/turn-turn-turn-to-everything-there-is-a-season-tabs-62990"
+     "url": "https://tabs.ultimate-guitar.com/tab/the-byrds/turn-turn-turn-to-everything-there-is-a-season-tabs-62990",
+     "instrumento": "guitarra"
     },
     "t3": {
      "nombre": "Acordes · Songsterr",
-     "url": "https://www.songsterr.com/a/wsa/byrds-turn-turn-turn-chords-s61474"
+     "url": "https://www.songsterr.com/a/wsa/byrds-turn-turn-turn-chords-s61474",
+     "instrumento": "guitarra"
+    },
+    "t4": {
+     "nombre": "Bajo · Songsterr",
+     "url": "https://www.songsterr.com/a/wsa/byrds-turn-turn-turn-bass-tab-s61474",
+     "instrumento": "bajo"
+    },
+    "t5": {
+     "nombre": "Batería · Songsterr",
+     "url": "https://www.songsterr.com/a/wsa/byrds-turn-turn-turn-drum-tab-s61474",
+     "instrumento": "bateria"
     }
    }
   },
@@ -1576,15 +2734,28 @@
    "tabs": {
     "t1": {
      "nombre": "Acordes · Ultimate Guitar",
-     "url": "https://tabs.ultimate-guitar.com/tab/the-rolling-stones/under-my-thumb-chords-4084"
+     "url": "https://tabs.ultimate-guitar.com/tab/the-rolling-stones/under-my-thumb-chords-4084",
+     "instrumento": "guitarra"
     },
     "t2": {
      "nombre": "Tablatura · Ultimate Guitar",
-     "url": "https://tabs.ultimate-guitar.com/tab/the-rolling-stones/under-my-thumb-tabs-81072"
+     "url": "https://tabs.ultimate-guitar.com/tab/the-rolling-stones/under-my-thumb-tabs-81072",
+     "instrumento": "guitarra"
     },
     "t3": {
      "nombre": "Acordes · Songsterr",
-     "url": "https://www.songsterr.com/a/wsa/rolling-stones-under-my-thumb-chords-s17100"
+     "url": "https://www.songsterr.com/a/wsa/rolling-stones-under-my-thumb-chords-s17100",
+     "instrumento": "guitarra"
+    },
+    "t4": {
+     "nombre": "Bajo · Songsterr",
+     "url": "https://www.songsterr.com/a/wsa/rolling-stones-under-my-thumb-bass-tab-s17100",
+     "instrumento": "bajo"
+    },
+    "t5": {
+     "nombre": "Batería · Songsterr",
+     "url": "https://www.songsterr.com/a/wsa/rolling-stones-under-my-thumb-v3-drum-tab-s1438497",
+     "instrumento": "bateria"
     }
    }
   },
@@ -1594,15 +2765,28 @@
    "tabs": {
     "t1": {
      "nombre": "Acordes · Ultimate Guitar",
-     "url": "https://tabs.ultimate-guitar.com/tab/the-kinks/waterloo-sunset-chords-10226"
+     "url": "https://tabs.ultimate-guitar.com/tab/the-kinks/waterloo-sunset-chords-10226",
+     "instrumento": "guitarra"
     },
     "t2": {
      "nombre": "Tablatura · Ultimate Guitar",
-     "url": "https://tabs.ultimate-guitar.com/tab/the-kinks/waterloo-sunset-tabs-146038"
+     "url": "https://tabs.ultimate-guitar.com/tab/the-kinks/waterloo-sunset-tabs-146038",
+     "instrumento": "guitarra"
     },
     "t3": {
      "nombre": "Acordes · Songsterr",
-     "url": "https://www.songsterr.com/a/wsa/kinks-waterloo-sunset-chords-s60835"
+     "url": "https://www.songsterr.com/a/wsa/kinks-waterloo-sunset-chords-s60835",
+     "instrumento": "guitarra"
+    },
+    "t4": {
+     "nombre": "Bajo · Songsterr",
+     "url": "https://www.songsterr.com/a/wsa/kinks-waterloo-sunset-bass-tab-s60835",
+     "instrumento": "bajo"
+    },
+    "t5": {
+     "nombre": "Batería · Songsterr",
+     "url": "https://www.songsterr.com/a/wsa/kinks-waterloo-sunset-drum-tab-s60835",
+     "instrumento": "bateria"
     }
    }
   },
@@ -1612,15 +2796,28 @@
    "tabs": {
     "t1": {
      "nombre": "Acordes · Ultimate Guitar",
-     "url": "https://tabs.ultimate-guitar.com/tab/the-kinks/where-have-all-the-good-times-gone-chords-1055882"
+     "url": "https://tabs.ultimate-guitar.com/tab/the-kinks/where-have-all-the-good-times-gone-chords-1055882",
+     "instrumento": "guitarra"
     },
     "t2": {
      "nombre": "Acordes · Songsterr",
-     "url": "https://www.songsterr.com/a/wsa/kinks-where-have-all-the-good-times-gone-chords-s209940"
+     "url": "https://www.songsterr.com/a/wsa/kinks-where-have-all-the-good-times-gone-chords-s209940",
+     "instrumento": "guitarra"
     },
     "t3": {
      "nombre": "Tablatura · Songsterr",
-     "url": "https://www.songsterr.com/a/wsa/kinks-where-have-all-the-good-times-gone-tab-s209940"
+     "url": "https://www.songsterr.com/a/wsa/kinks-where-have-all-the-good-times-gone-tab-s209940",
+     "instrumento": "guitarra"
+    },
+    "t4": {
+     "nombre": "Bajo · Songsterr",
+     "url": "https://www.songsterr.com/a/wsa/kinks-where-have-all-the-good-times-gone-bass-tab-s209940",
+     "instrumento": "bajo"
+    },
+    "t5": {
+     "nombre": "Batería · Songsterr",
+     "url": "https://www.songsterr.com/a/wsa/kinks-where-have-all-the-good-times-gone-drum-tab-s209940",
+     "instrumento": "bateria"
     }
    }
   },
@@ -1630,15 +2827,28 @@
    "tabs": {
     "t1": {
      "nombre": "Acordes · Ultimate Guitar",
-     "url": "https://tabs.ultimate-guitar.com/tab/creedence-clearwater-revival/wholl-stop-the-rain-chords-45704"
+     "url": "https://tabs.ultimate-guitar.com/tab/creedence-clearwater-revival/wholl-stop-the-rain-chords-45704",
+     "instrumento": "guitarra"
     },
     "t2": {
      "nombre": "Tablatura · Ultimate Guitar",
-     "url": "https://tabs.ultimate-guitar.com/tab/creedence-clearwater-revival/wholl-stop-the-rain-tabs-672791"
+     "url": "https://tabs.ultimate-guitar.com/tab/creedence-clearwater-revival/wholl-stop-the-rain-tabs-672791",
+     "instrumento": "guitarra"
     },
     "t3": {
      "nombre": "Acordes · Songsterr",
-     "url": "https://www.songsterr.com/a/wsa/creedence-clearwater-revival-wholl-stop-the-rain-chords-s4322"
+     "url": "https://www.songsterr.com/a/wsa/creedence-clearwater-revival-wholl-stop-the-rain-chords-s4322",
+     "instrumento": "guitarra"
+    },
+    "t4": {
+     "nombre": "Bajo · Songsterr",
+     "url": "https://www.songsterr.com/a/wsa/creedence-clearwater-revival-wholl-stop-the-rain-bass-tab-s4322",
+     "instrumento": "bajo"
+    },
+    "t5": {
+     "nombre": "Batería · Songsterr · directo The Concert",
+     "url": "https://www.songsterr.com/a/wsa/creedence-clearwater-revival-wholl-stop-the-rain-the-concert-drum-tab-s2022248",
+     "instrumento": "bateria"
     }
    }
   },
@@ -1648,15 +2858,28 @@
    "tabs": {
     "t1": {
      "nombre": "Acordes · Ultimate Guitar",
-     "url": "https://tabs.ultimate-guitar.com/tab/the-rolling-stones/wild-horses-chords-4017"
+     "url": "https://tabs.ultimate-guitar.com/tab/the-rolling-stones/wild-horses-chords-4017",
+     "instrumento": "guitarra"
     },
     "t2": {
      "nombre": "Tablatura · Ultimate Guitar",
-     "url": "https://tabs.ultimate-guitar.com/tab/the-rolling-stones/wild-horses-tabs-4134949"
+     "url": "https://tabs.ultimate-guitar.com/tab/the-rolling-stones/wild-horses-tabs-4134949",
+     "instrumento": "guitarra"
     },
     "t3": {
      "nombre": "Acordes · Songsterr",
-     "url": "https://www.songsterr.com/a/wsa/rolling-stones-wild-horses-chords-s163"
+     "url": "https://www.songsterr.com/a/wsa/rolling-stones-wild-horses-chords-s163",
+     "instrumento": "guitarra"
+    },
+    "t4": {
+     "nombre": "Bajo · Songsterr",
+     "url": "https://www.songsterr.com/a/wsa/rolling-stones-wild-horses-bass-tab-s163",
+     "instrumento": "bajo"
+    },
+    "t5": {
+     "nombre": "Batería · Songsterr",
+     "url": "https://www.songsterr.com/a/wsa/rolling-stones-wild-horses-drum-tab-s163t4",
+     "instrumento": "bateria"
     }
    }
   },
@@ -1666,11 +2889,23 @@
    "tabs": {
     "t1": {
      "nombre": "Acordes · Songsterr",
-     "url": "https://www.songsterr.com/a/wsa/chuck-berry-you-never-can-tell-chords-s174657"
+     "url": "https://www.songsterr.com/a/wsa/chuck-berry-you-never-can-tell-chords-s174657",
+     "instrumento": "guitarra"
     },
     "t2": {
      "nombre": "Bajo · Songsterr",
-     "url": "https://www.songsterr.com/a/wsa/chuck-berry-you-never-can-tell-bass-tab-s415253"
+     "url": "https://www.songsterr.com/a/wsa/chuck-berry-you-never-can-tell-bass-tab-s415253",
+     "instrumento": "bajo"
+    },
+    "t3": {
+     "nombre": "Batería · Songsterr",
+     "url": "https://www.songsterr.com/a/wsa/chuck-berry-you-never-can-tell-drum-tab-s415253t1",
+     "instrumento": "bateria"
+    },
+    "t4": {
+     "nombre": "Tablatura · Songsterr",
+     "url": "https://www.songsterr.com/a/wsa/chuck-berry-chuck-berry-you-never-can-tell-1964-tab-s3131295",
+     "instrumento": "guitarra"
     }
    }
   },
@@ -1680,15 +2915,28 @@
    "tabs": {
     "t1": {
      "nombre": "Acordes · Ultimate Guitar",
-     "url": "https://tabs.ultimate-guitar.com/tab/david-bowie/ziggy-stardust-chords-17031"
+     "url": "https://tabs.ultimate-guitar.com/tab/david-bowie/ziggy-stardust-chords-17031",
+     "instrumento": "guitarra"
     },
     "t2": {
      "nombre": "Tablatura · Ultimate Guitar",
-     "url": "https://tabs.ultimate-guitar.com/tab/david-bowie/ziggy-stardust-tabs-430588"
+     "url": "https://tabs.ultimate-guitar.com/tab/david-bowie/ziggy-stardust-tabs-430588",
+     "instrumento": "guitarra"
     },
     "t3": {
      "nombre": "Acordes · Songsterr",
-     "url": "https://www.songsterr.com/a/wsa/david-bowie-ziggy-stardust-chords-s366"
+     "url": "https://www.songsterr.com/a/wsa/david-bowie-ziggy-stardust-chords-s366",
+     "instrumento": "guitarra"
+    },
+    "t4": {
+     "nombre": "Bajo · Songsterr",
+     "url": "https://www.songsterr.com/a/wsa/david-bowie-ziggy-stardust-bass-tab-s366",
+     "instrumento": "bajo"
+    },
+    "t5": {
+     "nombre": "Batería · Songsterr",
+     "url": "https://www.songsterr.com/a/wsa/david-bowie-ziggy-stardust-drum-tab-s366",
+     "instrumento": "bateria"
     }
    }
   }
