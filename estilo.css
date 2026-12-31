@@ -65,9 +65,6 @@ dialog .quienes{margin-left:1rem}
 .principal{display:grid;place-items:center;min-height:60px;padding:.75rem 1.25rem;border-radius:99px;background:var(--marfil);color:var(--noche);font-size:1.25rem;font-weight:500;text-align:center;text-decoration:none}
 .otras{display:flex;flex-wrap:wrap;align-items:center;gap:0 1.25rem;color:var(--suave)}
 .otras a{color:var(--marfil);text-decoration-color:var(--turquesa);text-underline-offset:4px;padding:.625rem 0}
-details{border-top:1px solid var(--linea);margin-top:1.5rem}
-summary{cursor:pointer;padding:.75rem 0;color:var(--suave)}
-details[open] summary{margin-bottom:.75rem}
 .vacio{padding:2rem 0}
 .puerta{max-width:28rem;margin:1rem 0 0}
 .puerta button{margin-top:1.25rem}
@@ -87,13 +84,7 @@ legend{padding:0;margin-bottom:.5rem}
 .opciones span{display:grid;place-items:center;min-height:44px;padding:0 1rem;border:1px solid var(--borde);border-radius:99px}
 .opciones input:checked+span{background:var(--mostaza);border-color:var(--mostaza);color:var(--noche);font-weight:500}
 .opciones input:focus-visible+span{outline:2px solid var(--marfil);outline-offset:3px}
-.tabs li{display:flex;justify-content:space-between;align-items:center;gap:1rem;border-bottom:1px solid var(--linea);min-height:48px}
-.tabs button{color:var(--suave);text-decoration-color:currentColor}
 .suave{color:var(--suave)}
-.nuevo-tab{display:grid;grid-template-columns:1fr 1fr auto;gap:.75rem;align-items:end;margin-top:1.25rem}
-.nuevo-tab .suave{grid-column:1/-1;margin:0}.nuevo-tab .error{grid-column:1/-1;margin:0}
-.campos{display:grid;grid-template-columns:1fr 1fr;gap:.875rem;margin-bottom:1.25rem}.ancho{grid-column:1/-1}
 .acciones{display:flex;flex-wrap:wrap;gap:.75rem}
-.borrar{color:#ff9a78!important;padding-left:0!important}
 code{overflow-wrap:anywhere}
-@media(max-width:34rem){.nuevo-tab,.campos{grid-template-columns:1fr}dialog{min-height:100dvh;border-radius:0}header{min-height:10rem}.disco{width:12rem}}
+@media(max-width:34rem){dialog{min-height:100dvh;border-radius:0}header{min-height:10rem}.disco{width:12rem}}

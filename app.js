@@ -263,7 +263,7 @@ function abrir(id) {
   if (!d.canciones[id]) return;
   const c = { id, ...d.canciones[id] };
   abierta = id;
-  const nTabs = el('div', {}), nEditar = el('ul', { className: 'tabs' });
+  const nTabs = el('div', {});
   const pintarTabs = () => {
     const todos = Object.entries(datos().canciones[id]?.tabs || {});
     const suyos = ordenarTabs(todos.map(([, t]) => ({ ...t, u: urlSegura(t.url || '') })).filter(t => t.u && instrumentoDe(t) === instrumento));
@@ -277,17 +277,11 @@ function abrir(id) {
     ] : [
       // Sin enlace guardado, el botón abre la búsqueda ya escrita.
       enlace({ u: urlBusqueda(c, instrumento) }, instrumento === 'letra' ? 'Buscar la letra' : `Buscar tablatura de ${que}`, 'principal'),
-      el('p', { className: 'suave' }, 'Aún no hay enlace guardado. Si lo encuentras, cópialo y pégalo aquí abajo para que lo tengan todos.'),
+      el('p', { className: 'suave' }, 'Aún no tenemos el enlace directo.'),
     ]).filter(Boolean));
-    nEditar.replaceChildren(...todos.map(([tid, t]) => el('li', {},
-      el('span', {}, `${INSTRUMENTOS[instrumentoDe(t)]}: ${t.nombre || t.url}`),
-      el('button', { type: 'button', className: 'plano', 'aria-label': `Quitar ${t.nombre || 'enlace'}`, onclick: () => { cambiar(['canciones', id, 'tabs', tid], null); pintarTabs(); } }, 'Quitar'))));
   };
   pintarTabs();
 
-  const url = el('input', { id: 't-url', type: 'text', inputMode: 'url', autocapitalize: 'off', placeholder: 'https://…' });
-  const nom = el('input', { id: 't-nom', type: 'text', maxLength: 60, placeholder: 'Tablatura, acordes, solo…' });
-  const error = el('p', { className: 'error', role: 'alert' });
   const marca = el('div', {});
   const pintarMarca = () => marca.replaceChildren(botonVotar(id, () => { if (!marca.isConnected) return; pintarMarca(); marca.firstChild.focus(); }), quienes(id), botonFijar(id, () => { pintarMarca(); marca.lastChild.focus(); }));
   pintarMarca();
@@ -297,22 +291,7 @@ function abrir(id) {
     c.artista && el('p', { className: 'de' }, c.artista),
     elegirInstrumento('instrumento', () => { pintarTabs(); $('.barra').firstChild.querySelectorAll('input')[claves.indexOf(instrumento)].checked = true; }), nTabs,
     marca,
-    el('details', { open: !Object.keys(c.tabs || {}).length }, el('summary', {}, 'Añadir o quitar enlaces'), nEditar,
-    el('form', { className: 'nuevo-tab', onsubmit: e => {
-      e.preventDefault();
-      const u = urlSegura(url.value);
-      if (!url.value.trim() || !u) { error.textContent = 'Ese enlace no es válido. Copia la dirección completa de la página.'; return; }
-      error.textContent = '';
-      cambiar(['canciones', id, 'tabs', crypto.randomUUID().slice(0, 8)], { nombre: nom.value.trim() || new URL(u).hostname, url: u, instrumento });
-      url.value = nom.value = ''; pintarTabs();
-    } },
-    el('div', { className: 'campo' }, el('label', { htmlFor: 't-url' }, 'Enlace'), url),
-    el('div', { className: 'campo' }, el('label', { htmlFor: 't-nom' }, 'Qué es'), nom),
-    el('button', { type: 'submit' }, 'Añadir enlace'), error, el('p', { className: 'suave' }, 'Se añade a lo que tengas elegido arriba: guitarra, bajo, batería o letra.')),
-    el('button', { type: 'button', className: 'plano borrar', onclick: e => {
-      if (e.target.dataset.seguro) { ficha.close(); cambiar(['canciones', id], null); }
-      else { e.target.dataset.seguro = '1'; e.target.textContent = 'Pulsa otra vez para borrarla para todos'; }
-    } }, 'Borrar canción'))].filter(Boolean));
+  ].filter(Boolean));
   if (!ficha.open) ficha.showModal();
   ficha.scrollTop = 0;
 }
