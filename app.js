@@ -1,4 +1,4 @@
-import { aplicar, ESTADOS, NIVELES, listar, urlSegura } from './datos.js';
+import { aplicar, ESTADOS, NIVELES, listar, urlSegura, INSTRUMENTOS, instrumentoDe } from './datos.js';
 import { leer, guardar } from './nube.js';
 
 const $ = s => document.querySelector(s);
@@ -11,6 +11,8 @@ const mem = {
 };
 let clave = mem.leer('clave', null);
 let nombre = mem.leer('nombre', null);
+let instrumento = mem.leer('instrumento', 'guitarra'); // el último elegido en este dispositivo
+if (!Object.hasOwn(INSTRUMENTOS, instrumento)) instrumento = 'guitarra';
 let base = mem.leer('datos', null);       // última versión leída de GitHub
 let cola = mem.leer('cola', []);          // cambios aún sin subir
 const filtro = { texto: '', estado: '' };
@@ -192,20 +194,26 @@ function abrir(id) {
   const c = { id, ...d.canciones[id] };
   abierta = id;
   const nTabs = el('ul', { className: 'tabs' });
+  const selector = el('div', {});
+  const claves = Object.keys(INSTRUMENTOS);
   const pintarTabs = () => {
-    const tabs = Object.entries(datos().canciones[id]?.tabs || {});
+    const todos = Object.entries(datos().canciones[id]?.tabs || {});
+    const tabs = todos.filter(([, t]) => instrumentoDe(t) === instrumento);
+    const cuantos = claves.map(k => `${INSTRUMENTOS[k]} (${todos.filter(([, t]) => instrumentoDe(t) === k).length})`);
+    if (!selector.firstChild) selector.append(opciones('instrumento', 'Instrumento', cuantos, claves.indexOf(instrumento), i => { instrumento = claves[i]; mem.poner('instrumento', instrumento); pintarTabs(); }));
+    selector.querySelectorAll('.opciones span').forEach((s, i) => { s.textContent = cuantos[i]; });
     nTabs.replaceChildren(...tabs.map(([tid, t]) => {
       const u = urlSegura(t.url || '');
       return el('li', {},
         u ? el('a', { href: u, target: '_blank', rel: 'noopener noreferrer' }, t.nombre || new URL(u).hostname) : el('span', {}, t.nombre || 'Enlace no válido'),
         el('button', { type: 'button', className: 'plano', 'aria-label': `Quitar ${t.nombre || 'enlace'}`, onclick: () => { cambiar(['canciones', id, 'tabs', tid], null); pintarTabs(); } }, 'Quitar'));
     }));
-    if (!tabs.length) nTabs.append(el('li', { className: 'suave' }, 'Todavía no hay ninguno.'));
+    if (!tabs.length) nTabs.append(el('li', { className: 'suave' }, `Todavía no hay nada de ${INSTRUMENTOS[instrumento].toLowerCase()}. Si encuentras algo, añade el enlace aquí abajo.`));
   };
   pintarTabs();
 
   const url = el('input', { id: 't-url', type: 'text', inputMode: 'url', autocapitalize: 'off', placeholder: 'https://…' });
-  const nom = el('input', { id: 't-nom', type: 'text', maxLength: 60, placeholder: 'Bajo, acordes, solo…' });
+  const nom = el('input', { id: 't-nom', type: 'text', maxLength: 60, placeholder: 'Tablatura, acordes, solo…' });
   const error = el('p', { className: 'error', role: 'alert' });
   const otros = Object.keys(d.miembros || {}).filter(g => g !== nombre);
 
@@ -215,13 +223,13 @@ function abrir(id) {
     opciones('estado', 'Estado', ESTADOS, Math.max(0, ESTADOS.indexOf(c.estado)), i => cambiar(['canciones', id, 'estado'], ESTADOS[i])),
     opciones('nivel', `¿Cómo la llevas, ${nombre}?`, NIVELES, c.nivel?.[nombre] || 0, i => cambiar(['canciones', id, 'nivel', nombre], i)),
     otros.length > 0 && el('p', { className: 'resto' }, otros.map(g => el('span', {}, `${g}: `, el('b', {}, NIVELES[c.nivel?.[g] || 0].toLowerCase())))),
-    el('h3', {}, 'Tabulados y acordes'), nTabs,
+    el('h3', {}, 'Tablaturas y acordes'), selector, nTabs,
     el('form', { className: 'nuevo-tab', onsubmit: e => {
       e.preventDefault();
       const u = urlSegura(url.value);
       if (!url.value.trim() || !u) { error.textContent = 'Ese enlace no es válido. Copia la dirección completa de la página.'; return; }
       error.textContent = '';
-      cambiar(['canciones', id, 'tabs', crypto.randomUUID().slice(0, 8)], { nombre: nom.value.trim() || new URL(u).hostname, url: u });
+      cambiar(['canciones', id, 'tabs', crypto.randomUUID().slice(0, 8)], { nombre: nom.value.trim() || new URL(u).hostname, url: u, instrumento });
       url.value = nom.value = ''; pintarTabs();
     } },
     el('div', { className: 'campo' }, el('label', { htmlFor: 't-url' }, 'Enlace'), url),

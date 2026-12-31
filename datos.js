@@ -22,6 +22,15 @@ export function aplicar(datos, cambios) {
 export const ESTADOS = ['Pendiente', 'Ensayando', 'Lista', 'Aparcada'];
 export const NIVELES = ['Sin mirar', 'A medias', 'Me la sé'];
 
+export const INSTRUMENTOS = { guitarra: 'Guitarra', bajo: 'Bajo', bateria: 'Batería' };
+
+// Los enlaces antiguos no llevan instrumento: se deduce del nombre.
+export function instrumentoDe(tab) {
+  if (Object.hasOwn(INSTRUMENTOS, tab.instrumento || '')) return tab.instrumento;
+  const n = limpiar(tab.nombre);
+  return /\b(bajo|bass)\b/.test(n) ? 'bajo' : /\b(bateria|drums?)\b/.test(n) ? 'bateria' : 'guitarra';
+}
+
 export const limpiar = s => (s || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[’']/g, '');
 
 export function listar(datos, { texto = '', estado = '' } = {}) {

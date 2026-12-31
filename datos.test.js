@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
-import { aplicar, listar, urlSegura, aBase64, deBase64 } from './datos.js';
+import { aplicar, listar, urlSegura, aBase64, deBase64, instrumentoDe } from './datos.js';
 
 test('dos personas que editan a la vez no se pisan', () => {
   const d = { canciones: { a: { titulo: 'A' } } };
@@ -25,4 +25,10 @@ test('solo acepta enlaces web', () => {
 test('base64 con acentos', () => assert.equal(deBase64(aBase64('nº 9 ñ ’ 🎸')), 'nº 9 ñ ’ 🎸'));
 test('el repertorio inicial tiene las 97 canciones', () => {
   assert.equal(listar(JSON.parse(readFileSync(new URL('./inicial.json', import.meta.url)))).length, 97);
+});
+test('clasifica los enlaces por instrumento', () => {
+  assert.equal(instrumentoDe({ nombre: 'Bajo · Songsterr' }), 'bajo');
+  assert.equal(instrumentoDe({ nombre: 'Batería · Songsterr' }), 'bateria');
+  assert.equal(instrumentoDe({ nombre: 'Acordes · Ultimate Guitar' }), 'guitarra');
+  assert.equal(instrumentoDe({ nombre: 'Solo', instrumento: 'bajo' }), 'bajo');
 });
