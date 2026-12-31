@@ -24,29 +24,32 @@ button.plano{background:none;color:inherit;text-decoration:underline;text-decora
 input,textarea{width:100%;min-height:44px;padding:.5rem .875rem;border:1px solid var(--borde);border-radius:4px;background:var(--campo)}
 ::placeholder{color:#949cac;opacity:1}
 #aviso{margin:0 auto 1rem;padding:.5rem 1.25rem;max-width:69.5rem;background:var(--mostaza);color:var(--noche);border-radius:4px}
-.barra{display:grid;grid-template-columns:1fr auto;gap:.75rem;padding-bottom:1.25rem}
-#filtros{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:0 1.5rem}
+.barra{display:grid;gap:.75rem;padding-bottom:1.25rem}.barra fieldset{margin:0}
+#filtros{display:flex;flex-wrap:wrap;gap:0 1.5rem}
 #filtros button{background:none;color:var(--suave);padding:.375rem 0;border-radius:0;font-weight:400;border-bottom:2px solid transparent}
 #filtros button[aria-pressed=true]{color:var(--marfil);border-color:var(--mostaza);font-weight:500}
 #filtros span{font-variant-numeric:tabular-nums}
 ul{list-style:none;margin:0;padding:0}
 #lista{columns:26rem 2;column-gap:3.5rem;border-top:1px solid var(--linea)}
 #lista li{break-inside:avoid}
-.tira{display:grid;grid-template-columns:1rem 1fr auto;gap:0 1rem;align-items:baseline;width:100%;padding:.8125rem 0;border-radius:0;border-bottom:1px solid var(--linea);background:none;color:var(--marfil);text-align:left;font-weight:400}
+.tira{display:grid;grid-template-columns:1fr auto;gap:0 1rem;align-items:baseline;width:100%;padding:.8125rem 0;border-radius:0;border-bottom:1px solid var(--linea);background:none;color:var(--marfil);text-align:left;font-weight:400}
 .tira:focus-visible{outline-offset:-2px}
 .tira strong{font:500 1.1875rem/1.25 Besley,Georgia,serif;overflow-wrap:anywhere}
-.tira .artista{grid-column:2;color:var(--suave)}
-.tira .estado{grid-column:3;grid-row:1;text-align:right}
-.tira .saben{grid-column:3;grid-row:2;text-align:right;color:var(--suave);font-size:1rem;font-variant-numeric:tabular-nums}
-/* El disco se va llenando: vacío, a medias, lleno. */
-.marca{width:1rem;height:1rem;border-radius:50%;border:2px solid var(--c);align-self:center;--c:var(--naranja)}
-[data-estado=Ensayando] .marca{--c:var(--mostaza);background:linear-gradient(90deg,var(--c) 50%,transparent 50%)}
-[data-estado=Lista] .marca{--c:var(--turquesa);background:var(--c)}
-[data-estado=Aparcada] .marca{--c:var(--borde);height:0;border-width:1px;border-radius:0}
+.tira .artista{grid-column:1;color:var(--suave)}
+.tira .estado{grid-column:2;grid-row:1}
 .tira .estado{color:var(--suave)}
 .tira[data-estado=Ensayando] .estado{color:var(--mostaza)}
 .tira[data-estado=Lista] .estado{color:var(--turquesa)}
 @media(hover:hover){.tira:hover strong{color:var(--mostaza)}}
+.anadir{margin-top:1.5rem}
+.de{margin:-.75rem 0 1.25rem;color:var(--suave)}
+.principal{display:grid;place-items:center;min-height:60px;padding:.75rem 1.25rem;border-radius:99px;background:var(--marfil);color:var(--noche);font-size:1.25rem;font-weight:500;text-align:center;text-decoration:none}
+.otras{display:flex;flex-wrap:wrap;align-items:center;gap:0 1.25rem;color:var(--suave)}
+.otras a{color:var(--marfil);text-decoration-color:var(--turquesa);text-underline-offset:4px;padding:.625rem 0}
+.notas{white-space:pre-wrap}
+details{border-top:1px solid var(--linea);margin-top:1.5rem}
+summary{cursor:pointer;padding:.75rem 0;color:var(--suave)}
+details[open] summary{margin-bottom:.75rem}
 .vacio{padding:2rem 0}
 .puerta{max-width:28rem;margin:1rem 0 0}
 .puerta button{margin-top:1.25rem}
@@ -69,11 +72,10 @@ legend{padding:0;margin-bottom:.5rem}
 .opciones input:focus-visible+span{outline:2px solid var(--marfil);outline-offset:3px}
 .resto{display:flex;flex-wrap:wrap;gap:.25rem 1.25rem;margin:0;color:var(--suave)}.resto b{color:var(--marfil);font-weight:500}
 .tabs li{display:flex;justify-content:space-between;align-items:center;gap:1rem;border-bottom:1px solid var(--linea);min-height:48px}
-.tabs a{color:var(--marfil);text-decoration-color:var(--turquesa);text-decoration-thickness:2px;text-underline-offset:5px;padding:.625rem 0;overflow-wrap:anywhere;flex:1}
 .tabs button{color:var(--suave);text-decoration-color:currentColor}
 .suave{color:var(--suave)}
 .nuevo-tab{display:grid;grid-template-columns:1fr 1fr auto;gap:.75rem;align-items:end;margin-top:1.25rem}
-.nuevo-tab .error{grid-column:1/-1;margin:0}
+.nuevo-tab .suave{grid-column:1/-1;margin:0}.nuevo-tab .error{grid-column:1/-1;margin:0}
 .campos{display:grid;grid-template-columns:1fr 1fr;gap:.875rem;margin-bottom:1.25rem}.ancho{grid-column:1/-1}
 .acciones{display:flex;flex-wrap:wrap;gap:.75rem}
 .borrar{color:#ff9a78!important;padding-left:0!important}

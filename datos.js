@@ -31,6 +31,8 @@ export function instrumentoDe(tab) {
   return /\b(bajo|bass)\b/.test(n) ? 'bajo' : /\b(bateria|drums?)\b/.test(n) ? 'bateria' : 'guitarra';
 }
 
+export const esAcordes = tab => /\bacordes\b|\bchords?\b/.test(limpiar(tab.nombre));
+
 export const limpiar = s => (s || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[’']/g, '');
 
 export function listar(datos, { texto = '', estado = '' } = {}) {

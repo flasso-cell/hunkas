@@ -1,4 +1,4 @@
-import { aplicar, ESTADOS, NIVELES, listar, urlSegura, INSTRUMENTOS, instrumentoDe } from './datos.js';
+import { aplicar, ESTADOS, NIVELES, listar, urlSegura, INSTRUMENTOS, instrumentoDe, esAcordes } from './datos.js';
 import { leer, guardar } from './nube.js';
 
 const $ = s => document.querySelector(s);
@@ -135,38 +135,42 @@ function pantallaNombre() {
   campo.focus();
 }
 
+const claves = Object.keys(INSTRUMENTOS);
+const elegirInstrumento = (grupo, luego) => opciones(grupo, 'Mi instrumento', Object.values(INSTRUMENTOS), claves.indexOf(instrumento), i => {
+  instrumento = claves[i]; mem.poner('instrumento', instrumento); luego?.();
+});
+
 function montarLista() {
-  const buscador = el('input', { type: 'search', placeholder: 'Buscar', value: filtro.texto, 'aria-label': 'Buscar canción o artista', oninput: e => { filtro.texto = e.target.value; pintarLista(); } });
   vista.replaceChildren(
     el('div', { className: 'barra' },
-      buscador,
-      el('button', { type: 'button', onclick: nueva }, 'Añadir canción'),
+      elegirInstrumento('instrumento-lista'),
+      el('input', { type: 'search', placeholder: 'Buscar canción', value: filtro.texto, 'aria-label': 'Buscar canción', oninput: e => { filtro.texto = e.target.value; pintarLista(); } }),
       el('div', { id: 'filtros', role: 'group', 'aria-label': 'Filtrar por estado' })),
-    el('ul', { id: 'lista' }));
+    el('ul', { id: 'lista' }),
+    el('button', { type: 'button', className: 'plano anadir', onclick: nueva }, 'Añadir canción'));
 }
 
 function pintarLista() {
   const d = datos();
-  const botones = ['', ...ESTADOS].map(e => el('button', {
+  // Los filtros solo aparecen cuando el grupo ya ha empezado a marcar canciones.
+  const usados = ESTADOS.slice(1).filter(e => listar(d, { estado: e }).length);
+  if (filtro.estado && !usados.includes(filtro.estado)) filtro.estado = '';
+  $('#filtros').hidden = !usados.length;
+  $('#filtros').replaceChildren(...['', ...usados].map(e => el('button', {
     type: 'button', 'aria-pressed': String(filtro.estado === e), 'data-estado': e,
     onclick: () => { filtro.estado = e; pintarLista(); $(`#filtros [data-estado="${e}"]`).focus(); },
-  }, `${e || 'Todas'} `, el('span', {}, listar(d, { estado: e }).length)));
-  $('#filtros').replaceChildren(...botones);
+  }, e || 'Todas')));
 
-  const gente = Object.keys(d.miembros || {});
   const canciones = listar(d, filtro);
   const foco = document.activeElement?.dataset?.id;
   $('#lista').replaceChildren(...canciones.map(c => {
-    const saben = gente.filter(g => c.nivel?.[g] === 2).length;
     const estado = c.estado || ESTADOS[0];
     return el('li', {}, el('button', { type: 'button', className: 'tira', 'data-id': c.id, 'data-estado': estado, onclick: () => abrir(c.id) },
-      el('span', { className: 'marca', 'aria-hidden': 'true' }),
       el('strong', {}, c.titulo),
-      el('span', { className: 'artista' }, c.artista || 'Sin artista'),
-      el('span', { className: 'estado' }, estado),
-      el('span', { className: 'saben' }, [c.tono, gente.length > 0 && `${saben} de ${gente.length} la saben`].filter(Boolean).join(', '))));
+      el('span', { className: 'artista' }, c.artista || ''),
+      estado !== ESTADOS[0] && el('span', { className: 'estado' }, estado)));
   }));
-  if (!canciones.length) $('#lista').append(el('li', { className: 'vacio' }, 'Ninguna canción coincide. Prueba con otra búsqueda u otro estado.'));
+  if (!canciones.length) $('#lista').append(el('li', { className: 'vacio' }, 'Ninguna canción coincide. Prueba con otra búsqueda.'));
   if (foco) $(`#lista [data-id="${CSS.escape(foco)}"]`)?.focus();
 }
 
@@ -192,22 +196,20 @@ function abrir(id) {
   if (!d.canciones[id]) return;
   const c = { id, ...d.canciones[id] };
   abierta = id;
-  const nTabs = el('ul', { className: 'tabs' });
-  const selector = el('div', {});
-  const claves = Object.keys(INSTRUMENTOS);
+  const nTabs = el('div', {}), nEditar = el('ul', { className: 'tabs' });
   const pintarTabs = () => {
     const todos = Object.entries(datos().canciones[id]?.tabs || {});
-    const tabs = todos.filter(([, t]) => instrumentoDe(t) === instrumento);
-    const cuantos = claves.map(k => `${INSTRUMENTOS[k]} (${todos.filter(([, t]) => instrumentoDe(t) === k).length})`);
-    if (!selector.firstChild) selector.append(opciones('instrumento', 'Instrumento', cuantos, claves.indexOf(instrumento), i => { instrumento = claves[i]; mem.poner('instrumento', instrumento); pintarTabs(); }));
-    selector.querySelectorAll('.opciones span').forEach((s, i) => { s.textContent = cuantos[i]; });
-    nTabs.replaceChildren(...tabs.map(([tid, t]) => {
-      const u = urlSegura(t.url || '');
-      return el('li', {},
-        u ? el('a', { href: u, target: '_blank', rel: 'noopener noreferrer' }, t.nombre || new URL(u).hostname) : el('span', {}, t.nombre || 'Enlace no válido'),
-        el('button', { type: 'button', className: 'plano', 'aria-label': `Quitar ${t.nombre || 'enlace'}`, onclick: () => { cambiar(['canciones', id, 'tabs', tid], null); pintarTabs(); } }, 'Quitar'));
-    }));
-    if (!tabs.length) nTabs.append(el('li', { className: 'suave' }, `Todavía no hay nada de ${INSTRUMENTOS[instrumento].toLowerCase()}. Si encuentras algo, añade el enlace aquí abajo.`));
+    const suyos = todos.map(([, t]) => ({ ...t, u: urlSegura(t.url || '') })).filter(t => t.u && instrumentoDe(t) === instrumento);
+    const mejor = suyos.find(t => !esAcordes(t)) || suyos[0];
+    const enlace = (t, texto, clase) => el('a', { href: t.u, target: '_blank', rel: 'noopener noreferrer', className: clase }, texto);
+    const que = INSTRUMENTOS[instrumento].toLowerCase();
+    nTabs.replaceChildren(...(mejor ? [
+      enlace(mejor, esAcordes(mejor) ? `Ver acordes de ${que}` : `Ver tablatura de ${que}`, 'principal'),
+      suyos.length > 1 && el('p', { className: 'otras' }, 'Otras opciones: ', suyos.filter(t => t !== mejor).map(t => enlace(t, t.nombre || new URL(t.u).hostname))),
+    ] : [el('p', { className: 'suave' }, `Todavía no hay tablatura de ${que} para esta canción.`)]).filter(Boolean));
+    nEditar.replaceChildren(...todos.map(([tid, t]) => el('li', {},
+      el('span', {}, `${INSTRUMENTOS[instrumentoDe(t)]}: ${t.nombre || t.url}`),
+      el('button', { type: 'button', className: 'plano', 'aria-label': `Quitar ${t.nombre || 'enlace'}`, onclick: () => { cambiar(['canciones', id, 'tabs', tid], null); pintarTabs(); } }, 'Quitar'))));
   };
   pintarTabs();
 
@@ -218,11 +220,16 @@ function abrir(id) {
 
   ficha.replaceChildren(...[
     el('div', { className: 'cabeza' }, el('h2', { id: 'ficha-titulo' }, c.titulo), el('button', { type: 'button', onclick: () => ficha.close() }, 'Cerrar')),
+    c.artista && el('p', { className: 'de' }, c.artista),
+    elegirInstrumento('instrumento', () => { pintarTabs(); $('.barra').firstChild.querySelectorAll('input')[claves.indexOf(instrumento)].checked = true; }), nTabs,
+    (c.tono || c.voz) && el('p', {}, [c.tono && `Tono: ${c.tono}`, c.voz && `Voz: ${c.voz}`].filter(Boolean).join('. ')),
+    c.notas && el('p', { className: 'notas' }, c.notas),
+    el('details', {}, el('summary', {}, 'Editar esta canción'), ...[
     c.duda && el('p', { className: 'duda' }, `Por confirmar: ${c.duda} `, el('button', { type: 'button', className: 'plano', onclick: e => { cambiar(['canciones', id, 'duda'], null); e.target.parentElement.remove(); } }, 'Confirmada')),
     opciones('estado', 'Estado', ESTADOS, Math.max(0, ESTADOS.indexOf(c.estado)), i => cambiar(['canciones', id, 'estado'], ESTADOS[i])),
     opciones('nivel', `¿Cómo la llevas, ${nombre}?`, NIVELES, c.nivel?.[nombre] || 0, i => cambiar(['canciones', id, 'nivel', nombre], i)),
     otros.length > 0 && el('p', { className: 'resto' }, otros.map(g => el('span', {}, `${g}: `, el('b', {}, NIVELES[c.nivel?.[g] || 0].toLowerCase())))),
-    el('h3', {}, 'Tablaturas y acordes'), selector, nTabs,
+    el('h3', {}, 'Enlaces'), nEditar,
     el('form', { className: 'nuevo-tab', onsubmit: e => {
       e.preventDefault();
       const u = urlSegura(url.value);
@@ -233,7 +240,7 @@ function abrir(id) {
     } },
     el('div', { className: 'campo' }, el('label', { htmlFor: 't-url' }, 'Enlace'), url),
     el('div', { className: 'campo' }, el('label', { htmlFor: 't-nom' }, 'Qué es'), nom),
-    el('button', { type: 'submit' }, 'Añadir enlace'), error),
+    el('button', { type: 'submit' }, 'Añadir enlace'), error, el('p', { className: 'suave' }, 'Se añade al instrumento elegido arriba.')),
     el('h3', {}, 'Datos'),
     el('div', { className: 'campos' },
       campoTexto(c, 'titulo', 'Título'), campoTexto(c, 'artista', 'Artista o versión'),
@@ -242,7 +249,7 @@ function abrir(id) {
     el('button', { type: 'button', className: 'plano borrar', onclick: e => {
       if (e.target.dataset.seguro) { ficha.close(); cambiar(['canciones', id], null); }
       else { e.target.dataset.seguro = '1'; e.target.textContent = 'Pulsa otra vez para borrarla para todos'; }
-    } }, 'Borrar canción')].filter(Boolean));
+    } }, 'Borrar canción')].filter(Boolean))].filter(Boolean));
   if (!ficha.open) ficha.showModal();
   ficha.scrollTop = 0;
 }
