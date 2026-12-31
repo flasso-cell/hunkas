@@ -32,7 +32,7 @@ export const esAcordes = tab => /\bacordes\b|\bchords?\b/.test(limpiar(tab.nombr
 
 // Primero las tablaturas de Songsterr, luego las demás tablaturas y al final los acordes.
 const esSongsterr = url => { try { return /(^|\.)songsterr\.com$/.test(new URL(url).hostname); } catch { return false; } };
-const puesto = t => (esAcordes(t) ? 2 : 0) + (esSongsterr(t.url) ? 0 : 1);
+const puesto = t => (esAcordes(t) ? 2 : 0) + (esSongsterr(t.url) ? 0 : 1) + (/version|directo/.test(limpiar(t.nombre)) ? 0.5 : 0);
 export const ordenarTabs = tabs => [...tabs].sort((a, b) => puesto(a) - puesto(b));
 
 export const limpiar = s => (s || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[’']/g, '');
