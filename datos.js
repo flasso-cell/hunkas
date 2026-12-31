@@ -30,6 +30,11 @@ export function instrumentoDe(tab) {
 
 export const esAcordes = tab => /\bacordes\b|\bchords?\b/.test(limpiar(tab.nombre));
 
+// Primero las tablaturas de Songsterr, luego las demás tablaturas y al final los acordes.
+const esSongsterr = url => { try { return /(^|\.)songsterr\.com$/.test(new URL(url).hostname); } catch { return false; } };
+const puesto = t => (esAcordes(t) ? 2 : 0) + (esSongsterr(t.url) ? 0 : 1);
+export const ordenarTabs = tabs => [...tabs].sort((a, b) => puesto(a) - puesto(b));
+
 export const limpiar = s => (s || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[’']/g, '');
 
 export const votantes = (datos, id) => Object.keys(datos.votos?.[id] || {}).sort((a, b) => a.localeCompare(b, 'es'));

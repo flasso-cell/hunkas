@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
-import { aplicar, listar, urlSegura, aBase64, deBase64, instrumentoDe } from './datos.js';
+import { aplicar, listar, urlSegura, aBase64, deBase64, instrumentoDe, ordenarTabs } from './datos.js';
 
 test('dos personas que editan a la vez no se pisan', () => {
   const d = { canciones: { a: { titulo: 'A' } } };
@@ -42,4 +42,9 @@ test('busca por artista', () => {
   const d = JSON.parse(readFileSync(new URL('./inicial.json', import.meta.url)));
   const r = listar(d, { texto: 'elvis' });
   assert.ok(r.length > 1 && r.some(c => c.titulo === 'Burning Love'));
+});
+test('Songsterr va primero, y las tablaturas antes que los acordes', () => {
+  const t = (nombre, url) => ({ nombre, url });
+  const r = ordenarTabs([t('Acordes · UG', 'https://tabs.ultimate-guitar.com/1'), t('Acordes · Songsterr', 'https://www.songsterr.com/2'), t('Tablatura · UG', 'https://tabs.ultimate-guitar.com/3'), t('Bajo · Songsterr', 'https://www.songsterr.com/4')]);
+  assert.deepEqual(r.map(x => x.url.at(-1)), ['4', '3', '2', '1']);
 });

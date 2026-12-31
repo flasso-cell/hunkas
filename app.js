@@ -1,4 +1,4 @@
-import { aplicar, listar, votantes, urlSegura, INSTRUMENTOS, instrumentoDe, esAcordes } from './datos.js';
+import { aplicar, listar, votantes, urlSegura, INSTRUMENTOS, instrumentoDe, esAcordes, ordenarTabs } from './datos.js';
 import { leer, guardar } from './nube.js';
 
 const $ = s => document.querySelector(s);
@@ -204,8 +204,8 @@ function abrir(id) {
   const nTabs = el('div', {}), nEditar = el('ul', { className: 'tabs' });
   const pintarTabs = () => {
     const todos = Object.entries(datos().canciones[id]?.tabs || {});
-    const suyos = todos.map(([, t]) => ({ ...t, u: urlSegura(t.url || '') })).filter(t => t.u && instrumentoDe(t) === instrumento);
-    const mejor = suyos.find(t => !esAcordes(t)) || suyos[0];
+    const suyos = ordenarTabs(todos.map(([, t]) => ({ ...t, u: urlSegura(t.url || '') })).filter(t => t.u && instrumentoDe(t) === instrumento));
+    const mejor = suyos[0];
     const enlace = (t, texto, clase) => el('a', { href: t.u, target: '_blank', rel: 'noopener noreferrer', className: clase }, texto);
     const que = INSTRUMENTOS[instrumento].toLowerCase();
     nTabs.replaceChildren(...(mejor ? [
