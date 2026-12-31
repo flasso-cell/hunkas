@@ -143,7 +143,7 @@ function botonVotar(id, luego) {
   const d = datos(), n = votantes(d, id).length, mia = votantes(d, id).includes(nombre);
   return el('button', { type: 'button', className: 'votar', 'aria-pressed': String(mia), 'data-foco': 'v-' + id,
     'aria-label': `Proponer ${d.canciones[id].titulo} para el próximo ensayo${n ? `, la proponen ${n}` : ''}`, onclick: () => votar(id, luego) },
-  el('span', { className: 'marca', 'aria-hidden': 'true' }), n > 1 ? `Propuesta (${n})` : n ? 'Propuesta' : 'Proponer');
+  el('span', { className: 'marca', 'aria-hidden': 'true' }), n > 1 ? `Propuesta (${n})` : n ? 'Propuesta' : luego ? 'Proponer para el próximo ensayo' : 'Proponer');
 }
 
 function botonFijar(id, luego) {
