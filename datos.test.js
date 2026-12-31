@@ -62,3 +62,10 @@ test('la búsqueda lleva la canción, el artista y el instrumento', () => {
   assert.equal(urlBusqueda(c, 'bajo'), "https://www.songsterr.com/?pattern=Don't%20%26%20go%20Elvis&inst=bass");
   assert.match(urlBusqueda(c, 'letra'), /letra$/);
 });
+test('un bajo mal clasificado no sale en guitarra y los solos van después', () => {
+  assert.equal(instrumentoDe({ nombre: 'Tablatura · Songsterr', instrumento: 'guitarra', url: 'https://www.songsterr.com/a/wsa/x-bass-tab-s1' }), 'bajo');
+  const solo = { nombre: 'Tablatura · Songsterr', url: 'https://www.songsterr.com/a/wsa/x-solo-tab-s1' };
+  const ug = { nombre: 'Tablatura · Ultimate Guitar', url: 'https://tabs.ultimate-guitar.com/2' };
+  const acordes = { nombre: 'Acordes · Ultimate Guitar', url: 'https://tabs.ultimate-guitar.com/3' };
+  assert.deepEqual(ordenarTabs([acordes, solo, ug]), [ug, solo, acordes]);
+});

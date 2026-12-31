@@ -23,6 +23,11 @@ export const INSTRUMENTOS = { guitarra: 'Guitarra', bajo: 'Bajo', bateria: 'Bate
 
 // Los enlaces antiguos no llevan instrumento: se deduce del nombre.
 export function instrumentoDe(tab) {
+  // La dirección de Songsterr dice de qué pista es, aunque el enlace esté mal clasificado.
+  if (esSongsterr(tab.url)) {
+    if (/-bass-tab-s\d/.test(tab.url)) return 'bajo';
+    if (/-drum-tab-s\d/.test(tab.url)) return 'bateria';
+  }
   if (Object.hasOwn(INSTRUMENTOS, tab.instrumento || '')) return tab.instrumento;
   const n = limpiar(tab.nombre);
   if (/\b(letra|lyrics)\b/.test(n)) return 'letra';
@@ -33,7 +38,8 @@ export const esAcordes = tab => /\bacordes\b|\bchords?\b/.test(limpiar(tab.nombr
 
 // Primero las tablaturas de Songsterr, luego las demás tablaturas y al final los acordes.
 const esSongsterr = url => { try { return /(^|\.)songsterr\.com$/.test(new URL(url).hostname); } catch { return false; } };
-const puesto = t => (esAcordes(t) ? 2 : 0) + (esSongsterr(t.url) ? 0 : 1) + (/version|directo/.test(limpiar(t.nombre)) ? 0.5 : 0);
+const puesto = t => (esAcordes(t) ? 2 : 0) + (esSongsterr(t.url) ? 0 : 1) + (/version|directo/.test(limpiar(t.nombre)) ? 0.5 : 0)
+  + (/\bsolos?\b|\bintro\b/.test(limpiar(t.nombre)) || (esSongsterr(t.url) && /-(solo|vocal)-tab-s\d/.test(t.url)) ? 1.6 : 0); // un solo no es la canción entera
 export const ordenarTabs = tabs => [...tabs].sort((a, b) => puesto(a) - puesto(b));
 
 // Página de búsqueda para las canciones que aún no tienen enlace guardado.
