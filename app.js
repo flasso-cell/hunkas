@@ -129,8 +129,7 @@ function montarLista() {
     el('button', { type: 'button', id: 'reiniciar', className: 'plano', onclick: e => {
       if (e.target.dataset.seguro) { cambiar(['votos'], null); return; }
       e.target.dataset.seguro = '1'; e.target.textContent = 'Pulsa otra vez para quitar las propuestas de todos';
-    } }),
-    el('button', { type: 'button', className: 'plano anadir', onclick: nueva }, 'Añadir canción'));
+    } }));
 }
 
 // ---------- Propuestas para el próximo ensayo: votos[canción][nombre] = true ----------
@@ -316,25 +315,6 @@ function abrir(id) {
     } }, 'Borrar canción'))].filter(Boolean));
   if (!ficha.open) ficha.showModal();
   ficha.scrollTop = 0;
-}
-
-function nueva() {
-  const campo = el('input', { id: 'n-titulo', type: 'text', maxLength: 80, required: true });
-  const artista = el('input', { id: 'n-artista', type: 'text', maxLength: 80 });
-  ficha.replaceChildren(el('form', { onsubmit: e => {
-    e.preventDefault();
-    const t = campo.value.trim();
-    if (!t) return;
-    const id = 'x' + crypto.randomUUID().slice(0, 8);
-    cambiar(['canciones', id], { titulo: t, ...(artista.value.trim() && { artista: artista.value.trim() }) });
-    abrir(id);
-  } },
-  el('div', { className: 'cabeza' }, el('h2', { id: 'ficha-titulo' }, 'Añadir canción'), el('button', { type: 'button', onclick: () => ficha.close() }, 'Cerrar')),
-  el('div', { className: 'campos' },
-    el('div', { className: 'campo' }, el('label', { htmlFor: 'n-titulo' }, 'Título'), campo),
-    el('div', { className: 'campo' }, el('label', { htmlFor: 'n-artista' }, 'Artista o versión'), artista)),
-  el('button', { type: 'submit' }, 'Añadir')));
-  ficha.showModal(); campo.focus();
 }
 
 function invitar() {
