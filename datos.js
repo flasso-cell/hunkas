@@ -32,14 +32,16 @@ export const esAcordes = tab => /\bacordes\b|\bchords?\b/.test(limpiar(tab.nombr
 
 export const limpiar = s => (s || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[’']/g, '');
 
-export function listar(datos, { texto = '', ensayar = false } = {}) {
+export const votantes = (datos, id) => Object.keys(datos.votos?.[id] || {}).sort((a, b) => a.localeCompare(b, 'es'));
+
+export function listar(datos, { texto = '', votadas = false } = {}) {
   const t = limpiar(texto);
   return Object.entries(datos.canciones || {})
     .map(([id, c]) => ({ id, ...c }))
     .filter(c => c.titulo)
-    .filter(c => !ensayar || c.ensayar)
+    .filter(c => !votadas || votantes(datos, c.id).length)
     .filter(c => !t || limpiar(`${c.titulo} ${c.artista || ''}`).includes(t))
-    .sort((a, b) => a.titulo.localeCompare(b.titulo, 'es', { numeric: true }));
+    .sort((a, b) => (votadas ? votantes(datos, b.id).length - votantes(datos, a.id).length : 0) || a.titulo.localeCompare(b.titulo, 'es', { numeric: true }));
 }
 
 export function urlSegura(u) {

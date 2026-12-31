@@ -1,4 +1,4 @@
-import { aplicar, listar, urlSegura, INSTRUMENTOS, instrumentoDe, esAcordes } from './datos.js';
+import { aplicar, listar, votantes, urlSegura, INSTRUMENTOS, instrumentoDe, esAcordes } from './datos.js';
 import { leer, guardar } from './nube.js';
 
 const $ = s => document.querySelector(s);
@@ -10,11 +10,12 @@ const mem = {
   poner(k, v) { try { v == null ? localStorage.removeItem('hunkas.' + k) : localStorage.setItem('hunkas.' + k, JSON.stringify(v)); } catch { /* sin espacio */ } },
 };
 let clave = mem.leer('clave', null);
+let nombre = mem.leer('nombre', null);     // quién vota desde este dispositivo
 let instrumento = mem.leer('instrumento', 'guitarra'); // el último elegido en este dispositivo
 if (!Object.hasOwn(INSTRUMENTOS, instrumento)) instrumento = 'guitarra';
 let base = mem.leer('datos', null);       // última versión leída de GitHub
 let cola = mem.leer('cola', []);          // cambios aún sin subir
-const filtro = { texto: '', ensayar: false };
+const filtro = { texto: '', votadas: false };
 let ocupado = false, abierta = null, temporizador;
 
 const datos = () => aplicar(base, cola);
@@ -54,8 +55,8 @@ async function sincronizar() {
   try {
     if (cola.length) {
       const lote = cola.slice();
-      const titulos = [...new Set(lote.filter(c => c.ruta[0] === 'canciones').map(c => datos().canciones?.[c.ruta[1]]?.titulo || 'una canción'))];
-      const nuevos = await guardar(clave, lote, `Cambios en ${titulos.slice(0, 3).join(', ')}${titulos.length > 3 ? '…' : ''}`);
+      const titulos = [...new Set(lote.filter(c => ['canciones', 'votos'].includes(c.ruta[0]) && c.ruta[1]).map(c => datos().canciones?.[c.ruta[1]]?.titulo || 'una canción'))];
+      const nuevos = await guardar(clave, lote, `${nombre || 'Alguien'}: ${titulos.slice(0, 3).join(', ') || 'votación nueva'}${titulos.length > 3 ? '…' : ''}`);
       base = nuevos;
       cola = cola.slice(lote.length);
       mem.poner('cola', cola);
@@ -121,33 +122,71 @@ function montarLista() {
   vista.replaceChildren(
     el('div', { className: 'barra' },
       elegirInstrumento('instrumento-lista'),
-      el('input', { type: 'search', placeholder: 'Buscar canción', value: filtro.texto, 'aria-label': 'Buscar canción', oninput: e => { filtro.texto = e.target.value; pintarLista(); } }),
+      el('input', { type: 'search', placeholder: 'Buscar canción o artista', value: filtro.texto, 'aria-label': 'Buscar canción o artista', oninput: e => { filtro.texto = e.target.value; pintarLista(); } }),
       el('div', { id: 'filtros', role: 'group', 'aria-label': 'Qué canciones ver' })),
     el('ul', { id: 'lista' }),
+    el('button', { type: 'button', id: 'reiniciar', className: 'plano', onclick: e => {
+      if (e.target.dataset.seguro) { cambiar(['votos'], null); return; }
+      e.target.dataset.seguro = '1'; e.target.textContent = 'Pulsa otra vez para borrar los votos de todos';
+    } }),
     el('button', { type: 'button', className: 'plano anadir', onclick: nueva }, 'Añadir canción'));
 }
 
-function botonEnsayar(id, marcada, luego) {
-  return el('button', { type: 'button', className: 'ensayar', 'aria-pressed': String(marcada), 'data-foco': 'e-' + id,
-    onclick: () => { cambiar(['canciones', id, 'ensayar'], marcada ? null : true); luego?.(); } },
-  el('span', { className: 'marca', 'aria-hidden': 'true' }), 'Ensayar');
+// ---------- Votos para el próximo ensayo: votos[canción][nombre] = true ----------
+function votar(id, luego) {
+  if (!nombre) return pedirNombre(() => { const enFicha = abierta; votar(id, luego); enFicha ? abrir(id) : ficha.close(); }, true);
+  cambiar(['votos', id, nombre], votantes(datos(), id).includes(nombre) ? null : true);
+  luego?.();
+}
+
+function botonVotar(id, luego) {
+  const d = datos(), n = votantes(d, id).length, mio = votantes(d, id).includes(nombre);
+  return el('button', { type: 'button', className: 'votar', 'aria-pressed': String(mio), 'data-foco': 'v-' + id,
+    'aria-label': `Votar ${d.canciones[id].titulo}, ${n} ${n === 1 ? 'voto' : 'votos'}`, onclick: () => votar(id, luego) },
+  el('span', { className: 'marca', 'aria-hidden': 'true' }), n ? `${n} ${n === 1 ? 'voto' : 'votos'}` : 'Votar');
+}
+
+const quienes = id => { const v = votantes(datos(), id); return v.length ? el('span', { className: 'quienes' }, v.join(', ')) : ''; };
+
+function pedirNombre(luego, votando) {
+  const miembros = Object.keys(datos().miembros || {}).sort((a, b) => a.localeCompare(b, 'es'));
+  const elegir = n => {
+    const igual = miembros.find(m => m.toLowerCase() === n.toLowerCase());
+    nombre = igual || n; mem.poner('nombre', nombre);
+    if (!igual) cambiar(['miembros', nombre], true);
+    pintar(); luego();
+  };
+  const campo = el('input', { id: 'nombre', type: 'text', maxLength: 20, required: true, autocomplete: 'given-name' });
+  ficha.replaceChildren(
+    el('div', { className: 'cabeza' }, el('h2', { id: 'ficha-titulo' }, '¿Quién eres?'), el('button', { type: 'button', onclick: () => ficha.close() }, 'Cerrar')),
+    el('p', {}, votando ? 'Para contar tu voto. Solo se pregunta una vez en este dispositivo.' : 'Tus próximos votos irán con este nombre.'),
+    el('div', { className: 'opciones' }, miembros.map(m => el('button', { type: 'button', className: 'miembro', onclick: () => elegir(m) }, m))),
+    el('form', { className: 'nombre-nuevo', onsubmit: e => { e.preventDefault(); if (campo.value.trim()) elegir(campo.value.trim()); } },
+      el('label', { htmlFor: 'nombre' }, miembros.length ? 'Si no estás, escribe tu nombre' : 'Tu nombre'), campo,
+      el('button', { type: 'submit' }, votando ? 'Votar' : 'Guardar')));
+  if (!ficha.open) ficha.showModal();
 }
 
 function pintarLista() {
   const d = datos();
   const foco = document.activeElement?.dataset?.foco;
-  $('#filtros').replaceChildren(...[[false, 'Todas'], [true, 'Para ensayar']].map(([v, texto]) => el('button', {
-    type: 'button', 'aria-pressed': String(filtro.ensayar === v), 'data-foco': 'f-' + v,
-    onclick: () => { filtro.ensayar = v; pintarLista(); },
-  }, `${texto} (${listar(d, { ensayar: v }).length})`)));
+  const votadas = listar(d, { votadas: true }).length;
+  $('#filtros').replaceChildren(...[[false, 'Todas'], [true, 'Próximo ensayo']].map(([v, texto]) => el('button', {
+    type: 'button', 'aria-pressed': String(filtro.votadas === v), 'data-foco': 'f-' + v,
+    onclick: () => { filtro.votadas = v; pintarLista(); },
+  }, `${texto} (${v ? votadas : listar(d).length})`)));
 
   const canciones = listar(d, filtro);
   $('#lista').replaceChildren(...canciones.map(c => el('li', { className: 'tira' },
     el('button', { type: 'button', className: 'cancion', 'data-id': c.id, 'data-foco': 'c-' + c.id, onclick: () => abrir(c.id) },
-      el('strong', {}, c.titulo), el('span', { className: 'artista' }, c.artista || '')),
-    botonEnsayar(c.id, !!c.ensayar))));
+      el('strong', {}, c.titulo), el('span', { className: 'artista' }, c.artista || ''), filtro.votadas && quienes(c.id)),
+    botonVotar(c.id))));
+  $('#lista').classList.toggle('ranking', filtro.votadas);
   if (!canciones.length) $('#lista').append(el('li', { className: 'vacio' },
-    filtro.ensayar && !filtro.texto ? 'Aún no hay ninguna. En «Todas», pulsa «Ensayar» en las que vayáis a tocar.' : 'Ninguna canción coincide. Prueba con otra búsqueda.'));
+    filtro.votadas && !filtro.texto ? 'Aún no hay votos. En «Todas», vota las canciones que quieras ensayar.' : 'Ninguna canción coincide. Prueba con otra búsqueda.'));
+  const r = $('#reiniciar');
+  r.hidden = !(filtro.votadas && votadas);
+  r.textContent = 'Empezar otra votación'; delete r.dataset.seguro;
   if (foco) $(`main [data-foco="${CSS.escape(foco)}"]`)?.focus();
 }
 
@@ -183,7 +222,7 @@ function abrir(id) {
   const nom = el('input', { id: 't-nom', type: 'text', maxLength: 60, placeholder: 'Tablatura, acordes, solo…' });
   const error = el('p', { className: 'error', role: 'alert' });
   const marca = el('div', {});
-  const pintarMarca = () => marca.replaceChildren(botonEnsayar(id, !!datos().canciones[id]?.ensayar, () => { pintarMarca(); marca.firstChild.focus(); }));
+  const pintarMarca = () => marca.replaceChildren(botonVotar(id, () => { if (!marca.isConnected) return; pintarMarca(); marca.firstChild.focus(); }), quienes(id));
   pintarMarca();
 
   ficha.replaceChildren(...[
@@ -233,6 +272,7 @@ function nueva() {
 function invitar() {
   const enlace = `${location.origin}${location.pathname}#clave=${clave}`;
   const estado = el('p', { role: 'status' });
+  const cambiarNombre = el('button', { type: 'button', className: 'plano', onclick: () => pedirNombre(() => ficha.close()) }, 'Cambiar');
   ficha.replaceChildren(
     el('div', { className: 'cabeza' }, el('h2', { id: 'ficha-titulo' }, 'Invitar al grupo'), el('button', { type: 'button', onclick: () => ficha.close() }, 'Cerrar')),
     el('p', {}, 'Con el enlace del grupo cualquiera puede ver y cambiar el repertorio. Pásalo solo a los del grupo.'),
@@ -241,7 +281,8 @@ function invitar() {
         try { await navigator.clipboard.writeText(enlace); estado.textContent = 'Enlace copiado.'; }
         catch { estado.replaceChildren('Cópialo a mano: ', el('code', {}, enlace)); }
       } }, 'Copiar enlace del grupo')),
-    estado);
+    estado,
+    ...(nombre ? [el('p', {}, `En este dispositivo vota ${nombre}. `, cambiarNombre)] : []));
   ficha.showModal();
 }
 

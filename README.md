@@ -1,6 +1,6 @@
 # The Hunkas · Repertorio
 
-Web del grupo para sus canciones: enlaces a tablaturas de guitarra, bajo y batería, y cuáles se van a ensayar.
+Web del grupo para sus canciones: enlaces a tablaturas de guitarra, bajo y batería, y votación de las que se tocan en el próximo ensayo.
 
 ## Cómo funciona
 

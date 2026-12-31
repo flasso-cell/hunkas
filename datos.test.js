@@ -32,3 +32,14 @@ test('clasifica los enlaces por instrumento', () => {
   assert.equal(instrumentoDe({ nombre: 'Acordes · Ultimate Guitar' }), 'guitarra');
   assert.equal(instrumentoDe({ nombre: 'Solo', instrumento: 'bajo' }), 'bajo');
 });
+test('el próximo ensayo se ordena por votos y se puede reiniciar', () => {
+  const d = { canciones: { a: { titulo: 'A' }, b: { titulo: 'B' }, c: { titulo: 'C' } }, votos: { a: { Ana: true }, b: { Ana: true, Luis: true }, c: {} } };
+  assert.deepEqual(listar(d, { votadas: true }).map(c => c.id), ['b', 'a']);
+  const nueva = aplicar(d, [{ ruta: ['votos'], valor: null }, { ruta: ['votos', 'c', 'Luis'], valor: true }]);
+  assert.deepEqual(listar(nueva, { votadas: true }).map(c => c.id), ['c']);
+});
+test('busca por artista', () => {
+  const d = JSON.parse(readFileSync(new URL('./inicial.json', import.meta.url)));
+  const r = listar(d, { texto: 'elvis' });
+  assert.ok(r.length > 1 && r.some(c => c.titulo === 'Burning Love'));
+});
