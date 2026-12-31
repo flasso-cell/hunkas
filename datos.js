@@ -19,9 +19,6 @@ export function aplicar(datos, cambios) {
   return d;
 }
 
-export const ESTADOS = ['Pendiente', 'Ensayando', 'Lista', 'Aparcada'];
-export const NIVELES = ['Sin mirar', 'A medias', 'Me la sé'];
-
 export const INSTRUMENTOS = { guitarra: 'Guitarra', bajo: 'Bajo', bateria: 'Batería' };
 
 // Los enlaces antiguos no llevan instrumento: se deduce del nombre.
@@ -35,12 +32,12 @@ export const esAcordes = tab => /\bacordes\b|\bchords?\b/.test(limpiar(tab.nombr
 
 export const limpiar = s => (s || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[’']/g, '');
 
-export function listar(datos, { texto = '', estado = '' } = {}) {
+export function listar(datos, { texto = '', ensayar = false } = {}) {
   const t = limpiar(texto);
   return Object.entries(datos.canciones || {})
     .map(([id, c]) => ({ id, ...c }))
     .filter(c => c.titulo)
-    .filter(c => !estado || (c.estado || ESTADOS[0]) === estado)
+    .filter(c => !ensayar || c.ensayar)
     .filter(c => !t || limpiar(`${c.titulo} ${c.artista || ''}`).includes(t))
     .sort((a, b) => a.titulo.localeCompare(b.titulo, 'es', { numeric: true }));
 }

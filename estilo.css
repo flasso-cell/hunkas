@@ -14,8 +14,8 @@ h1{position:relative;font-size:clamp(2.75rem,12vw,5rem);line-height:.92;letter-s
 h1 span{display:block;font-size:.45em;font-weight:500;letter-spacing:0;margin-bottom:.15em}
 .disco{position:absolute;right:-3.5rem;top:-4.5rem;width:14rem}
 .disco circle:nth-child(1){fill:var(--naranja)}.disco circle:nth-child(2){fill:var(--mostaza)}.disco circle:nth-child(3){fill:var(--marfil)}.disco circle:nth-child(4){fill:var(--noche)}
-#yo{position:relative;background:var(--noche);border:1px solid var(--borde);padding:.375rem 1rem;text-decoration:none}
-@media(min-width:34.01rem){.disco{right:1.25rem}#yo{margin-right:15.5rem}}
+#invitar{position:relative;background:var(--noche);border:1px solid var(--borde);padding:.375rem 1rem;color:var(--marfil)}
+@media(min-width:34.01rem){.disco{right:1.25rem}#invitar{margin-right:15.5rem}}
 main{max-width:72rem;margin:auto;padding:0 1.25rem 4rem}
 button,input,textarea{font:inherit;color:inherit}
 button{cursor:pointer;border:0;border-radius:99px;min-height:44px;padding:.5rem 1.25rem;font-weight:500;background:var(--marfil);color:var(--noche)}
@@ -32,21 +32,23 @@ input,textarea{width:100%;min-height:44px;padding:.5rem .875rem;border:1px solid
 ul{list-style:none;margin:0;padding:0}
 #lista{columns:26rem 2;column-gap:3.5rem;border-top:1px solid var(--linea)}
 #lista li{break-inside:avoid}
-.tira{display:grid;grid-template-columns:1fr auto;gap:0 1rem;align-items:baseline;width:100%;padding:.8125rem 0;border-radius:0;border-bottom:1px solid var(--linea);background:none;color:var(--marfil);text-align:left;font-weight:400}
-.tira:focus-visible{outline-offset:-2px}
-.tira strong{font:500 1.1875rem/1.25 Besley,Georgia,serif;overflow-wrap:anywhere}
-.tira .artista{grid-column:1;color:var(--suave)}
-.tira .estado{grid-column:2;grid-row:1}
-.tira .estado{color:var(--suave)}
-.tira[data-estado=Ensayando] .estado{color:var(--mostaza)}
-.tira[data-estado=Lista] .estado{color:var(--turquesa)}
-@media(hover:hover){.tira:hover strong{color:var(--mostaza)}}
+.tira{display:flex;align-items:center;gap:.75rem;border-bottom:1px solid var(--linea)}
+.cancion{flex:1;min-width:0;display:grid;padding:.8125rem 0;border-radius:0;background:none;color:var(--marfil);text-align:left;font-weight:400}
+.cancion:focus-visible{outline-offset:-2px}
+.cancion strong{font:500 1.1875rem/1.25 Besley,Georgia,serif;overflow-wrap:anywhere}
+.artista{color:var(--suave)}
+/* El disco vacío se llena al marcar la canción para ensayar. */
+.ensayar{display:inline-flex;align-items:center;gap:.5rem;padding:.5rem 0 .5rem .5rem;background:none;color:var(--suave);font-weight:400}
+.ensayar[aria-pressed=true]{color:var(--mostaza);font-weight:500}
+.marca{width:1.125rem;height:1.125rem;border-radius:50%;border:2px solid currentColor}
+[aria-pressed=true]>.marca{background:radial-gradient(circle,var(--noche) 0 15%,currentColor 18%)}
+dialog .ensayar{margin-top:1rem;padding-left:0;font-size:1.125rem}
+@media(hover:hover){.cancion:hover strong{color:var(--mostaza)}}
 .anadir{margin-top:1.5rem}
 .de{margin:-.75rem 0 1.25rem;color:var(--suave)}
 .principal{display:grid;place-items:center;min-height:60px;padding:.75rem 1.25rem;border-radius:99px;background:var(--marfil);color:var(--noche);font-size:1.25rem;font-weight:500;text-align:center;text-decoration:none}
 .otras{display:flex;flex-wrap:wrap;align-items:center;gap:0 1.25rem;color:var(--suave)}
 .otras a{color:var(--marfil);text-decoration-color:var(--turquesa);text-underline-offset:4px;padding:.625rem 0}
-.notas{white-space:pre-wrap}
 details{border-top:1px solid var(--linea);margin-top:1.5rem}
 summary{cursor:pointer;padding:.75rem 0;color:var(--suave)}
 details[open] summary{margin-bottom:.75rem}
@@ -61,7 +63,6 @@ dialog::backdrop{background:rgb(4 7 13/.78)}
 .cabeza{display:flex;justify-content:space-between;align-items:start;gap:1rem;margin-bottom:1.25rem}
 .cabeza h2{padding-top:.25rem;overflow-wrap:anywhere}
 .cabeza button{background:none;color:var(--marfil);border:1px solid var(--borde)}
-.duda{border:1px solid var(--mostaza);padding:.5rem .875rem;border-radius:4px;margin:0 0 1.25rem}
 fieldset{border:0;padding:0;margin:0 0 1.25rem;min-width:0}
 legend{padding:0;margin-bottom:.5rem}
 .opciones{display:flex;flex-wrap:wrap;gap:.5rem}
@@ -70,7 +71,6 @@ legend{padding:0;margin-bottom:.5rem}
 .opciones span{display:grid;place-items:center;min-height:44px;padding:0 1rem;border:1px solid var(--borde);border-radius:99px}
 .opciones input:checked+span{background:var(--mostaza);border-color:var(--mostaza);color:var(--noche);font-weight:500}
 .opciones input:focus-visible+span{outline:2px solid var(--marfil);outline-offset:3px}
-.resto{display:flex;flex-wrap:wrap;gap:.25rem 1.25rem;margin:0;color:var(--suave)}.resto b{color:var(--marfil);font-weight:500}
 .tabs li{display:flex;justify-content:space-between;align-items:center;gap:1rem;border-bottom:1px solid var(--linea);min-height:48px}
 .tabs button{color:var(--suave);text-decoration-color:currentColor}
 .suave{color:var(--suave)}
