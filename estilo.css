@@ -25,7 +25,7 @@ input,textarea{width:100%;min-height:44px;padding:.5rem .875rem;border:1px solid
 ::placeholder{color:#949cac;opacity:1}
 #aviso{margin:0 auto 1rem;padding:.5rem 1.25rem;max-width:69.5rem;background:var(--mostaza);color:var(--noche);border-radius:4px}
 .barra{display:grid;gap:.75rem;padding-bottom:1.25rem}.barra fieldset{margin:0}
-#filtros{display:flex;flex-wrap:wrap;gap:0 1.5rem}
+#filtros{display:flex;flex-wrap:wrap;gap:0 1rem}
 #filtros button{background:none;color:var(--suave);padding:.375rem 0;border-radius:0;font-weight:400;border-bottom:2px solid transparent}
 #filtros button[aria-pressed=true]{color:var(--marfil);border-color:var(--mostaza);font-weight:500}
 #filtros span{font-variant-numeric:tabular-nums}
@@ -47,6 +47,9 @@ dialog .votar{margin-top:1rem;padding-left:0;font-size:1.125rem}
 .votar{white-space:nowrap;font-variant-numeric:tabular-nums}
 .quienes{color:var(--mostaza)}
 dialog .quienes{margin-left:1rem}
+.fija{color:var(--turquesa)}
+.fijar{display:block;margin-top:.75rem;background:none;color:var(--marfil);border:1px solid var(--borde)}
+.fijar[aria-pressed=true]{background:var(--turquesa);border-color:var(--turquesa);color:var(--noche)}
 .ranking{columns:auto!important}
 #reiniciar{display:block;margin-top:1.5rem}
 .miembro{background:none;color:var(--marfil);border:1px solid var(--borde)}

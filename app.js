@@ -10,12 +10,12 @@ const mem = {
   poner(k, v) { try { v == null ? localStorage.removeItem('hunkas.' + k) : localStorage.setItem('hunkas.' + k, JSON.stringify(v)); } catch { /* sin espacio */ } },
 };
 let clave = mem.leer('clave', null);
-let nombre = mem.leer('nombre', null);     // quién vota desde este dispositivo
+let nombre = mem.leer('nombre', null);     // quién propone desde este dispositivo
 let instrumento = mem.leer('instrumento', 'guitarra'); // el último elegido en este dispositivo
 if (!Object.hasOwn(INSTRUMENTOS, instrumento)) instrumento = 'guitarra';
 let base = mem.leer('datos', null);       // última versión leída de GitHub
 let cola = mem.leer('cola', []);          // cambios aún sin subir
-const filtro = { texto: '', votadas: false };
+const filtro = { texto: '', ver: 'todas' };
 let ocupado = false, abierta = null, temporizador;
 
 const datos = () => aplicar(base, cola);
@@ -56,7 +56,7 @@ async function sincronizar() {
     if (cola.length) {
       const lote = cola.slice();
       const titulos = [...new Set(lote.filter(c => ['canciones', 'votos'].includes(c.ruta[0]) && c.ruta[1]).map(c => datos().canciones?.[c.ruta[1]]?.titulo || 'una canción'))];
-      const nuevos = await guardar(clave, lote, `${nombre || 'Alguien'}: ${titulos.slice(0, 3).join(', ') || 'votación nueva'}${titulos.length > 3 ? '…' : ''}`);
+      const nuevos = await guardar(clave, lote, `${nombre || 'Alguien'}: ${titulos.slice(0, 3).join(', ') || 'lista de ensayo vacía'}${titulos.length > 3 ? '…' : ''}`);
       base = nuevos;
       cola = cola.slice(lote.length);
       mem.poner('cola', cola);
@@ -127,12 +127,12 @@ function montarLista() {
     el('ul', { id: 'lista' }),
     el('button', { type: 'button', id: 'reiniciar', className: 'plano', onclick: e => {
       if (e.target.dataset.seguro) { cambiar(['votos'], null); return; }
-      e.target.dataset.seguro = '1'; e.target.textContent = 'Pulsa otra vez para borrar los votos de todos';
+      e.target.dataset.seguro = '1'; e.target.textContent = 'Pulsa otra vez para quitar las propuestas de todos';
     } }),
     el('button', { type: 'button', className: 'plano anadir', onclick: nueva }, 'Añadir canción'));
 }
 
-// ---------- Votos para el próximo ensayo: votos[canción][nombre] = true ----------
+// ---------- Propuestas para el próximo ensayo: votos[canción][nombre] = true ----------
 function votar(id, luego) {
   if (!nombre) return pedirNombre(() => { const enFicha = abierta; votar(id, luego); enFicha ? abrir(id) : ficha.close(); }, true);
   cambiar(['votos', id, nombre], votantes(datos(), id).includes(nombre) ? null : true);
@@ -140,10 +140,16 @@ function votar(id, luego) {
 }
 
 function botonVotar(id, luego) {
-  const d = datos(), n = votantes(d, id).length, mio = votantes(d, id).includes(nombre);
-  return el('button', { type: 'button', className: 'votar', 'aria-pressed': String(mio), 'data-foco': 'v-' + id,
-    'aria-label': `Votar ${d.canciones[id].titulo}, ${n} ${n === 1 ? 'voto' : 'votos'}`, onclick: () => votar(id, luego) },
-  el('span', { className: 'marca', 'aria-hidden': 'true' }), n ? `${n} ${n === 1 ? 'voto' : 'votos'}` : 'Votar');
+  const d = datos(), n = votantes(d, id).length, mia = votantes(d, id).includes(nombre);
+  return el('button', { type: 'button', className: 'votar', 'aria-pressed': String(mia), 'data-foco': 'v-' + id,
+    'aria-label': `Proponer ${d.canciones[id].titulo} para el próximo ensayo${n ? `, la proponen ${n}` : ''}`, onclick: () => votar(id, luego) },
+  el('span', { className: 'marca', 'aria-hidden': 'true' }), n > 1 ? `Propuesta (${n})` : n ? 'Propuesta' : 'Proponer');
+}
+
+function botonFijar(id, luego) {
+  const fija = !!datos().canciones[id]?.fija;
+  return el('button', { type: 'button', className: 'fijar', 'aria-pressed': String(fija),
+    onclick: () => { cambiar(['canciones', id, 'fija'], fija ? null : true); luego(); } }, fija ? 'Fija en el repertorio' : 'Fijar al repertorio');
 }
 
 const quienes = id => { const v = votantes(datos(), id); return v.length ? el('span', { className: 'quienes' }, v.join(', ')) : ''; };
@@ -159,34 +165,39 @@ function pedirNombre(luego, votando) {
   const campo = el('input', { id: 'nombre', type: 'text', maxLength: 20, required: true, autocomplete: 'given-name' });
   ficha.replaceChildren(
     el('div', { className: 'cabeza' }, el('h2', { id: 'ficha-titulo' }, '¿Quién eres?'), el('button', { type: 'button', onclick: () => ficha.close() }, 'Cerrar')),
-    el('p', {}, votando ? 'Para contar tu voto. Solo se pregunta una vez en este dispositivo.' : 'Tus próximos votos irán con este nombre.'),
+    el('p', {}, votando ? 'Para que el grupo sepa quién la propone. Solo se pregunta una vez en este dispositivo.' : 'Tus próximas propuestas irán con este nombre.'),
     el('div', { className: 'opciones' }, miembros.map(m => el('button', { type: 'button', className: 'miembro', onclick: () => elegir(m) }, m))),
     el('form', { className: 'nombre-nuevo', onsubmit: e => { e.preventDefault(); if (campo.value.trim()) elegir(campo.value.trim()); } },
       el('label', { htmlFor: 'nombre' }, miembros.length ? 'Si no estás, escribe tu nombre' : 'Tu nombre'), campo,
-      el('button', { type: 'submit' }, votando ? 'Votar' : 'Guardar')));
+      el('button', { type: 'submit' }, votando ? 'Proponer' : 'Guardar')));
   if (!ficha.open) ficha.showModal();
 }
+
+const VACIAS = {
+  ensayo: 'Aún no hay propuestas. En «Todas», pulsa «Proponer» en las que quieras ensayar.',
+  repertorio: 'Aún no hay canciones fijas. Abre una canción y pulsa «Fijar al repertorio».',
+};
 
 function pintarLista() {
   const d = datos();
   const foco = document.activeElement?.dataset?.foco;
-  const votadas = listar(d, { votadas: true }).length;
-  $('#filtros').replaceChildren(...[[false, 'Todas'], [true, 'Próximo ensayo']].map(([v, texto]) => el('button', {
-    type: 'button', 'aria-pressed': String(filtro.votadas === v), 'data-foco': 'f-' + v,
-    onclick: () => { filtro.votadas = v; pintarLista(); },
-  }, `${texto} (${v ? votadas : listar(d).length})`)));
+  const cuantas = v => listar(d, { ver: v }).length;
+  $('#filtros').replaceChildren(...[['todas', 'Todas'], ['ensayo', `Próximo ensayo (${cuantas('ensayo')})`], ['repertorio', `Repertorio (${cuantas('repertorio')})`]].map(([v, texto]) => el('button', {
+    type: 'button', 'aria-pressed': String(filtro.ver === v), 'data-foco': 'f-' + v,
+    onclick: () => { filtro.ver = v; pintarLista(); },
+  }, texto)));
 
   const canciones = listar(d, filtro);
   $('#lista').replaceChildren(...canciones.map(c => el('li', { className: 'tira' },
     el('button', { type: 'button', className: 'cancion', 'data-id': c.id, 'data-foco': 'c-' + c.id, onclick: () => abrir(c.id) },
-      el('strong', {}, c.titulo), el('span', { className: 'artista' }, c.artista || ''), filtro.votadas && quienes(c.id)),
+      el('strong', {}, c.titulo), el('span', { className: 'artista' }, c.artista || ''), filtro.ver === 'ensayo' && quienes(c.id), c.fija && filtro.ver !== 'repertorio' && el('span', { className: 'fija' }, 'En el repertorio')),
     botonVotar(c.id))));
-  $('#lista').classList.toggle('ranking', filtro.votadas);
+  $('#lista').classList.toggle('ranking', filtro.ver === 'ensayo');
   if (!canciones.length) $('#lista').append(el('li', { className: 'vacio' },
-    filtro.votadas && !filtro.texto ? 'Aún no hay votos. En «Todas», vota las canciones que quieras ensayar.' : 'Ninguna canción coincide. Prueba con otra búsqueda.'));
+    (!filtro.texto && VACIAS[filtro.ver]) || 'Ninguna canción coincide. Prueba con otra búsqueda.'));
   const r = $('#reiniciar');
-  r.hidden = !(filtro.votadas && votadas);
-  r.textContent = 'Empezar otra votación'; delete r.dataset.seguro;
+  r.hidden = !(filtro.ver === 'ensayo' && cuantas('ensayo'));
+  r.textContent = 'Vaciar la lista de ensayo'; delete r.dataset.seguro;
   if (foco) $(`main [data-foco="${CSS.escape(foco)}"]`)?.focus();
 }
 
@@ -222,7 +233,7 @@ function abrir(id) {
   const nom = el('input', { id: 't-nom', type: 'text', maxLength: 60, placeholder: 'Tablatura, acordes, solo…' });
   const error = el('p', { className: 'error', role: 'alert' });
   const marca = el('div', {});
-  const pintarMarca = () => marca.replaceChildren(botonVotar(id, () => { if (!marca.isConnected) return; pintarMarca(); marca.firstChild.focus(); }), quienes(id));
+  const pintarMarca = () => marca.replaceChildren(botonVotar(id, () => { if (!marca.isConnected) return; pintarMarca(); marca.firstChild.focus(); }), quienes(id), botonFijar(id, () => { pintarMarca(); marca.lastChild.focus(); }));
   pintarMarca();
 
   ficha.replaceChildren(...[
@@ -282,7 +293,7 @@ function invitar() {
         catch { estado.replaceChildren('Cópialo a mano: ', el('code', {}, enlace)); }
       } }, 'Copiar enlace del grupo')),
     estado,
-    ...(nombre ? [el('p', {}, `En este dispositivo vota ${nombre}. `, cambiarNombre)] : []));
+    ...(nombre ? [el('p', {}, `En este dispositivo propone ${nombre}. `, cambiarNombre)] : []));
   ficha.showModal();
 }
 

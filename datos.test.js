@@ -32,11 +32,11 @@ test('clasifica los enlaces por instrumento', () => {
   assert.equal(instrumentoDe({ nombre: 'Acordes · Ultimate Guitar' }), 'guitarra');
   assert.equal(instrumentoDe({ nombre: 'Solo', instrumento: 'bajo' }), 'bajo');
 });
-test('el próximo ensayo se ordena por votos y se puede reiniciar', () => {
+test('el próximo ensayo se ordena por propuestas y se puede reiniciar', () => {
   const d = { canciones: { a: { titulo: 'A' }, b: { titulo: 'B' }, c: { titulo: 'C' } }, votos: { a: { Ana: true }, b: { Ana: true, Luis: true }, c: {} } };
-  assert.deepEqual(listar(d, { votadas: true }).map(c => c.id), ['b', 'a']);
+  assert.deepEqual(listar(d, { ver: 'ensayo' }).map(c => c.id), ['b', 'a']);
   const nueva = aplicar(d, [{ ruta: ['votos'], valor: null }, { ruta: ['votos', 'c', 'Luis'], valor: true }]);
-  assert.deepEqual(listar(nueva, { votadas: true }).map(c => c.id), ['c']);
+  assert.deepEqual(listar(nueva, { ver: 'ensayo' }).map(c => c.id), ['c']);
 });
 test('busca por artista', () => {
   const d = JSON.parse(readFileSync(new URL('./inicial.json', import.meta.url)));
@@ -47,4 +47,7 @@ test('Songsterr va primero, y las tablaturas antes que los acordes', () => {
   const t = (nombre, url) => ({ nombre, url });
   const r = ordenarTabs([t('Acordes · UG', 'https://tabs.ultimate-guitar.com/1'), t('Acordes · Songsterr', 'https://www.songsterr.com/2'), t('Tablatura · UG', 'https://tabs.ultimate-guitar.com/3'), t('Bajo · Songsterr', 'https://www.songsterr.com/4')]);
   assert.deepEqual(r.map(x => x.url.at(-1)), ['4', '3', '2', '1']);
+});
+test('el repertorio solo lista las canciones fijas', () => {
+  assert.deepEqual(listar({ canciones: { a: { titulo: 'A' }, b: { titulo: 'B', fija: true } } }, { ver: 'repertorio' }).map(c => c.id), ['b']);
 });

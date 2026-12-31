@@ -39,14 +39,14 @@ export const limpiar = s => (s || '').toLowerCase().normalize('NFD').replace(/[\
 
 export const votantes = (datos, id) => Object.keys(datos.votos?.[id] || {}).sort((a, b) => a.localeCompare(b, 'es'));
 
-export function listar(datos, { texto = '', votadas = false } = {}) {
+export function listar(datos, { texto = '', ver = 'todas' } = {}) {
   const t = limpiar(texto);
   return Object.entries(datos.canciones || {})
     .map(([id, c]) => ({ id, ...c }))
     .filter(c => c.titulo)
-    .filter(c => !votadas || votantes(datos, c.id).length)
+    .filter(c => ver === 'ensayo' ? votantes(datos, c.id).length : ver !== 'repertorio' || c.fija)
     .filter(c => !t || limpiar(`${c.titulo} ${c.artista || ''}`).includes(t))
-    .sort((a, b) => (votadas ? votantes(datos, b.id).length - votantes(datos, a.id).length : 0) || a.titulo.localeCompare(b.titulo, 'es', { numeric: true }));
+    .sort((a, b) => (ver === 'ensayo' ? votantes(datos, b.id).length - votantes(datos, a.id).length : 0) || a.titulo.localeCompare(b.titulo, 'es', { numeric: true }));
 }
 
 export function urlSegura(u) {
