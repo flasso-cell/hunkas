@@ -1,4 +1,4 @@
-import { aplicar, listar, votantes, urlSegura, INSTRUMENTOS, instrumentoDe, esAcordes, ordenarTabs } from './datos.js';
+import { aplicar, listar, votantes, urlSegura, INSTRUMENTOS, instrumentoDe, esAcordes, ordenarTabs, urlBusqueda } from './datos.js';
 import { leer, guardar } from './nube.js';
 
 const $ = s => document.querySelector(s);
@@ -275,10 +275,11 @@ function abrir(id) {
       enlace(mejor, instrumento === 'letra' ? 'Ver letra' : esAcordes(mejor) ? `Ver acordes de ${que}` : `Ver tablatura de ${que}`, 'principal'),
       suyos.length > 1 && el('p', { className: 'otras' }, 'Otras opciones: ', suyos.filter(t => t !== mejor).map(t => enlace(t, t.nombre || new URL(t.u).hostname))),
     ] : instrumento === 'letra' && c.instrumental ? [el('p', { className: 'suave' }, 'Es instrumental: no tiene letra.')
-    ] : instrumento === 'letra' ? [
-      // Sin enlace guardado se abre la búsqueda, para no quedarse sin letra en pleno ensayo.
-      enlace({ u: `https://genius.com/search?q=${encodeURIComponent(`${c.titulo} ${c.artista || ''}`.trim())}` }, 'Buscar la letra', 'principal'),
-    ] : [el('p', { className: 'suave' }, `Todavía no hay tablatura de ${que} para esta canción.`)]).filter(Boolean));
+    ] : [
+      // Sin enlace guardado, el botón abre la búsqueda ya escrita.
+      enlace({ u: urlBusqueda(c, instrumento) }, instrumento === 'letra' ? 'Buscar la letra' : `Buscar tablatura de ${que}`, 'principal'),
+      el('p', { className: 'suave' }, 'Aún no hay enlace guardado. Si lo encuentras, cópialo y pégalo aquí abajo para que lo tengan todos.'),
+    ]).filter(Boolean));
     nEditar.replaceChildren(...todos.map(([tid, t]) => el('li', {},
       el('span', {}, `${INSTRUMENTOS[instrumentoDe(t)]}: ${t.nombre || t.url}`),
       el('button', { type: 'button', className: 'plano', 'aria-label': `Quitar ${t.nombre || 'enlace'}`, onclick: () => { cambiar(['canciones', id, 'tabs', tid], null); pintarTabs(); } }, 'Quitar'))));
@@ -297,7 +298,7 @@ function abrir(id) {
     c.artista && el('p', { className: 'de' }, c.artista),
     elegirInstrumento('instrumento', () => { pintarTabs(); $('.barra').firstChild.querySelectorAll('input')[claves.indexOf(instrumento)].checked = true; }), nTabs,
     marca,
-    el('details', {}, el('summary', {}, 'Añadir o quitar enlaces'), nEditar,
+    el('details', { open: !Object.keys(c.tabs || {}).length }, el('summary', {}, 'Añadir o quitar enlaces'), nEditar,
     el('form', { className: 'nuevo-tab', onsubmit: e => {
       e.preventDefault();
       const u = urlSegura(url.value);

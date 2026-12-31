@@ -36,6 +36,14 @@ const esSongsterr = url => { try { return /(^|\.)songsterr\.com$/.test(new URL(u
 const puesto = t => (esAcordes(t) ? 2 : 0) + (esSongsterr(t.url) ? 0 : 1) + (/version|directo/.test(limpiar(t.nombre)) ? 0.5 : 0);
 export const ordenarTabs = tabs => [...tabs].sort((a, b) => puesto(a) - puesto(b));
 
+// Página de búsqueda para las canciones que aún no tienen enlace guardado.
+export function urlBusqueda(cancion, instrumento) {
+  const q = encodeURIComponent(`${cancion.titulo} ${cancion.artista || ''}`.trim().replace(/[’']/g, "'"));
+  if (instrumento === 'letra') return `https://www.google.com/search?q=${q}%20letra`;
+  const inst = { guitarra: '&inst=guitar', bajo: '&inst=bass', bateria: '&inst=drum' }[instrumento] || '';
+  return `https://www.songsterr.com/?pattern=${q}${inst}`;
+}
+
 export const limpiar = s => (s || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[’']/g, '');
 
 export const votantes = (datos, id) => Object.keys(datos.votos?.[id] || {}).sort((a, b) => a.localeCompare(b, 'es'));

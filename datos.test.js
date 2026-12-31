@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
-import { aplicar, listar, urlSegura, aBase64, deBase64, instrumentoDe, ordenarTabs } from './datos.js';
+import { aplicar, listar, urlSegura, aBase64, deBase64, instrumentoDe, ordenarTabs, urlBusqueda } from './datos.js';
 
 test('dos personas que editan a la vez no se pisan', () => {
   const d = { canciones: { a: { titulo: 'A' } } };
@@ -56,4 +56,9 @@ test('el repertorio respeta el orden a mano y pone las nuevas al final', () => {
   const canciones = { a: { titulo: 'A', fija: true }, b: { titulo: 'B', fija: true, orden: 2 }, c: { titulo: 'C', fija: true, orden: 1 } };
   assert.deepEqual(listar({ canciones }, { ver: 'repertorio' }).map(c => c.id), ['c', 'b', 'a']);
   assert.deepEqual(listar({ canciones }).map(c => c.id), ['a', 'b', 'c']);
+});
+test('la búsqueda lleva la canción, el artista y el instrumento', () => {
+  const c = { titulo: 'Don’t & go', artista: 'Elvis' };
+  assert.equal(urlBusqueda(c, 'bajo'), "https://www.songsterr.com/?pattern=Don't%20%26%20go%20Elvis&inst=bass");
+  assert.match(urlBusqueda(c, 'letra'), /letra$/);
 });
