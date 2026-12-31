@@ -104,7 +104,7 @@ function pantallaEnlace() {
     onsubmit: e => {
       e.preventDefault();
       const c = extraer(campo.value);
-      if (!c) { error.textContent = 'Ahí no está la clave. Copia el enlace entero que os han pasado.'; return; }
+      if (!c) { error.textContent = 'Ahí no está la clave. Copia el enlace entero que les han pasado.'; return; }
       clave = c; mem.poner('clave', c); decir(''); pintar(true); sincronizar();
     },
   },
