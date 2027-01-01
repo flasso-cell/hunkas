@@ -82,14 +82,39 @@ export const notasDe = (datos, id) => Object.entries(datos.notas?.[id] || {})
   .map(([clave, n]) => ({ clave, autor: String(n.autor || 'Alguien'), texto: n.texto, fecha: n.fecha }))
   .sort((a, b) => Date.parse(b.fecha) - Date.parse(a.fecha) || a.clave.localeCompare(b.clave));
 
+// Cada canción está en una sola lista. Los votos no se borran al avanzar: si vuelve atrás, los conserva.
+export const estado = (datos, id) => {
+  const c = datos.canciones?.[id] || {};
+  return c.fija ? 'repertorio' : c.ensayo ? 'ensayo' : votantes(datos, id).length ? 'propuestas' : null;
+};
+
+export const POR_ENSAYO = 10;
+
+// Qué propuestas entran en los huecos del próximo ensayo: las más votadas. Entre las que empatan a votos se reparte: una de cada persona.
+export function sugerir(datos, cuantas = POR_ENSAYO) {
+  const de = Object.fromEntries(Object.keys(datos.canciones || {}).map(id => [id, votantes(datos, id)]));
+  const lleva = {}, grupo = (id, m) => `${de[id].length} ${m}`;
+  const apuntar = id => { for (const m of de[id]) lleva[grupo(id, m)] = (lleva[grupo(id, m)] || 0) + 1; };
+  const siguen = listar(datos, { ver: 'ensayo' });
+  siguen.forEach(c => apuntar(c.id));
+  const quedan = listar(datos, { ver: 'propuestas' }).map(c => c.id), elegidas = [];
+  const menos = id => Math.min(...de[id].map(m => lleva[grupo(id, m)] || 0));
+  while (quedan.length && siguen.length + elegidas.length < cuantas) {
+    const mejor = quedan.reduce((a, b) => (de[b].length - de[a].length || menos(a) - menos(b)) > 0 ? b : a);
+    quedan.splice(quedan.indexOf(mejor), 1);
+    elegidas.push(mejor); apuntar(mejor);
+  }
+  return elegidas;
+}
+
 export function listar(datos, { texto = '', ver = 'todas' } = {}) {
   const t = limpiar(texto);
   return Object.entries(datos.canciones || {})
     .map(([id, c]) => ({ id, ...c }))
     .filter(c => c.titulo)
-    .filter(c => ver === 'ensayo' ? votantes(datos, c.id).length : ver !== 'repertorio' || c.fija)
+    .filter(c => ver === 'todas' || estado(datos, c.id) === ver)
     .filter(c => !t || limpiar(`${c.titulo} ${c.artista || ''}`).includes(t))
-    .sort((a, b) => (ver === 'ensayo' ? votantes(datos, b.id).length - votantes(datos, a.id).length : 0)
+    .sort((a, b) => (ver === 'propuestas' || ver === 'ensayo' ? votantes(datos, b.id).length - votantes(datos, a.id).length : 0)
       // En el repertorio manda el orden puesto a mano; las recién fijadas van al final.
       || (ver === 'repertorio' ? (a.orden ?? 1e6) - (b.orden ?? 1e6) : 0) || a.titulo.localeCompare(b.titulo, 'es', { numeric: true }));
 }

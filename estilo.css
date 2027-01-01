@@ -53,7 +53,8 @@ dialog .votar{margin-top:1rem;padding-left:0;font-size:1.125rem}
 .votar{white-space:nowrap;font-variant-numeric:tabular-nums}
 .quienes{color:var(--mostaza)}
 dialog .quienes{margin-left:1rem}
-.fija{color:var(--turquesa)}
+.lugar{color:var(--turquesa)}.lugar.ensayo{color:var(--naranja)}
+.tira .fijar{margin:0;padding:.5rem 1rem;white-space:nowrap}
 .fijar{display:block;margin-top:.75rem;background:none;color:var(--marfil);border:1px solid var(--borde)}
 .fijar[aria-pressed=true]{background:var(--turquesa);border-color:var(--turquesa);color:var(--noche)}
 .ranking{columns:auto!important}
@@ -64,7 +65,14 @@ dialog .quienes{margin-left:1rem}
 .asa span{width:1.25rem;height:.75rem;background:linear-gradient(currentColor 0 2px,transparent 2px 5px,currentColor 5px 7px,transparent 7px 10px,currentColor 10px)}
 .en-mano{background:var(--alto);border-color:var(--mostaza)}
 .en-mano .asa{color:var(--mostaza);cursor:grabbing}
-#reiniciar{display:block;margin-top:1.5rem}
+#preparar{margin-bottom:1.25rem}
+[hidden]{display:none!important}
+.elegir label{display:flex;align-items:center;gap:.875rem;min-height:48px;padding:.5rem 0;border-bottom:1px solid var(--linea);font-weight:400;cursor:pointer}
+.elegir input{flex:none;width:1.375rem;height:1.375rem;min-height:0;margin:0;accent-color:var(--mostaza)}
+.elegir strong{margin-right:.5rem;font-weight:500}
+.elegir .quienes{display:inline-block;margin:0}
+.pie{position:sticky;bottom:-1.5rem;margin:0 -1.5rem -1.5rem;padding:1rem 1.5rem;background:var(--alto);border-top:1px solid var(--linea)}
+.pie button{width:100%}
 .miembro{background:none;color:var(--marfil);border:1px solid var(--borde)}
 .nombre-nuevo{display:grid;gap:.5rem;justify-items:start;margin-top:1.5rem}
 .de{margin:-.75rem 0 1.25rem;color:var(--suave)}
@@ -109,4 +117,4 @@ legend{padding:0;margin-bottom:.5rem}
 .suave{color:var(--suave)}
 .acciones{display:flex;flex-wrap:wrap;gap:.75rem}
 code{overflow-wrap:anywhere}
-@media(max-width:34rem){dialog{min-height:100dvh;border-radius:0}header{min-height:10.5rem;--d:12rem;--r:-2.75rem;--t:-3rem}}
+@media(max-width:34rem){#filtros{gap:0 .75rem}dialog{min-height:100dvh;border-radius:0}header{min-height:10.5rem;--d:12rem;--r:-2.75rem;--t:-3rem}}

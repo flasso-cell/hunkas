@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
-import { aplicar, listar, urlSegura, aBase64, deBase64, instrumentoDe, ordenarTabs, urlBusqueda, enlacesEscuchar, reproductor, notasDe } from './datos.js';
+import { aplicar, listar, urlSegura, aBase64, deBase64, instrumentoDe, ordenarTabs, urlBusqueda, enlacesEscuchar, reproductor, notasDe, estado, sugerir } from './datos.js';
 
 test('dos personas que editan a la vez no se pisan', () => {
   const d = { canciones: { a: { titulo: 'A' } } };
@@ -35,9 +35,9 @@ test('clasifica los enlaces por instrumento', () => {
 });
 test('el próximo ensayo se ordena por propuestas y se puede reiniciar', () => {
   const d = { canciones: { a: { titulo: 'A' }, b: { titulo: 'B' }, c: { titulo: 'C' } }, votos: { a: { Ana: true }, b: { Ana: true, Luis: true }, c: {} } };
-  assert.deepEqual(listar(d, { ver: 'ensayo' }).map(c => c.id), ['b', 'a']);
+  assert.deepEqual(listar(d, { ver: 'propuestas' }).map(c => c.id), ['b', 'a']);
   const nueva = aplicar(d, [{ ruta: ['votos'], valor: null }, { ruta: ['votos', 'c', 'Luis'], valor: true }]);
-  assert.deepEqual(listar(nueva, { ver: 'ensayo' }).map(c => c.id), ['c']);
+  assert.deepEqual(listar(nueva, { ver: 'propuestas' }).map(c => c.id), ['c']);
 });
 test('busca por artista', () => {
   const d = JSON.parse(readFileSync(new URL('./inicial.json', import.meta.url)));
@@ -99,4 +99,21 @@ test('notas: dos personas a la vez no se pisan, y salen de nueva a antigua', () 
   assert.deepEqual(notasDe(d, 'c01').map(n => n.autor), ['Luis', 'Ana']);
   assert.deepEqual(notasDe(d, 'c02'), []);
   assert.deepEqual(notasDe({ notas: { c01: { x: null, y: { texto: 'sin fecha' }, z: { texto: 3, fecha: '2027-01-01' } } } }, 'c01'), []);
+});
+
+test('ensayo: las más votadas, y los empates se reparten entre los tres', () => {
+  const canciones = Object.fromEntries('abcdefgh'.split('').map(k => [k, { titulo: k.toUpperCase() }]));
+  const votos = { a: { Ana: true }, b: { Ana: true }, c: { Ana: true }, d: { Luis: true }, e: { Iris: true }, f: { Ana: true, Luis: true, Iris: true }, g: { Ana: true, Luis: true } };
+  assert.deepEqual(sugerir({ canciones, votos }, 2), ['f', 'g']);
+  assert.deepEqual(sugerir({ canciones, votos }, 5).sort(), ['a', 'd', 'e', 'f', 'g']);
+  assert.deepEqual(sugerir({ canciones }, 5), []);
+  // Las que siguen del ensayo anterior ocupan sitio.
+  assert.deepEqual(sugerir({ canciones: { ...canciones, h: { titulo: 'H', ensayo: true } }, votos }, 2), ['f']);
+});
+
+test('una canción está en una sola lista y conserva sus votos', () => {
+  const d = { canciones: { a: { titulo: 'A', ensayo: true }, b: { titulo: 'B', ensayo: true, fija: true }, c: { titulo: 'C' }, d: { titulo: 'D' } }, votos: { a: { Ana: true }, b: { Ana: true }, c: { Ana: true } } };
+  assert.deepEqual(['a', 'b', 'c', 'd'].map(id => estado(d, id)), ['ensayo', 'repertorio', 'propuestas', null]);
+  assert.deepEqual(listar(d, { ver: 'propuestas' }).map(c => c.id), ['c']);
+  assert.equal(estado(aplicar(d, [{ ruta: ['canciones', 'a', 'ensayo'], valor: null }]), 'a'), 'propuestas');
 });
