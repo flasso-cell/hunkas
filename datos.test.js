@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
-import { aplicar, listar, urlSegura, aBase64, deBase64, instrumentoDe, ordenarTabs, urlBusqueda, enlacesEscuchar, reproductor } from './datos.js';
+import { aplicar, listar, urlSegura, aBase64, deBase64, instrumentoDe, ordenarTabs, urlBusqueda, enlacesEscuchar, reproductor, notasDe } from './datos.js';
 
 test('dos personas que editan a la vez no se pisan', () => {
   const d = { canciones: { a: { titulo: 'A' } } };
@@ -91,4 +91,12 @@ test('Apple Music: va junto a Spotify y con su reproductor', () => {
   assert.deepEqual(enlacesEscuchar({ titulo: 'A', spotify: [{ url: s }], apple: [{ url: a }] }).map(x => x.texto), ['Abrir en Spotify', 'Abrir en Apple Music']);
   assert.equal(reproductor(a).src, 'https://embed.music.apple.com/es/album/psycho/626208502?i=626208731&theme=dark');
   assert.equal(reproductor('https://music.apple.com.malo.com/es/album/x/1?i=2'), null);
+});
+
+test('notas: dos personas a la vez no se pisan, y salen de nueva a antigua', () => {
+  const nota = (autor, fecha) => ({ autor, texto: 'Hola', fecha });
+  const d = aplicar(aplicar({ canciones: {} }, [{ ruta: ['notas', 'c01', 'a'], valor: nota('Ana', '2027-01-01T10:00:00Z') }]), [{ ruta: ['notas', 'c01', 'b'], valor: nota('Luis', '2027-01-01T11:00:00Z') }]);
+  assert.deepEqual(notasDe(d, 'c01').map(n => n.autor), ['Luis', 'Ana']);
+  assert.deepEqual(notasDe(d, 'c02'), []);
+  assert.deepEqual(notasDe({ notas: { c01: { x: null, y: { texto: 'sin fecha' }, z: { texto: 3, fecha: '2027-01-01' } } } }, 'c01'), []);
 });

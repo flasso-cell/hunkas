@@ -76,6 +76,12 @@ export const limpiar = s => (s || '').toLowerCase().normalize('NFD').replace(/[\
 
 export const votantes = (datos, id) => Object.keys(datos.votos?.[id] || {}).sort((a, b) => a.localeCompare(b, 'es'));
 
+// Notas de una canción, de la más nueva a la más antigua: notas[canción][idNota] = {autor, texto, fecha (ISO, UTC)}.
+export const notasDe = (datos, id) => Object.entries(datos.notas?.[id] || {})
+  .filter(([, n]) => typeof n?.texto === 'string' && n.texto && !Number.isNaN(Date.parse(n.fecha)))
+  .map(([clave, n]) => ({ clave, autor: String(n.autor || 'Alguien'), texto: n.texto, fecha: n.fecha }))
+  .sort((a, b) => Date.parse(b.fecha) - Date.parse(a.fecha) || a.clave.localeCompare(b.clave));
+
 export function listar(datos, { texto = '', ver = 'todas' } = {}) {
   const t = limpiar(texto);
   return Object.entries(datos.canciones || {})

@@ -75,6 +75,16 @@ dialog .quienes{margin-left:1rem}
 .escuchar iframe.am{height:175px}
 .escuchar iframe.yt{height:auto;aspect-ratio:16/9}
 .escuchar a.fuera{justify-self:start;min-height:44px;padding:0;border:0;color:var(--suave);font-weight:400;text-decoration:underline;text-underline-offset:.2em}
+.notas{margin-top:2rem;border-top:1px solid var(--linea)}
+.notas h3{margin-top:1.5rem}
+.notas form{display:grid;gap:.5rem;justify-items:start}
+.notas textarea{display:block;resize:vertical}
+.notas ul{margin-top:1.25rem}
+.notas li{padding:.875rem 0;border-top:1px solid var(--linea)}
+.notas li p{margin:0}
+.firma{color:var(--suave)}
+.firma strong{margin-right:.5rem;color:var(--mostaza);font-weight:500}
+.texto{white-space:pre-wrap;overflow-wrap:anywhere}
 .otras{display:flex;flex-wrap:wrap;align-items:center;gap:0 1.25rem;color:var(--suave)}
 .otras a{color:var(--marfil);text-decoration-color:var(--turquesa);text-underline-offset:4px;padding:.625rem 0}
 .vacio{padding:2rem 0}
