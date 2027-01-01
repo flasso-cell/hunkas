@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
-import { aplicar, listar, urlSegura, aBase64, deBase64, instrumentoDe, ordenarTabs, urlBusqueda, enlacesSpotify } from './datos.js';
+import { aplicar, listar, urlSegura, aBase64, deBase64, instrumentoDe, ordenarTabs, urlBusqueda, enlacesEscuchar } from './datos.js';
 
 test('dos personas que editan a la vez no se pisan', () => {
   const d = { canciones: { a: { titulo: 'A' } } };
@@ -69,8 +69,12 @@ test('un bajo mal clasificado no sale en guitarra y los solos van después', () 
   const acordes = { nombre: 'Acordes · Ultimate Guitar', url: 'https://tabs.ultimate-guitar.com/3' };
   assert.deepEqual(ordenarTabs([acordes, solo, ug]), [ug, solo, acordes]);
 });
-test('Spotify: enlaces guardados, o la búsqueda si no hay', () => {
+test('Escuchar: Spotify, si no YouTube, y si no la búsqueda', () => {
   const u = 'https://open.spotify.com/track/abc123';
-  assert.deepEqual(enlacesSpotify({ titulo: 'A', spotify: [{ url: u }] }), [{ url: u, texto: 'Escuchar en Spotify' }]);
-  assert.equal(enlacesSpotify({ titulo: 'A b', artista: 'C', spotify: [{ url: 'https://malo.com/track/1' }] })[0].url, 'https://open.spotify.com/search/A%20b%20C');
+  assert.deepEqual(enlacesEscuchar({ titulo: 'A', spotify: [{ url: u }] }), [{ url: u, texto: 'Escuchar en Spotify' }]);
+  assert.equal(enlacesEscuchar({ titulo: 'A b', artista: 'C', spotify: [{ url: 'https://malo.com/track/1' }] })[0].url, 'https://www.youtube.com/results?search_query=A%20b%20C');
+  const y = 'https://www.youtube.com/watch?v=abcdefghij1';
+  assert.deepEqual(enlacesEscuchar({ titulo: 'A', youtube: y }), [{ url: y, texto: 'Escuchar en YouTube' }]);
+  assert.equal(enlacesEscuchar({ titulo: 'A', spotify: [{ url: u }], youtube: y })[0].url, u);
+  assert.equal(enlacesEscuchar({ titulo: 'A', youtube: 'https://malo.com/watch?v=abcdefghij1' })[0].texto, 'Buscar en YouTube');
 });
