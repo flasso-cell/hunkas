@@ -89,6 +89,9 @@ function cambiar(...cambios) {
 // ---------- Pantallas ----------
 function pintar(forzar) {
   botonInvitar.hidden = !clave;
+  const lista = $('#lista-spotify'), url = clave && base?.listaSpotify;
+  lista.hidden = !/^https:\/\/open\.spotify\.com\/playlist\/[A-Za-z0-9]+$/.test(url || '');
+  if (!lista.hidden) lista.href = url;
   if (!clave) return pantallaEnlace();
   if (!base) { vista.replaceChildren(el('p', { className: 'vacio' }, 'Cargando el repertorio…')); return; }
   if (!$('#lista') || forzar) montarLista();
