@@ -63,6 +63,8 @@ dialog .quienes{margin-left:1rem}
 .nombre-nuevo{display:grid;gap:.5rem;justify-items:start;margin-top:1.5rem}
 .de{margin:-.75rem 0 1.25rem;color:var(--suave)}
 .principal{display:grid;place-items:center;min-height:60px;padding:.75rem 1.25rem;border-radius:99px;background:var(--marfil);color:var(--noche);font-size:1.25rem;font-weight:500;text-align:center;text-decoration:none}
+.spotify{display:grid;gap:.5rem;margin:.75rem 0 1rem}
+.spotify a{display:grid;place-items:center;min-height:48px;padding:.5rem 1.25rem;border:1px solid var(--borde);border-radius:99px;color:var(--marfil);font-weight:500;text-align:center;text-decoration:none}
 .otras{display:flex;flex-wrap:wrap;align-items:center;gap:0 1.25rem;color:var(--suave)}
 .otras a{color:var(--marfil);text-decoration-color:var(--turquesa);text-underline-offset:4px;padding:.625rem 0}
 .vacio{padding:2rem 0}

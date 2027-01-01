@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
-import { aplicar, listar, urlSegura, aBase64, deBase64, instrumentoDe, ordenarTabs, urlBusqueda } from './datos.js';
+import { aplicar, listar, urlSegura, aBase64, deBase64, instrumentoDe, ordenarTabs, urlBusqueda, enlacesSpotify } from './datos.js';
 
 test('dos personas que editan a la vez no se pisan', () => {
   const d = { canciones: { a: { titulo: 'A' } } };
@@ -68,4 +68,9 @@ test('un bajo mal clasificado no sale en guitarra y los solos van después', () 
   const ug = { nombre: 'Tablatura · Ultimate Guitar', url: 'https://tabs.ultimate-guitar.com/2' };
   const acordes = { nombre: 'Acordes · Ultimate Guitar', url: 'https://tabs.ultimate-guitar.com/3' };
   assert.deepEqual(ordenarTabs([acordes, solo, ug]), [ug, solo, acordes]);
+});
+test('Spotify: enlaces guardados, o la búsqueda si no hay', () => {
+  const u = 'https://open.spotify.com/track/abc123';
+  assert.deepEqual(enlacesSpotify({ titulo: 'A', spotify: [{ url: u }] }), [{ url: u, texto: 'Escuchar en Spotify' }]);
+  assert.equal(enlacesSpotify({ titulo: 'A b', artista: 'C', spotify: [{ url: 'https://malo.com/track/1' }] })[0].url, 'https://open.spotify.com/search/A%20b%20C');
 });

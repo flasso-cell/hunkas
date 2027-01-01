@@ -1,4 +1,4 @@
-import { aplicar, listar, votantes, urlSegura, INSTRUMENTOS, instrumentoDe, esAcordes, ordenarTabs, urlBusqueda } from './datos.js';
+import { aplicar, listar, votantes, urlSegura, INSTRUMENTOS, instrumentoDe, esAcordes, ordenarTabs, urlBusqueda, enlacesSpotify } from './datos.js';
 import { leer, guardar } from './nube.js';
 
 const $ = s => document.querySelector(s);
@@ -290,6 +290,7 @@ function abrir(id) {
     el('div', { className: 'cabeza' }, el('h2', { id: 'ficha-titulo' }, c.titulo), el('button', { type: 'button', onclick: () => ficha.close() }, 'Cerrar')),
     c.artista && el('p', { className: 'de' }, c.artista),
     elegirInstrumento('instrumento', () => { pintarTabs(); $('.barra').firstChild.querySelectorAll('input')[claves.indexOf(instrumento)].checked = true; }), nTabs,
+    el('div', { className: 'spotify' }, enlacesSpotify(c).map(s => el('a', { href: s.url, target: '_blank', rel: 'noopener noreferrer' }, s.texto))),
     marca,
   ].filter(Boolean));
   if (!ficha.open) ficha.showModal();

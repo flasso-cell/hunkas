@@ -50,6 +50,13 @@ export function urlBusqueda(cancion, instrumento) {
   return `https://www.songsterr.com/?pattern=${q}${inst}`;
 }
 
+// Enlaces de Spotify de una canción: [{nombre, url}]. Si no hay, la búsqueda ya escrita.
+export function enlacesSpotify(cancion) {
+  const buenos = (Array.isArray(cancion.spotify) ? cancion.spotify : []).filter(s => /^https:\/\/open\.spotify\.com\/track\/[A-Za-z0-9]+$/.test(s?.url));
+  if (buenos.length) return buenos.map(s => ({ url: s.url, texto: s.nombre ? `Escuchar ${s.nombre} en Spotify` : 'Escuchar en Spotify' }));
+  return [{ url: `https://open.spotify.com/search/${encodeURIComponent(`${cancion.titulo} ${cancion.artista || ''}`.trim())}`, texto: 'Buscar en Spotify' }];
+}
+
 export const limpiar = s => (s || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[’']/g, '');
 
 export const votantes = (datos, id) => Object.keys(datos.votos?.[id] || {}).sort((a, b) => a.localeCompare(b, 'es'));
