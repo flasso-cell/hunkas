@@ -50,11 +50,17 @@ export function urlBusqueda(cancion, instrumento) {
   return `https://www.songsterr.com/?pattern=${q}${inst}`;
 }
 
+// Reproductor de Spotify o YouTube que corresponde a un enlace ya validado; null si es una búsqueda.
+export function reproductor(url) {
+  const s = /^https:\/\/open\.spotify\.com\/track\/([A-Za-z0-9]+)$/.exec(url), y = /^https:\/\/www\.youtube\.com\/watch\?v=([\w-]{11})$/.exec(url);
+  return s ? { tipo: 'sp', src: `https://open.spotify.com/embed/track/${s[1]}?theme=0` } : y ? { tipo: 'yt', src: `https://www.youtube-nocookie.com/embed/${y[1]}?playsinline=1` } : null;
+}
+
 // Dónde escuchar una canción: sus enlaces de Spotify [{nombre, url}]; si no hay, el de YouTube (`youtube`), y si tampoco, la búsqueda en YouTube.
 export function enlacesEscuchar(cancion) {
   const buenos = (Array.isArray(cancion.spotify) ? cancion.spotify : []).filter(s => /^https:\/\/open\.spotify\.com\/track\/[A-Za-z0-9]+$/.test(s?.url));
-  if (buenos.length) return buenos.map(s => ({ url: s.url, texto: s.nombre ? `Escuchar ${s.nombre} en Spotify` : 'Escuchar en Spotify' }));
-  if (/^https:\/\/www\.youtube\.com\/watch\?v=[\w-]{11}$/.test(cancion.youtube)) return [{ url: cancion.youtube, texto: 'Escuchar en YouTube' }];
+  if (buenos.length) return buenos.map(s => ({ url: s.url, texto: s.nombre ? `Abrir ${s.nombre} en Spotify` : 'Abrir en Spotify' }));
+  if (/^https:\/\/www\.youtube\.com\/watch\?v=[\w-]{11}$/.test(cancion.youtube)) return [{ url: cancion.youtube, texto: 'Abrir en YouTube' }];
   return [{ url: `https://www.youtube.com/results?search_query=${encodeURIComponent(`${cancion.titulo} ${cancion.artista || ''}`.trim())}`, texto: 'Buscar en YouTube' }];
 }
 

@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
-import { aplicar, listar, urlSegura, aBase64, deBase64, instrumentoDe, ordenarTabs, urlBusqueda, enlacesEscuchar } from './datos.js';
+import { aplicar, listar, urlSegura, aBase64, deBase64, instrumentoDe, ordenarTabs, urlBusqueda, enlacesEscuchar, reproductor } from './datos.js';
 
 test('dos personas que editan a la vez no se pisan', () => {
   const d = { canciones: { a: { titulo: 'A' } } };
@@ -71,10 +71,17 @@ test('un bajo mal clasificado no sale en guitarra y los solos van después', () 
 });
 test('Escuchar: Spotify, si no YouTube, y si no la búsqueda', () => {
   const u = 'https://open.spotify.com/track/abc123';
-  assert.deepEqual(enlacesEscuchar({ titulo: 'A', spotify: [{ url: u }] }), [{ url: u, texto: 'Escuchar en Spotify' }]);
+  assert.deepEqual(enlacesEscuchar({ titulo: 'A', spotify: [{ url: u }] }), [{ url: u, texto: 'Abrir en Spotify' }]);
   assert.equal(enlacesEscuchar({ titulo: 'A b', artista: 'C', spotify: [{ url: 'https://malo.com/track/1' }] })[0].url, 'https://www.youtube.com/results?search_query=A%20b%20C');
   const y = 'https://www.youtube.com/watch?v=abcdefghij1';
-  assert.deepEqual(enlacesEscuchar({ titulo: 'A', youtube: y }), [{ url: y, texto: 'Escuchar en YouTube' }]);
+  assert.deepEqual(enlacesEscuchar({ titulo: 'A', youtube: y }), [{ url: y, texto: 'Abrir en YouTube' }]);
   assert.equal(enlacesEscuchar({ titulo: 'A', spotify: [{ url: u }], youtube: y })[0].url, u);
   assert.equal(enlacesEscuchar({ titulo: 'A', youtube: 'https://malo.com/watch?v=abcdefghij1' })[0].texto, 'Buscar en YouTube');
+});
+
+test('reproductor: Spotify y YouTube sí, una búsqueda u otra web no', () => {
+  assert.equal(reproductor('https://open.spotify.com/track/abc123').src, 'https://open.spotify.com/embed/track/abc123?theme=0');
+  assert.equal(reproductor('https://www.youtube.com/watch?v=abcdefghij1').tipo, 'yt');
+  assert.equal(reproductor('https://www.youtube.com/results?search_query=a'), null);
+  assert.equal(reproductor('https://malo.com/track/abc'), null);
 });

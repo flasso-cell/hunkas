@@ -1,4 +1,4 @@
-import { aplicar, listar, votantes, urlSegura, INSTRUMENTOS, instrumentoDe, esAcordes, ordenarTabs, urlBusqueda, enlacesEscuchar } from './datos.js';
+import { aplicar, listar, votantes, urlSegura, INSTRUMENTOS, instrumentoDe, esAcordes, ordenarTabs, urlBusqueda, enlacesEscuchar, reproductor } from './datos.js';
 import { leer, guardar } from './nube.js';
 
 const $ = s => document.querySelector(s);
@@ -293,7 +293,13 @@ function abrir(id) {
     el('div', { className: 'cabeza' }, el('h2', { id: 'ficha-titulo' }, c.titulo), el('button', { type: 'button', onclick: () => ficha.close() }, 'Cerrar')),
     c.artista && el('p', { className: 'de' }, c.artista),
     elegirInstrumento('instrumento', () => { pintarTabs(); $('.barra').firstChild.querySelectorAll('input')[claves.indexOf(instrumento)].checked = true; }), nTabs,
-    el('div', { className: 'spotify' }, enlacesEscuchar(c).map(s => el('a', { href: s.url, target: '_blank', rel: 'noopener noreferrer' }, s.texto))),
+    el('div', { className: 'escuchar' }, enlacesEscuchar(c).flatMap(s => {
+      const r = navigator.onLine && reproductor(s.url);
+      return [
+        r && el('iframe', { className: r.tipo, src: r.src, title: `Reproductor: ${c.titulo}`, allow: 'autoplay; encrypted-media; fullscreen; picture-in-picture', referrerPolicy: 'strict-origin-when-cross-origin' }),
+        el('a', { href: s.url, target: '_blank', rel: 'noopener noreferrer', className: r ? 'fuera' : '' }, s.texto),
+      ].filter(Boolean);
+    })),
     marca,
   ].filter(Boolean));
   if (!ficha.open) ficha.showModal();
@@ -321,6 +327,7 @@ function invitar() {
 botonInvitar.addEventListener('click', invitar);
 ficha.addEventListener('close', () => {
   const id = abierta; abierta = null;
+  ficha.querySelectorAll('iframe').forEach(f => f.remove()); // deja de sonar al cerrar
   if (id) $(`#lista [data-id="${CSS.escape(id)}"]`)?.focus();
 });
 ficha.addEventListener('click', e => { if (e.target === ficha) ficha.close(); });
