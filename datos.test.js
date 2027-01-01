@@ -85,3 +85,10 @@ test('reproductor: Spotify y YouTube sí, una búsqueda u otra web no', () => {
   assert.equal(reproductor('https://www.youtube.com/results?search_query=a'), null);
   assert.equal(reproductor('https://malo.com/track/abc'), null);
 });
+
+test('Apple Music: va junto a Spotify y con su reproductor', () => {
+  const s = 'https://open.spotify.com/track/abc123', a = 'https://music.apple.com/es/album/psycho/626208502?i=626208731';
+  assert.deepEqual(enlacesEscuchar({ titulo: 'A', spotify: [{ url: s }], apple: [{ url: a }] }).map(x => x.texto), ['Abrir en Spotify', 'Abrir en Apple Music']);
+  assert.equal(reproductor(a).src, 'https://embed.music.apple.com/es/album/psycho/626208502?i=626208731&theme=dark');
+  assert.equal(reproductor('https://music.apple.com.malo.com/es/album/x/1?i=2'), null);
+});

@@ -50,18 +50,26 @@ export function urlBusqueda(cancion, instrumento) {
   return `https://www.songsterr.com/?pattern=${q}${inst}`;
 }
 
-// Reproductor de Spotify o YouTube que corresponde a un enlace ya validado; null si es una búsqueda.
+const SPOTIFY = /^https:\/\/open\.spotify\.com\/track\/([A-Za-z0-9]+)$/;
+const APPLE = /^https:\/\/music\.apple\.com\/([a-z]{2}\/album\/[\w%.-]+\/\d+\?i=\d+)$/;
+const YOUTUBE = /^https:\/\/www\.youtube\.com\/watch\?v=([\w-]{11})$/;
+
+// Reproductor que corresponde a un enlace; null si no es de Spotify, Apple Music ni YouTube.
 export function reproductor(url) {
-  const s = /^https:\/\/open\.spotify\.com\/track\/([A-Za-z0-9]+)$/.exec(url), y = /^https:\/\/www\.youtube\.com\/watch\?v=([\w-]{11})$/.exec(url);
-  return s ? { tipo: 'sp', src: `https://open.spotify.com/embed/track/${s[1]}?theme=0` } : y ? { tipo: 'yt', src: `https://www.youtube-nocookie.com/embed/${y[1]}?playsinline=1` } : null;
+  let m;
+  if ((m = SPOTIFY.exec(url))) return { tipo: 'sp', src: `https://open.spotify.com/embed/track/${m[1]}?theme=0` };
+  if ((m = APPLE.exec(url))) return { tipo: 'am', src: `https://embed.music.apple.com/${m[1]}&theme=dark` };
+  if ((m = YOUTUBE.exec(url))) return { tipo: 'yt', src: `https://www.youtube-nocookie.com/embed/${m[1]}?playsinline=1` };
+  return null;
 }
 
-// Dónde escuchar una canción: sus enlaces de Spotify [{nombre, url}]; si no hay, el de YouTube (`youtube`), y si tampoco, la búsqueda en YouTube.
+// Dónde escuchar una canción: sus enlaces de Spotify y de Apple Music [{nombre, url}]. Sin Spotify, además el de YouTube (`youtube`) o su búsqueda.
 export function enlacesEscuchar(cancion) {
-  const buenos = (Array.isArray(cancion.spotify) ? cancion.spotify : []).filter(s => /^https:\/\/open\.spotify\.com\/track\/[A-Za-z0-9]+$/.test(s?.url));
-  if (buenos.length) return buenos.map(s => ({ url: s.url, texto: s.nombre ? `Abrir ${s.nombre} en Spotify` : 'Abrir en Spotify' }));
-  if (/^https:\/\/www\.youtube\.com\/watch\?v=[\w-]{11}$/.test(cancion.youtube)) return [{ url: cancion.youtube, texto: 'Abrir en YouTube' }];
-  return [{ url: `https://www.youtube.com/results?search_query=${encodeURIComponent(`${cancion.titulo} ${cancion.artista || ''}`.trim())}`, texto: 'Buscar en YouTube' }];
+  const de = (lista, patron, sitio) => (Array.isArray(lista) ? lista : []).filter(s => patron.test(s?.url)).map(s => ({ url: s.url, texto: `Abrir ${s.nombre ? `${s.nombre} ` : ''}en ${sitio}` }));
+  const spotify = de(cancion.spotify, SPOTIFY, 'Spotify');
+  const youtube = YOUTUBE.test(cancion.youtube) ? { url: cancion.youtube, texto: 'Abrir en YouTube' }
+    : { url: `https://www.youtube.com/results?search_query=${encodeURIComponent(`${cancion.titulo} ${cancion.artista || ''}`.trim())}`, texto: 'Buscar en YouTube' };
+  return [...(spotify.length ? spotify : [youtube]), ...de(cancion.apple, APPLE, 'Apple Music')];
 }
 
 export const limpiar = s => (s || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[’']/g, '');
