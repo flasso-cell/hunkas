@@ -1,5 +1,5 @@
 // Primero la red y, sin conexión, la última copia. Nunca guarda respuestas de api.github.com.
-const CACHE = 'hunkas-21';
+const CACHE = 'hunkas-22';
 const TODO = ['./', 'app.js', 'datos.js', 'nube.js', 'config.js', 'estilo.css', 'icono.svg',
   'fuentes/besley-latin-500-normal.woff2', 'fuentes/besley-latin-800-normal.woff2',
   'fuentes/jost-latin-400-normal.woff2', 'fuentes/jost-latin-500-normal.woff2'];
